@@ -10,18 +10,18 @@ Distribució en **3 trimestres** i **9 situacions d'aprenentatge (SA)**.
 | **1r** | s1-s12 | SA1 | Què és un robot? Sistemes embeguts i mètode de projecte | 6 |
 | | | SA2 | Sortides digitals i PWM (*Pulse Width Modulation*): dona vida als actuadors | 6 |
 | | | SA3 † | Entrades i sensors: el robot percep | 8 |
-| **2n** | s13-s24 | SA4 * | Moviment: servos, motors i ponts H | 8 |
+| **2n** | s13-s24 | SA4 * | Moviment: servos, motors i ponts H | 6 |
 | | | SA5 | micro:bit i MicroPython: un altre paradigma | 6 |
 | | | SA6 † | Sistemes de control: llaç obert/tancat i màquines d'estats | 8 |
 | **3r** | s25-s35 | SA7 | Robòtica mòbil: cinemàtica i trajectòries | 8 |
 | | | SA8 | IoT i IA: el robot connectat i intel·ligent | 6 |
 | | | SA9 † | Repte final integrador (opció competició) | 10 |
-| | | | **Subtotal SA** | **66 h** |
+| | | | **Subtotal SA** | **64 h** |
 | | | | **Sessió de marge: Prova SA1 i posada al dia** (entre SA1 i SA2) | **2 h** |
-| | | | **Marge (diagnòstic, imprevistos)** | **~2 h** |
+| | | | **Marge (diagnòstic, imprevistos)** | **~4 h** |
 | | | | **Total** | **70 h** |
 
-> **\*** SA amb **4a sessió de producte comprimible**: les **8 h (4 sessions)** són el còmput de referència; la S4 és la sessió de producte, però si el calendari real ho exigeix el **repte de la S3 pot fer de producte** i la S4 s'allibera (vegeu el pla de contingència).
+> **\*** **Curs 2026-27: la SA4 ja s'ha comprimit a 6 h (3 sessions)** perquè el T2 comença l'11-01-2027 (vegeu el [calendari real](#calendari-real-del-curs-2026-27)): el motor DC s'ajunta amb el servo a la S1 i la sessió de producte passa a ser la S3. *Abans:* SA amb **4a sessió de producte comprimible**: les **8 h (4 sessions)** eren el còmput de referència; la S4 és la sessió de producte, però si el calendari real ho exigeix el **repte de la S3 pot fer de producte** i la S4 s'allibera (vegeu el pla de contingència).
 >
 > **SA2** compta 6 h (3 sessions) des del 18-10-2026: la seva antiga S1 repetia el `Blink` de la SA1. El que tenia de nou (LED extern, llei d'Ohm, multímetre) passa a la S1 del semàfor, i la Prova SA1 té la seva pròpia **sessió de marge** (vegeu a sota).
 >
@@ -29,11 +29,38 @@ Distribució en **3 trimestres** i **9 situacions d'aprenentatge (SA)**.
 >
 > **SA5** compta 6 h (3 sessions); la comparativa C++↔Python de la antiga 4a sessió es fa dins el tancament de la S3 i com a **+ampliació**.
 
+## Calendari real del curs 2026-27
+
+> 📅 **Actualitzat el 7-12-2026.** Del 7-12-2026 fins a les vacances de Nadal no hi ha classe de Robòtica: **el T2 comença el dilluns 11-01-2027**. L'horari és **dilluns 1 h + dimarts 1 h**. Cada «sessió de 2 h» de les guies és una setmana: **la 1a hora és el dilluns i la 2a hora, el dimarts**. Al quadern tècnic imprès, el davant del full és el dilluns i el darrere, el dimarts.
+
+### 2n trimestre: 10 setmanes (11-01 → 16-03-2027), sense marge
+
+El T2 ha d'acabar abans de Setmana Santa (22-03-2027). Hi ha **10 setmanes** i el pla anterior en demanava 11, així que **la SA4 passa a 3 sessions** (decisió del docent del 7-12-2026).
+
+| Setmana | Dilluns (1a hora) | Dimarts (2a hora) | Sessió | Pràctiques |
+|---|---|---|---|---|
+| 1 | 11-01 | 12-01 | SA4 · S1 | ① servo + pas 0 · ② motor DC i pont H · taller A-B |
+| 2 | 18-01 | 19-01 | SA4 · S2 | ③ ultrasons → braç · taller C-D (enviar la ②) i començar E |
+| 3 | 25-01 | 26-01 | SA4 · S3 | ④ **producte:** el braç amb potenciòmetres · defensa d'1' |
+| 4 | 01-02 | 02-02 | SA5 · S1 | ① selector d'articulació (MicroPython) |
+| 5 | 08-02 | 09-02 | SA5 · S2 | ② inclinació · ③ el braç obeeix ordres |
+| 6 | 15-02 | 16-02 | SA5 · S3 | ④ **producte:** el comandament per ràdio · C++ ↔ Python |
+| 7 | 22-02 | 23-02 | SA6 · S1 | ① homing (llaç obert/tancat) |
+| 8 | 01-03 | 02-03 | SA6 · S2 | ② pinça amb histèresi |
+| 9 | 08-03 | 09-03 | SA6 · S3 | ③ **producte:** màquina d'estats + defensa de 2-3' |
+| 10 | 15-03 | 16-03 | SA6 · S4 | **Prova pràctica T2** (les dues hores) |
+
+> ⚠️ **No hi ha cap setmana de marge.** Si es perd una hora (festiu del centre, sortida, vaga), l'ordre de retallada és: ① a la SA5 es retallen **el repte ⭐ i la defensa** (n'hi ha prou amb el comandament funcionant i la taula C++ ↔ Python); ② si es perd una sessió sencera, la **defensa de la SA6 es fa el mateix dia que la prova** (5' abans de repartir-la) i la S3 de la SA6 es queda només amb el producte; ③ si encara no hi cap, la **prova T2 es fa el dimarts 30-03-2027** (primer dia després de Setmana Santa; el dilluns 29-03 és festiu) i es comunica a l'alumnat amb temps. Les proves T1/T2 **no es retallen mai**.
+
+### 3r trimestre (orientatiu)
+
+Del **dimarts 30-03-2027** al final de curs (al voltant del 22-06-2027) hi ha unes **12 setmanes**, abans de descomptar els festius locals i les sortides. La SA7 (4) + SA8 (3) + SA9 (5) + la sessió 0 del rover sumen **13 sessions**: el T3 continua sent curt (vegeu el paràgraf «📐 El 3r trimestre neix curt» de sota). Cal fixar-ne les dates **abans de Setmana Santa**.
+
 ## Marge i integració de l'avaluació
 
 Per garantir la **viabilitat real** del curs (2 h/setmana ≈ 70 h), s'apliquen dos criteris:
 
-1. **Flexibilitat de ritme (marge ~2 h):** la SA marcada amb **\*** (SA4) té la S4 de producte **comprimible** (el repte de la S3 pot fer de producte), la SA2 i la SA5 queden en 3 sessions, i la Prova SA1 té una sessió de marge pròpia. Així hi ha marge per al **diagnòstic inicial** (SA1), festius i imprevistos sense alterar el còmput de referència.
+1. **Flexibilitat de ritme (marge ~2 h; curs 2026-27: ja gastat, vegeu el calendari real):** la SA marcada amb **\*** (SA4) tenia la S4 de producte **comprimible**, la SA2 i la SA5 queden en 3 sessions, i la Prova SA1 té una sessió de marge pròpia. Així hi ha marge per al **diagnòstic inicial** (SA1), festius i imprevistos sense alterar el còmput de referència.
 2. **Proves pràctiques amb sessió pròpia dins de la SA (T1 i T2):** les proves (`Avaluació/Prova_practica_T1/T2/T3`) ocupen **una sessió sencera**, comptada **dins de les 8 h** de la SA de tancament del trimestre — no s'hi barreja cap altra activitat:
    - **T1** → la **S4 de SA3 és, sencera, la prova** (individual). El producte de la SA3 (el tamagotchi) es tanca a la **S3** (el repte de la S3 és el producte).
    - **T2** → la **S4 de SA6 és, sencera, la prova** (individual). El producte es tanca a la **S3** i el **control proporcional passa a +ampliació** (ja ho era: el nucli avaluable és la histèresi).
@@ -54,7 +81,7 @@ Entre la SA1 i la SA2 hi ha una sessió de 2 h que **no pertany a cap SA**:
 El marge real (~2 h) és **més petit que les pèrdues habituals** d'un curs (festius que cauen en dia de classe, sortides, vagues, avaries): cal preveure **on es retalla** abans que passi, no improvisar-ho al març. Ordre oficial de retallada, **sense trencar la progressió**:
 
 1. **No es retallen mai** SA1–SA3 (fonaments d'E/S: tot el curs s'hi recolza) ni SA9 (síntesi i pes avaluatiu del 3r trimestre).
-2. **Primera retallada:** comprimir la **sessió de producte** de SA2 (S3) i/o SA4 (S4): el **repte de la sessió anterior fa de producte** (s'avalua amb les mateixes rúbriques) i la sessió de producte s'allibera — fins a 2 sessions recuperades. *Atenció:* les S4 de SA3 i SA6 **no es retallen** (són les proves T1/T2); si el calendari les desplaça, la prova es fa a la darrera sessió efectiva de la SA.
+2. **Primera retallada:** comprimir la **sessió de producte** de SA2 (S3) i/o SA4 (S4; **curs 2026-27: ja aplicada**, la SA4 té 3 sessions): el **repte de la sessió anterior fa de producte** (s'avalua amb les mateixes rúbriques) i la sessió de producte s'allibera — fins a 2 sessions recuperades. *Atenció:* les S4 de SA3 i SA6 **no es retallen** (són les proves T1/T2); si el calendari les desplaça, la prova es fa a la darrera sessió efectiva de la SA.
 3. **Segona retallada:** **SA8 comprimible de 6 h a 4 h** (fusionar S1+S2: telemetria + disseny IoT en una sessió; la S3 d'IA es manté — és el nucli del saber "IA aplicada al control").
 4. **Tercera retallada (últim recurs):** SA7 de 8 h a 6 h (sacrificar la S4 de seguidor de línia i quedar-se amb l'evita-obstacles com a comportament autònom).
 5. **Es mantenen sempre:** una **prova pràctica per trimestre** (amb la seva sessió, comptada dins la SA) i els **mini-checks individuals** (10', són el radar de l'avaluació).
@@ -76,7 +103,7 @@ perquè no es descobreixi al març.
 | Trimestre | Sessió de fabricació | Retallada del pla de contingència que s'hi gasta |
 |---|---|---|
 | 1r | S3 de SA2 | Primera retallada (S3 de SA2 comprimible: el repte de la S2 fa de producte) |
-| 2n | **El braç MeArm com a fil conductor** de totes les pràctiques de SA4-SA6, amb **torns de taller** de 20-45' (des del 28-10-2026) | **Cap.** El temps surt d'escurçar el motor DC i de retirar les pràctiques alienes al braç (barrera, termòstat, llum de nit, dau…); la S4 de SA4 torna a ser sessió de producte i queda com a **marge real comprimible (~2 h)**. *Contingència:* si el tall no és a punt a la s13, fabricació concentrada a la S4 de SA4 (gasta la primera retallada, com abans). |
+| 2n | **El braç MeArm com a fil conductor** de totes les pràctiques de SA4-SA6, amb **torns de taller** de 20-45' (des del 28-10-2026) | **Cap.** El temps surt d'escurçar el motor DC i de retirar les pràctiques alienes al braç (barrera, termòstat, llum de nit, dau…); la S4 de SA4 torna a ser sessió de producte i queda com a **marge real comprimible (~2 h)** (curs 2026-27: ja gastat, la SA4 té 3 sessions). *Contingència:* si el tall no és a punt a la s13, fabricació concentrada a la S4 de SA4 (gasta la primera retallada, com abans). |
 | 3r | Sessió 0 del trimestre | Segona retallada (SA8 comprimible de 6 h a 4 h; les 2 h alliberades es traslladen a l'inici del T3, abans de començar SA7) |
 
 > ⚠️ Amb el fil conductor en marxa, la **primera i la segona retallada** del

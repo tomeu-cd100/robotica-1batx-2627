@@ -62,8 +62,9 @@ Dossier de cada robot (peces, esquema de muntatge, cablatge i rúbrica):
 > S1+S2) i trasllada les 2 h a l'inici del trimestre. **El T2 ja no gasta cap
 > palanca** (des del 24-10-2026): el braç es construeix en **torns de
 > taller** que ocupen el temps de les pràctiques retirades o escurçades
-> (des del 28-10-2026: motor DC reduït, barrera, termòstat, llum de nit…), i la S4 de SA4
-> torna a ser sessió de producte. Aquesta S4 és, doncs, un **marge real
+> (des del 28-10-2026: motor DC reduït, barrera, termòstat, llum de nit…). **Curs 2026-27:**
+> el T2 comença l'11-01-2027 i la SA4 s'ha comprimit a 3 sessions, així que
+> aquest marge ja s'ha gastat. *(Abans: la S4 de SA4 era un **marge real
 > d'~2 h** comprimible, i és la candidata natural per cobrir el dèficit del
 > T3 (decisió abans de Setmana Santa). La tercera palanca (SA7 de 8 a 6 h)
 > continua sent l'**últim recurs**. Si els torns de taller fallen (tall no a

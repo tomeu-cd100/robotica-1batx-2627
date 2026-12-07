@@ -1,13 +1,13 @@
 # SA4 · Exemple resolt (model «jo ho faig») — El braç que saluda
 
-> 🧑‍🎓 **Quan toca mirar-lo?** Després del teu **primer intent** amb el servo de l'**Activitat 1 (S1)** i abans del producte de la **S4** — mai abans. És un problema **anàleg** per veure *com es pensa*, no la solució del braç amb potenciòmetres.
+> 🧑‍🎓 **Quan toca mirar-lo?** Després del teu **primer intent** amb el servo de l'**Activitat 1 (S1)** i abans del producte de la **S3** — mai abans. És un problema **anàleg** per veure *com es pensa*, no la solució del braç amb potenciòmetres.
 
 > 🔗 **D'on ve i on va.** Aquest exemple és el **bessó comentat** de la pràctica [Producte: el braç amb quatre potenciòmetres](codi/04_brac_potenciometres/EXPLICACIO.md): el mateix MeArm i les mateixes idees (**rang segur** i **funcions amb paràmetres**), però el braç no obeeix uns potenciòmetres sinó una **seqüència de gestos programada**. Serveix per veure **com es pensa**, no per copiar-lo. Quan l'hagis entès, torna a la pàgina de la pràctica i fes-la teva.
 
 > 🗺️ **Com es llegeix per apartats:** **🔑 El repte model** primer, per situar-te · **🧭 Com ho penso** abans d'escriure el **teu** codi (és l'apartat més important: el raonament) · **💡 La solució anotada** només **després del teu intent**, per comparar · **🔬 Provo i mesuro** quan provis el teu: copia'n el **mètode**, no el resultat · **⚠️ Contraexemple** quan una cosa no rutlli — i com a repàs abans d'entregar · **📔 Diari de bord** quan escriguis la teva entrada del quadern.
 
 > **Nota docent:** mostra'l **després del primer intent** amb `01_servo_potenciometre.ino`, mai abans.
-> No és la solució del producte (S4): és un problema **anàleg** resolt pas a pas perquè l'alumnat vegi
+> No és la solució del producte (S3): és un problema **anàleg** resolt pas a pas perquè l'alumnat vegi
 > *com es pensa*, no què s'ha de copiar. Comenta en veu alta el pas «🧭 Com ho penso» (predicció abans
 > de codi, PRIMM) i, sobretot, el «⚠️ Contraexemple» (seguretat: rang segur i alimentació externa).
 
@@ -131,7 +131,7 @@ void loop() {
 
 ## 📔 Diari de bord (entrada model, 1a persona)
 
-> **Sessió 4:** He fet que el meu MeArm **saludi** en engegar-se. He escrit una funció `posa()` amb
+> **Sessió 3:** He fet que el meu MeArm **saludi** en engegar-se. He escrit una funció `posa()` amb
 > **quatre paràmetres** (un angle per servo) i dues funcions de gest, `repos()` i `saluda()`. Dins de
 > `posa()` cada angle passa per `constrain()` amb els **angles límit** que vaig anotar al taller (el
 > meu esquerre va de 40 a 150°). Al principi el braç tremolava i l'Arduino es reiniciava: tenia els

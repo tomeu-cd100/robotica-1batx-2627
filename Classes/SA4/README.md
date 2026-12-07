@@ -1,6 +1,6 @@
 # SA4 · Moviment: servos, motors i ponts H
 
-Quarta situació d'aprenentatge (**8 h · 4 sessions**, 2n trimestre). El sistema **es mou**, i el que es mou és el **teu braç robòtic MeArm**: cada pràctica de la SA s'hi fa a sobre i, al final de cada sessió, hi afegeixes un tros en el **torn de taller**. Aprens el **servomotor** (posició), el **motor DC amb pont H** (pràctica curta, per al rover del T3), l'**ultrasons → moviment** i `millis()`. En acabar, el braç es mou amb **quatre potenciòmetres**. Maquinari: Arduino UNO + 4 servos + potenciòmetres + ultrasons + MeArm ([dossier del braç](../00_General/00_Projecte_T2_Brac.md)). Programació oficial: [`Programació didàctica/13_SA4_Moviment_servos_motors.md`](../../Programació%20didàctica/13_SA4_Moviment_servos_motors.md).
+Quarta situació d'aprenentatge (**6 h · 3 sessions**, 2n trimestre). El sistema **es mou**, i el que es mou és el **teu braç robòtic MeArm**: cada pràctica de la SA s'hi fa a sobre i, al final de cada sessió, hi afegeixes un tros en el **torn de taller**. Aprens el **servomotor** (posició), el **motor DC amb pont H** (pràctica curta, per al rover del T3), l'**ultrasons → moviment** i `millis()`. En acabar, el braç es mou amb **quatre potenciòmetres**. Maquinari: Arduino UNO + 4 servos + potenciòmetres + ultrasons + MeArm ([dossier del braç](../00_General/00_Projecte_T2_Brac.md)). Programació oficial: [`Programació didàctica/13_SA4_Moviment_servos_motors.md`](../../Programació%20didàctica/13_SA4_Moviment_servos_motors.md).
 
 ![Servo controlat amb un potenciòmetre: la posició del comandament fixa l'angle del servo](img/sa4-servo-potenciometre.svg)
 
@@ -14,19 +14,17 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 
 - ① [Pràctica 1 · El servo amb potenciòmetre](codi/01_servo_potenciometre/EXPLICACIO.md) — el servo de la base segueix el potenciòmetre. **Taller:** pas 0 i blocs A-B del MeArm.
 
-🚩 **Final de la Sessió 1:** formulari de la ① enviat, els quatre servos a 90° i etiquetats, i el full del 📓 quadern de la sessió omplert.
-
 - ② [Pràctica 2 · Motor DC i pont H](codi/02_motor_pont_h/EXPLICACIO.md) — endavant, enrere i velocitat (pràctica curta, fora del braç). **Taller:** blocs C-D (la pinça).
 
-🚩 **Final de la Sessió 2:** formulari de la ② enviat, la pinça muntada i calibrada, i el full del 📓 quadern omplert.
+🚩 **Final de la Sessió 1:** formulari de la ① enviat, el motor de la ② funcionant (passos 1-3), els quatre servos a 90° i etiquetats, els blocs A-B fets i el full del 📓 quadern de la sessió omplert. El taller de la ② (pinça i calibratge, blocs C-D) es fa a la Sessió 2.
 
 - ③ [Pràctica 3 · Del sensor al braç](codi/03_ultrasons_brac/EXPLICACIO.md) — l'ultrasons fa girar la base i obrir la pinça. **Taller:** bloc E (l'estructura central).
 
-🚩 **Final de la Sessió 3:** formulari de la ③ enviat, el bloc E muntat i el full del 📓 quadern omplert.
+🚩 **Final de la Sessió 2:** formularis de la ② i la ③ enviats, la pinça muntada i calibrada (blocs C-D), el bloc E començat i el full del 📓 quadern omplert.
 
 - ④ [Pràctica 4 · El braç amb potenciòmetres](codi/04_brac_potenciometres/EXPLICACIO.md) — el producte: el MeArm amb quatre potenciòmetres, cada servo dins del seu rang segur. **Taller:** cablatge definitiu.
 
-🚩 **Final de la Sessió 4:** formulari de la ④ enviat, **Entrega final** feta i el full del 📓 quadern omplert.
+🚩 **Final de la Sessió 3:** bloc E acabat, formulari de la ④ enviat, **Entrega final** feta i el full del 📓 quadern omplert.
 
 ## 🏁 Entrega final
 
@@ -42,12 +40,11 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 | Quan | Què | On |
 |---|---|---|
 | S1 | Formulari i foto de la Pràctica 1 | Una tasca de Classroom per pràctica (enllaç a l'últim pas de cada pràctica) |
-| S2 | Formulari i foto de la Pràctica 2 | La tasca de Classroom de la pràctica |
-| S3 | Formulari i foto de la Pràctica 3 | La tasca de Classroom de la pràctica |
-| S4 | Formulari i foto de la Pràctica 4 + **el braç** i defensa d'1' + **Entrega final** | A l'aula i a Classroom. S'avalua amb **R1**, **R2** i **R3** |
+| S2 | Formularis i fotos de les Pràctiques 2 i 3 | Les tasques de Classroom de les pràctiques |
+| S3 | Formulari i foto de la Pràctica 4 + **el braç** i defensa d'1' + **Entrega final** | A l'aula i a Classroom. S'avalua amb **R1**, **R2** i **R3** |
 | ⭐ | [Repte triat (A, B o C)](../../Reptes/Reptes_SA4.md) | El docent el valida i pinteu l'estrella al [tauler de reptes](../00_General/00_Tauler_reptes.md) |
 | 📓 | Full del quadern tècnic de cada sessió | En paper, en acabar la sessió |
-| 🤖 | El MeArm muntat (blocs A-E) i cablejat amb els seus angles límit | Torns de taller de les S1-S4: [guia de muntatge](../00_General/00_Muntatge_brac_MeArm.md) i [dossier del braç](../00_General/00_Projecte_T2_Brac.md) |
+| 🤖 | El MeArm muntat (blocs A-E) i cablejat amb els seus angles límit | Torns de taller de les S1-S3: [guia de muntatge](../00_General/00_Muntatge_brac_MeArm.md) i [dossier del braç](../00_General/00_Projecte_T2_Brac.md) |
 
 ## 📚 Per repassar a casa
 

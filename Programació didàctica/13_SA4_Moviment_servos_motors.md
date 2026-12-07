@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Trimestre** | 2n |
-| **Durada** | 8 h (4 sessions) |
+| **Durada** | 6 h (3 sessions; fins al curs 2025-26 eren 4: vegeu la nota de sota) |
 | **Maquinari** | Arduino UNO + braç MeArm (4 servos), potenciòmetres, ultrasons; motor DC i driver/pont H (L298N o similar del kit) |
 | **Llenguatge** | C/C++ |
 
@@ -29,20 +29,20 @@ Actuadors de moviment: servomotor (PWM, llibreria `Servo`, rang segur), motor DC
 
 | Sessió | Activitats |
 |---|---|
-| **1** | Servo amb llibreria `Servo`: el servo de la base del braç controlat per potenciòmetre. Taller: pas 0 (servos centrats) i blocs A-B del MeArm. |
-| **2** | Motor DC + **pont H** (pràctica curta, fora del braç): gir endavant/enrere i velocitat amb PWM; alimentació externa i massa comuna. Taller: blocs C-D (pinça i calibratge). |
-| **3** | Integració sensor→actuador: l'ultrasons de l'estació de recollida fa girar la base i obrir la pinça. **Primer cop** de l'HC-SR04 i d'una **funció que retorna un valor** (`mesuraDistancia()`), que fins al 3-11-2026 es feien a la SA3. **Bastida `millis()`** (dues articulacions alhora, prepara la màquina d'estats de la SA6). Taller: bloc E (estructura central). |
-| **4** | Producte: **el braç amb quatre potenciòmetres** (rang segur, zona morta, funcions amb paràmetres). Cablatge definitiu, documentació i defensa. |
+| **1** | Servo amb llibreria `Servo`: el servo de la base del braç controlat per potenciòmetre i pas 0 (servos centrats). A la 2a hora, motor DC + **pont H** (pràctica curta, fora del braç): gir endavant/enrere i velocitat amb PWM; alimentació externa i massa comuna. Taller: blocs A-B del MeArm. |
+| **2** | Integració sensor→actuador: l'ultrasons de l'estació de recollida fa girar la base i obrir la pinça. **Primer cop** de l'HC-SR04 i d'una **funció que retorna un valor** (`mesuraDistancia()`), que fins al 3-11-2026 es feien a la SA3. **Bastida `millis()`** (dues articulacions alhora, prepara la màquina d'estats de la SA6). Taller: blocs C-D (pinça i calibratge) i començar el bloc E. |
+| **3** | Producte: **el braç amb quatre potenciòmetres** (rang segur, zona morta, funcions amb paràmetres). Acabar el bloc E, cablatge definitiu, documentació i defensa. |
+
+> 📅 **Curs 2026-27 (7-12-2026):** el T2 comença l'11-01-2027 i només té 10 setmanes fins a Setmana Santa. La SA4 passa de 4 a 3 sessions: el motor DC (ja era curt i fora del braç) s'ajunta amb el servo a la S1, i la sessió de producte (la S3) ja no és comprimible. Calendari amb dates a [`08_Sequenciacio_temporal_anual.md`](08_Sequenciacio_temporal_anual.md#calendari-real-del-curs-2026-27).
 
 > 🤖 **Fil conductor de robots (des del 28-10-2026):** el braç MeArm és el
 > **fil conductor de totes les pràctiques** de la SA
 > ([`Classes/00_General/00_Fil_conductor_robots.md`](../Classes/00_General/00_Fil_conductor_robots.md)).
-> Es munta en **torns de taller** de 35-45' a les sessions 1-3 (el temps
+> Es munta en **torns de taller** de 25-55' a les sessions 1-3 (el temps
 > surt d'haver escurçat el motor DC i retirat la barrera, el sensor de
-> velocitat i els LED amb `millis()`), i la **sessió 4 n'és el producte**,
-> comprimible com a marge ([dossier](../Classes/00_General/00_Projecte_T2_Brac.md)).
+> velocitat i els LED amb `millis()`), i la **sessió 3 n'és el producte** ([dossier](../Classes/00_General/00_Projecte_T2_Brac.md)).
 > *Contingència:* si les peces no són tallades a l'inici del trimestre, les
-> pràctiques es fan amb servos solts i la sessió 4 es dedica al muntatge.
+> pràctiques es fan amb servos solts i el muntatge es concentra a la sessió 3.
 
 ## Producte
 El braç MeArm muntat i controlat amb quatre potenciòmetres, dins dels seus angles límit, amb codi modular (funcions amb paràmetres).

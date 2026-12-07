@@ -102,10 +102,9 @@ SA4. Cada bloc aprofita el que la sessió t'acaba d'ensenyar:
 
 | Sessió | Blocs | Temps | Per què ara |
 |---|---|---|---|
-| SA4 · S1 | Pas 0 + A + B | ~35' | La pràctica del dia és el servo: el `write(90)` del pas 0 surt d'aquí. |
-| SA4 · S2 | C + D | ~40' | El calibratge del bloc D fa servir l'escombrada que vas programar a la S1. |
-| SA4 · S3 | E | ~45' | El bloc més llarg. El pas 15 es fa en parella: tothom ajuda i és ajudat. |
-| SA4 · S4 | Cablatge | ~20' | Servos i potenciòmetres al seu pin definitiu ([dossier](00_Projecte_T2_Brac.md#cablatge)). |
+| SA4 · S1 | Pas 0 + A + B | ~25' | La pràctica del dia és el servo: el `write(90)` del pas 0 surt d'aquí. |
+| SA4 · S2 | C + D + començar E | ~55' | El calibratge del bloc D fa servir l'escombrada de la Pràctica 2. El pas 15 (bloc E) es fa en parella: tothom ajuda i és ajudat. |
+| SA4 · S3 | Acabar E + cablatge | ~25' | Servos i potenciòmetres al seu pin definitiu ([dossier](00_Projecte_T2_Brac.md#cablatge)). |
 
 ### Bloc A · Preparació (passos 1-3)
 

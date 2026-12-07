@@ -20,7 +20,7 @@
 4. **Repte:** vaivé automàtic (escombrada). **+ Repte:** dos servos coordinats (base i pinça).
 5. **Taller:** pas 0 (els 4 servos a 90°) i blocs A-B del MeArm. Per què cal centrar els servos **abans** de posar les banyes? ______________________
 
-## Activitat 2 · Motor DC i pont H (S2)
+## Activitat 2 · Motor DC i pont H (S1, 2a hora)
 1. Munta el motor amb el L298N (ENA=5, IN1=7, IN2=8) i **alimentació externa**.
 2. Completa la taula de la lògica del pont H:
 
@@ -34,7 +34,7 @@
 4. **Repte:** funcions `endavant(vel)`, `enrere(vel)`, `atura()`.
 5. **Taller:** blocs C-D del MeArm. Pinça tancada a ____° i oberta a ____°. Quina dent has hagut de girar la banya? ______
 
-## Activitat 3 · Del sensor al braç (S3)
+## Activitat 3 · Del sensor al braç (S2)
 1. Connecta l'ultrasons de l'estació de recollida (TRIG=7, ECHO=8) i carrega `03_ultrasons_brac.ino`.
 2. Completa mirant el Serial Plotter:
 
@@ -47,7 +47,7 @@
 3. Què passa quan l'objecte és **just al llindar**? Per què? ______________________
 4. **Repte:** obertura de la pinça proporcional a la distància (`map()`) + guarda de seguretat a ____ cm. **+ Repte:** la bastida [`05_dos_servos_millis`](codi/05_dos_servos_millis/EXPLICACIO.md) (dues articulacions alhora amb `millis()`).
 
-## Activitat 4 · Producte: el braç amb potenciòmetres (S4)
+## Activitat 4 · Producte: el braç amb potenciòmetres (S3)
 El MeArm amb quatre potenciòmetres, cada servo dins del seu rang segur.
 
 | Servo | Pin | Angle mínim | Angle màxim | Com l'he trobat |

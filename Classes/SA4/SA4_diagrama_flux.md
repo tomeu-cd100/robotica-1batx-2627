@@ -1,6 +1,6 @@
 # SA4 · Diagrama de flux — el braç amb quatre potenciòmetres
 
-> **Per a qui és?** Alumnat. És el **producte de la S4** (`04_brac_potenciometres`), però **dibuixat**: què fa el braç a cada volta del `loop()` per a cadascuna de les quatre articulacions. Mira'l **abans de programar** l'Activitat 4 per tenir el pla al cap; després el codi.
+> **Per a qui és?** Alumnat. És el **producte de la S3** (`04_brac_potenciometres`), però **dibuixat**: què fa el braç a cada volta del `loop()` per a cadascuna de les quatre articulacions. Mira'l **abans de programar** l'Activitat 4 per tenir el pla al cap; després el codi.
 
 ## El flux
 

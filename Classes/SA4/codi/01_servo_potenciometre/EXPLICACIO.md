@@ -68,7 +68,7 @@ Després, segueix els blocs A i B de la [guia de muntatge](../../../00_General/0
 
 📷 [Penja la foto de la teva pràctica funcionant a la tasca «Foto · SA4 · Pràctica 1»](https://classroom.google.com/c/ODY4ODU4Njk0NTEy/a/ODk5NDU3MjE1NzU0/details)
 
-Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. A la sessió següent: **[Pràctica 2 · Motor DC i pont H](../02_motor_pont_h/EXPLICACIO.md)**.
+Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. I ara mateix (2a hora de la sessió): **[Pràctica 2 · Motor DC i pont H](../02_motor_pont_h/EXPLICACIO.md)**.
 
 ⭐ **Si acabes abans:** fes que el servo faci una **escombrada** automàtica (de 0° a 180° i tornar) i explica-ho a la pregunta opcional del formulari. Guarda-la: la faràs servir per calibrar la pinça. Més reptes a **[Reptes de la SA4](../../../../Reptes/Reptes_SA4.md)**; quan el docent te'l validi, pinta l'estrella al [tauler de reptes](../../../00_General/00_Tauler_reptes.md).
 
@@ -139,7 +139,7 @@ I el `delay(15)` final? Pensa en una porta de garatge: l'ordre d'obrir és insta
 ### On ho aplicaràs
 
 - **Ara mateix:** el repte de la S1 és l'"escombrada" automàtica (vaivé d'un extrem a l'altre) — mateix servo, però l'angle el genera un `for`, no el potenciòmetre. **Guarda-la**: a la S2 la faràs servir per calibrar la pinça del braç.
-- **A la S4:** el [braç amb quatre potenciòmetres](../04_brac_potenciometres/EXPLICACIO.md) és aquesta pràctica multiplicada per quatre.
+- **A la S3:** el [braç amb quatre potenciòmetres](../04_brac_potenciometres/EXPLICACIO.md) és aquesta pràctica multiplicada per quatre.
 - **Al robot del trimestre:** el mapa de pins de tot el braç és al [dossier](../../../00_General/00_Projecte_T2_Brac.md#cablatge).
 
 </details>

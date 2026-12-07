@@ -22,6 +22,18 @@ feina del docent**: Claude ja ha fet la part automatitzable.
   al rover seguint els passos, compilen per a UNO.
 - 12 projectes Wokwi dels reptes del braç publicats (`Simulacions/Wokwi/Reptes/README.md`).
 
+## 0. Calendari del T2 (actualitzat el 7-12-2026)
+
+- No hi ha classe fins al **dilluns 11-01-2027**. Horari: **dilluns 1 h + dimarts 1 h**.
+  El T2 té **10 setmanes** (fins al 16-03-2027) i **cap de marge**: la SA4 ja s'ha
+  comprimit a 3 sessions. Dates de cada sessió a `Programació didàctica/08_Sequenciacio_temporal_anual.md`
+  («Calendari real del curs 2026-27»).
+- **Imprimir el quadern del T2** (`Classes/00_General/pdf/Quadern_tecnic_T2.pdf`, a doble cara):
+  ara cada full porta les preguntes ✍️ de la pràctica del dia i la data prevista.
+- **SA4 · Pràctica 2:** el formulari s'envia a la S2 (quan tenen els angles límit del calibratge).
+  Si es programen les tasques a Classroom, la de la P2 va amb la S2 (18-01), no amb la S1.
+- Si es perd alguna hora, l'ordre de retallada és al doc 08.
+
 ## 1. Quan arribi cada SA (Classroom, a mà)
 
 1. **Publicar** les tasques del tema de la SA: les pràctiques, les **Foto** i

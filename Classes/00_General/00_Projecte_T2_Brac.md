@@ -62,10 +62,9 @@ sobre el braç que tens en aquell moment.
 
 | Sessió | Pràctica (sobre el braç) | Torn de taller |
 |---|---|---|
-| SA4 · S1 | Servo + potenciòmetre: mous el servo de la base i **centres els 4 servos a 90°** | 35': pas 0 i blocs A-B (banyes, base i laterals) |
-| SA4 · S2 | Motor DC + pont H (pràctica curta, **fora del braç**: el motor és per al rover del T3) | 40': blocs C-D (pinça i calibratge amb l'escombrada de la S1) |
-| SA4 · S3 | Ultrasons → braç: la distància d'un objecte mou la base i la pinça | 45': bloc E (estructura central; el pas 15, en parella) |
-| SA4 · S4 | **Producte:** el braç amb 4 potenciòmetres i angles límit | Cablatge definitiu dels 4 servos i els 4 potenciòmetres |
+| SA4 · S1 | Servo + potenciòmetre: mous el servo de la base i **centres els 4 servos a 90°**; i a la 2a hora, el motor DC + pont H (pràctica curta, **fora del braç**: el motor és per al rover del T3) | 25': pas 0 i blocs A-B (banyes, base i laterals) |
+| SA4 · S2 | Ultrasons → braç: la distància d'un objecte mou la base i la pinça | 55': blocs C-D (pinça i calibratge amb l'escombrada) i començar el bloc E (el pas 15, en parella) |
+| SA4 · S3 | **Producte:** el braç amb 4 potenciòmetres i angles límit | Acabar el bloc E i cablatge definitiu dels 4 servos i els 4 potenciòmetres |
 | SA5 · S1 | Selector d'articulació a la pantalla de la micro:bit | Cap |
 | SA5 · S2 | La inclinació com a gest del comandament | 20': cable del **pont** (P1 → D0, GND) i prova d'ordres pel Monitor sèrie |
 | SA5 · S3 | Ràdio: el **comandament** mou el braç | 20': el comandament sobre el braç |
@@ -92,8 +91,9 @@ sobre el braç que tens en aquell moment.
 >   DM i els nostres servos, cronometrant-ne el muntatge (taula «Registre del
 >   prototip» de la [guia](00_Muntatge_brac_MeArm.md)), i validar el pont
 >   micro:bit → D0 amb maquinari real.
-> - **La S4 de SA4 és comprimible:** si el T2 va just, el repte de la S3 fa de
->   producte i el cablatge definitiu passa al torn de la SA5-S2.
+> - **Curs 2026-27: la SA4 ja és de 3 sessions** (el T2 té 10 setmanes, de
+>   l'11-01 al 16-03-2027): el motor DC s'ha ajuntat amb el servo a la S1 i
+>   el T2 ja no té cap sessió de marge.
 
 </div>
 

@@ -176,7 +176,7 @@ moment exacte en què el braç decideix girar-se.
 
 ### On ho aplicaràs
 
-- **Repte de la S3:** que l'obertura de la pinça sigui **proporcional** a la distància amb `map()` (com més a prop, més oberta) i una **guarda de seguretat**: si l'objecte és a menys de 3 cm, el braç no es mou.
+- **Repte de la S2:** que l'obertura de la pinça sigui **proporcional** a la distància amb `map()` (com més a prop, més oberta) i una **guarda de seguretat**: si l'objecte és a menys de 3 cm, el braç no es mou.
 - **A la SA6:** la [pinça automàtica amb histèresi](../../../SA6/codi/02_pinca_histeresi/EXPLICACIO.md) és aquest mateix muntatge amb dos llindars en lloc d'un.
 - **Al braç:** l'ultrasons es queda muntat a l'estació de recollida tot el trimestre ([dossier](../../../00_General/00_Projecte_T2_Brac.md)).
 

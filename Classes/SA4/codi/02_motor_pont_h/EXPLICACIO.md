@@ -42,6 +42,8 @@ Canvia els `HIGH` i `LOW` d'`IN1` i `IN2` i mira què fa el motor (mai tots dos 
 
 ### Pas 4 · Torn de taller: la pinça i el calibratge (blocs C-D)
 
+> 🗓️ **Aquest pas es fa al taller de la Sessió 2.** A la Sessió 1 acabes al pas 3; envia el formulari quan tinguis els angles límit.
+
 Munta la pinça (bloc C) i fes el **calibratge** del bloc D de la [guia de muntatge](../../../00_General/00_Muntatge_brac_MeArm.md): passos 9 (pinça), 10 (esquerre) i 11 (dret). Per trobar els angles, fes servir aquest programa d'**escombrada**: mou el servo del pin 11 de 0° a 180° a poc a poc i escriu l'angle al **Monitor sèrie** (9600). Per a l'esquerre canvia l'`11` pel `6`, i per al dret, pel `10`.
 
 ```cpp
@@ -72,7 +74,7 @@ void loop() {
 
 📷 [Penja la foto de la teva pràctica funcionant a la tasca «Foto · SA4 · Pràctica 2»](https://classroom.google.com/c/ODY4ODU4Njk0NTEy/a/ODk5NDU2MTc2ODc5/details)
 
-Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. A la sessió següent: **[Pràctica 3 · Del sensor al braç](../03_ultrasons_brac/EXPLICACIO.md)**.
+Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l quan acabis el taller. Després: **[Pràctica 3 · Del sensor al braç](../03_ultrasons_brac/EXPLICACIO.md)**.
 
 ⭐ **Si acabes abans:** fes una **seqüència de moviments pròpia** amb les funcions `endavant(vel)`, `enrere(vel)` i `atura()` (per exemple, una maniobra d'aparcament) i explica-la a la pregunta opcional del formulari. Més reptes a **[Reptes de la SA4](../../../../Reptes/Reptes_SA4.md)**; quan el docent te'l validi, pinta l'estrella al [tauler de reptes](../../../00_General/00_Tauler_reptes.md).
 
@@ -222,7 +224,7 @@ Aquest és el premi de l'abstracció: el `loop()` ja no parla de pins, parla de 
 
 ### On ho aplicaràs
 
-- **Repte de la S2:** una seqüència de moviments pròpia amb les teves funcions (curta: després toca el taller del braç).
+- **Repte de la S1:** una seqüència de moviments pròpia amb les teves funcions (curta: després toca el taller del braç).
 - **Al taller d'avui:** les funcions amb paràmetre tornen a sortir a la [pràctica del braç amb potenciòmetres](../04_brac_potenciometres/EXPLICACIO.md) (`llegeixAngle(pin, minim, maxim)`).
 - **Al 3r trimestre:** dos motors amb pont H són les **rodes del rover** de la robòtica mòbil (SA7). Guarda les teves funcions.
 

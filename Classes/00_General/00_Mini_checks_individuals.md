@@ -44,7 +44,7 @@ El curs treballa de manera **individual** (`Programació didàctica/04_Metodolog
 **🟢** tot correcte · **🟡** if bé però rang confós amb 0–255 · **🔴** no sap escriure la condició.
 **Reforç 🔴:** `SA0_guia_programacio.md` A6 (`if/else`) i A7 (entrades analògiques).
 
-## SA4 · Mini-check (inici de la Sessió 4)
+## SA4 · Mini-check (inici de la Sessió 3)
 
 **Enunciat (projectar):**
 > **(a)** Escriu les **tres línies** mínimes perquè el servo de la base del braç (pin 9) es posi a **90°** (el pas 0!) (pensa què va fora, què a `setup()` i què a `loop()`). **(b)** En una frase: per què els quatre servos del braç (o el motor DC) **no** es poden alimentar del pin 5 V de la placa?

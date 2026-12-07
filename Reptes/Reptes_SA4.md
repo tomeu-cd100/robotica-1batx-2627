@@ -2,7 +2,7 @@
 
 > 🧑‍🎓 **Quan toca fer-ne un?** És l'**ampliació ⭐** de la SA: comença'l quan tinguis el **nucli al dia** (les activitats de la fitxa). Tria'n **UN**, ensenya'l al docent perquè el validi i pinta l'estrella al [tauler de reptes](../Classes/00_General/00_Tauler_reptes.md).
 
-**Tria UN dels tres reptes.** Tots són **missions del teu braç MeArm**: parteixen del producte de la S4 (el braç amb quatre potenciòmetres) i li donen una capacitat nova. Mateix requisit de seguretat per a tots: servos a les **piles** amb GND comú i **cap servo fora del seu rang segur**.
+**Tria UN dels tres reptes.** Tots són **missions del teu braç MeArm**: parteixen del producte de la S3 (el braç amb quatre potenciòmetres) i li donen una capacitat nova. Mateix requisit de seguretat per a tots: servos a les **piles** amb GND comú i **cap servo fora del seu rang segur**.
 
 > **Format "producte real":** cada repte simula un **encàrrec professional**. Hi trobaràs **qui** us el demana (client), **quin producte** heu de lliurar i **per a què** serveix al món real. El requisit tècnic és el mateix d'abans; el marc us ajuda a decidir disseny i prioritats com ho faria un equip d'enginyeria.
 
@@ -98,12 +98,12 @@
 > - **C:** **quina tasca** li ensenyaràs (apilar dues peces, servir una fitxa, saludar…).
 
 ## Material necessari
-- El teu MeArm amb l'Arduino, les piles i els 4 potenciòmetres (producte de la S4).
+- El teu MeArm amb l'Arduino, les piles i els 4 potenciòmetres (producte de la S3).
 - **A i C:** polsadors al D3 (i D4 per al C). **A ⭐⭐⭐:** LED amb resistència de 220 Ω al D5. **B ⭐⭐:** l'ultrasons de l'estació (D7/D8).
 
 ## Per on començar (mètode de projecte + PRIMM)
 1. **Analitzar:** quins gestos té la tasca? Escriu-los en ordre al quadern.
-2. **Dissenyar (Predir):** angles de cada gest (mesura'ls amb el Monitor sèrie del producte de la S4).
+2. **Dissenyar (Predir):** angles de cada gest (mesura'ls amb el Monitor sèrie del producte de la S3).
 3. **Prototipar:** parteix de `04_brac_potenciometres` i de l'[exemple resolt](../Classes/SA4/SA4_exemple_resolt.md) (la funció `posa()`).
 4. **Provar:** primer cada gest per separat, sense res a la pinça.
 5. **Millorar:** suavitza, afegeix el sensor o la memòria.

@@ -10,7 +10,7 @@
 
 ## Com el porto (5 regles)
 
-1. **En paper:** un **quadern imprès per trimestre** que et dona el docent, amb **un full per sessió** (davant = 1a hora, darrere = 2a hora). Els objectius i el vocabulari de cada sessió ja hi són impresos; el portes a classe **cada dia**.
+1. **En paper:** un **quadern imprès per trimestre** que et dona el docent, amb **un full per sessió** (davant = 1a hora, darrere = 2a hora). Els objectius i el vocabulari de cada sessió ja hi són impresos; el portes a classe **cada dia**. **Des del 2n trimestre** cada full porta també les **preguntes ✍️ de la pràctica del dia** (prediccions, taules, esquemes): les respons al quadern mentre treballes i després les passes al formulari de Classroom. Amb l'horari del curs 2026-27, el davant del full és el **dilluns** i el darrere, el **dimarts**.
 2. **Escric a cada sessió, no tot al final.** Dedica-hi 2-3 minuts després de cada part (modelatge, repte, tancament). Deixar-ho per al final és el pitjor error.
 3. **Els esquemes i diagrames, a mà** sobre la quadrícula de punts: circuit, diagrama de flux, pseudocodi. Per això és de paper: el llapis és més ràpid que el ratolí.
 4. **Els errors es documenten** a la caixa «🐞 Error del dia»: explica què fallava, com el vas trobar (rutina **DEPURA**) i com el vas resoldre. Amagar errors no puja la nota; documentar-los, sí.
@@ -23,7 +23,7 @@
 | Trimestre | Quadern | Sessions |
 |---|---|---|
 | 1r (SA1-SA3) | [`Quadern_tecnic_T1.pdf`](pdf/Quadern_tecnic_T1.pdf) | 11 fulls + prova T1 |
-| 2n (SA4-SA6) | [`Quadern_tecnic_T2.pdf`](pdf/Quadern_tecnic_T2.pdf) | 11 fulls + prova T2 |
+| 2n (SA4-SA6) | [`Quadern_tecnic_T2.pdf`](pdf/Quadern_tecnic_T2.pdf) | 9 fulls amb preguntes + prova T2 |
 | 3r (SA7-SA9) | [`Quadern_tecnic_T3.pdf`](pdf/Quadern_tecnic_T3.pdf) | 12 fulls + defensa final |
 
 > 🖨️ **Docent:** imprimeix-los **a doble cara** (així cada sessió de 2 h ocupa exactament un full) i enquaderna'ls amb una grapa o espiral. Es regeneren amb `py web/_generador/generar_quadern_tecnic.py`.

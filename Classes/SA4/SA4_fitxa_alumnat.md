@@ -18,9 +18,9 @@
 
 | Què lliuro | Rúbrica | On compta |
 |---|---|---|
-| **El braç amb potenciòmetres** (producte, S4) + defensa d'1' | **R1**, **R2** i **R3** | Projectes (45 %) |
+| **El braç amb potenciòmetres** (producte, S3) + defensa d'1' | **R1**, **R2** i **R3** | Projectes (45 %) |
 | **Quadern tècnic** (pseudocodi, lògica del pont H, angles límit, errors) | **R4** | Quadern tècnic i pràctiques (25 %) |
-| Mini-check individual (inici S4) | semàfor | **No qualifica** (em situa) |
+| Mini-check individual (inici S3) | semàfor | **No qualifica** (em situa) |
 
 > 🪜 **Versió nucli (ja és assoliment satisfactori):** les quatre articulacions es mouen amb els seus potenciòmetres sense forçar cap topall. **Versió completa:** angles límit mesurats i anotats, zona morta ajustada (el braç no tremola) i el braç agafa un objecte i el deixa en un altre lloc.
 
@@ -48,7 +48,7 @@ Si les tasques encara no t'apareixen al Classroom, és que la SA encara no ha co
 4. **Repte:** vaivé automàtic (escombrada). Guarda'l: el faràs servir per calibrar la pinça.
 5. **Taller:** pas 0 (els 4 servos a 90°, etiquetats) i blocs A-B del MeArm.
 
-### 2 · Motor DC i pont H (S2)
+### 2 · Motor DC i pont H (S1, 2a hora)
 1. Munta el motor amb el L298N (ENA=5, IN1=7, IN2=8) i **alimentació externa**.
 2. Completa la lògica del pont H:
 
@@ -60,11 +60,11 @@ Si les tasques encara no t'apareixen al Classroom, és que la SA encara no ha co
 
 3. Com es regula la **velocitat**? Per quin pin? ______________________
 4. **Repte:** funcions `endavant(vel)`, `enrere(vel)`, `atura()`.
-5. **Taller:** blocs C-D del MeArm (pinça + calibratge amb l'escombrada de la S1). Angles on la pinça és **tancada** ____° i **oberta** ____°.
+5. **Taller (S2):** blocs C-D del MeArm (pinça + calibratge amb l'escombrada). Angles on la pinça és **tancada** ____° i **oberta** ____°.
 
 > 💡 Si t'encalles amb les funcions, parteix de l'**esquelet** de la secció «Si t'encalles» de la [pàgina de la pràctica del motor](codi/02_motor_pont_h/EXPLICACIO.md): el `loop()` ja les crida en ordre; tu omples cada funció amb els `digitalWrite` (sentit) i `analogWrite` (velocitat).
 
-### 3 · Del sensor al braç (S3)
+### 3 · Del sensor al braç (S2)
 0. **PREDIU:** amb `03_ultrasons_brac.ino`, què farà el braç amb la mà a 10 cm? I a 30 cm? ______________________
 1. Connecta l'ultrasons al **D7/D8** (TRIG/ECHO) i omple la taula mirant el Serial Plotter:
 
@@ -77,7 +77,7 @@ Si les tasques encara no t'apareixen al Classroom, és que la SA encara no ha co
 2. **Repte:** obertura de la pinça **proporcional** a la distància amb `map()` + guarda de seguretat a ____ cm.
 3. **Taller:** bloc E del MeArm (estructura central; el pas 15, en parella).
 
-### 4 · Producte: el braç amb potenciòmetres (S4)
+### 4 · Producte: el braç amb potenciòmetres (S3)
 
 > ✏️ **Dissenya abans de codificar:** pseudocodi del control d'una articulació (3–5 línies, al formulari de la Pràctica 4) **abans** d'obrir l'editor. El codi de les sessions és **referència de consulta**, no plantilla per retocar: escriu el teu a partir del pseudocodi i el [diagrama de flux](SA4_diagrama_flux.md).
 
@@ -96,7 +96,7 @@ El MeArm amb quatre potenciòmetres, cada servo dins del seu rang segur.
 <!-- /web:only-github -->
 
 ## Producte · El braç amb potenciòmetres
-Es fa a la **S4**: el teu MeArm, muntat, cablejat i controlat amb **quatre potenciòmetres**, sense que cap servo forci el topall. Escriu primer el **pseudocodi** (3–5 línies) al formulari de la Pràctica 4. **Defensa d'1'**: funcionament + per què has triat aquests angles límit. S'avalua amb **R1**, **R2** i **R3**.
+Es fa a la **S3**: el teu MeArm, muntat, cablejat i controlat amb **quatre potenciòmetres**, sense que cap servo forci el topall. Escriu primer el **pseudocodi** (3–5 línies) al formulari de la Pràctica 4. **Defensa d'1'**: funcionament + per què has triat aquests angles límit. S'avalua amb **R1**, **R2** i **R3**.
 
 ## Si t'encalles (DEPURA)
 > **D**escriu · **E**xamina · **P**rova una hipòtesi cada cop · **U**bica · **R**epara · **A**punta-ho. Comprova la **massa comuna** i que els servos i el motor **no** s'alimenten del 5V de l'Arduino. Encara encallat? **[Targeta de rescat](../00_General/00_Targetes_rescat.md)** (comença per la 🟢).

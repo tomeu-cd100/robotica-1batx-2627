@@ -177,7 +177,7 @@ void loop() {
 Quatre línies, quatre articulacions: el `loop()` es llegeix sol. I l'informe
 al **Monitor sèrie** fa servir `millis()` en lloc de `delay(500)`: si
 s'esperés mig segon, el braç també reaccionaria cada mig segon. És el mateix
-truc de la [bastida de la S3](../05_dos_servos_millis/EXPLICACIO.md).
+truc de la [bastida de la S2](../05_dos_servos_millis/EXPLICACIO.md).
 
 ### On ho aplicaràs
 

@@ -10,13 +10,13 @@
 
 ## ✅ Abans d'acabar aquesta SA he de…
 - [ ] Controlar el **servo de la base** amb `Servo.h` i un potenciòmetre, i **centrar els 4 servos** (pas 0) (S1)
-- [ ] Moure un **motor DC** endavant/enrere amb el **pont H** (L298N) i alimentació externa (S2)
+- [ ] Moure un **motor DC** endavant/enrere amb el **pont H** (L298N) i alimentació externa (S1)
 - [ ] Completar la **taula de lògica IN1/IN2** i regular la velocitat amb ENA (PWM)
-- [ ] Fer que el **braç respongui a l'ultrasons** (objecte a prop → gira i obre) (S3)
-- [ ] 🤖 **Muntar el MeArm** als torns de taller: blocs A-B (S1), C-D (S2), E (S3) → [guia de muntatge](../00_General/00_Muntatge_brac_MeArm.md)
+- [ ] Fer que el **braç respongui a l'ultrasons** (objecte a prop → gira i obre) (S2)
+- [ ] 🤖 **Muntar el MeArm** als torns de taller: blocs A-B (S1), C-D i E (S2-S3) → [guia de muntatge](../00_General/00_Muntatge_brac_MeArm.md)
 - [ ] Trobar i anotar els **angles límit** de cada servo
 - [ ] **Dissenyar abans de codificar:** pseudocodi del control d'una articulació (al formulari de la Pràctica 4)
-- [ ] Lliurar **el braç amb potenciòmetres** i defensar-lo 1' → *R1, R2 i R3* (S4)
+- [ ] Lliurar **el braç amb potenciòmetres** i defensar-lo 1' → *R1, R2 i R3* (S3)
 - [ ] Haver enviat els **formularis de Classroom** i la **foto** de les Pràctiques 1, 2, 3 i 4 (cadascun en acabar la seva pràctica) i l'**Entrega final**
 - [ ] Tenir el **quadern tècnic** al dia (per què cal un pont H, què és la massa comuna, angles límit, un error resolt)
 

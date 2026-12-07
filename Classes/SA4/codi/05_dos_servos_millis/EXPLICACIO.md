@@ -1,6 +1,6 @@
 # Pràctica 5 · Dues articulacions alhora: millis() en lloc de delay()
 
-**Quan es fa:** Sessió 3 (bastida per a qui acaba aviat, prepara la SA6) · **Fitxer:** `05_dos_servos_millis.ino` · **Circuit:** [esquema de connexions](../../SA4_esquemes_connexions.md) (servo base=9, servo pinça=11, amb piles i GND comú)
+**Quan es fa:** Sessió 2 (bastida per a qui acaba aviat, prepara la SA6) · **Fitxer:** `05_dos_servos_millis.ino` · **Circuit:** [esquema de connexions](../../SA4_esquemes_connexions.md) (servo base=9, servo pinça=11, amb piles i GND comú)
 
 ## 🎯 Per què fem aquesta pràctica
 
@@ -126,7 +126,7 @@ void loop() {
 
 ## 🔗 On ho aplicaràs
 
-- **A la S4:** l'informe del [braç amb potenciòmetres](../04_brac_potenciometres/EXPLICACIO.md) fa servir `millis()` per no frenar el control.
+- **A la S3:** l'informe del [braç amb potenciòmetres](../04_brac_potenciometres/EXPLICACIO.md) fa servir `millis()` per no frenar el control.
 - **A la SA6:** el **replay** de la màquina d'estats del braç reprodueix els punts gravats amb aquest patró, i així pot vigilar el sensor de col·lisió entre punt i punt.
 
 > ⭐ **Has acabat abans?** Tria un repte a **[Reptes de la SA4](../../../../Reptes/Reptes_SA4.md)** i, quan el docent te'l validi, pinta l'estrella al [tauler de reptes](../../../00_General/00_Tauler_reptes.md).

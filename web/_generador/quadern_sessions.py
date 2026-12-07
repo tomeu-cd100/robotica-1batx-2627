@@ -8,11 +8,36 @@ es desincronitzin. Els camps `avui` i `vocab` estan curats a mà des de les
 guies i fitxes, en llenguatge d'alumne.
 
 La darrera sessió de cada trimestre és la prova pràctica (`"prova": True`).
+
+T2 (7-12-2026): el curs 2026-27 el T2 comença l'11-01-2027 (dilluns 1 h +
+dimarts 1 h, 10 setmanes) i la SA4 passa a 3 sessions. Cada full porta les
+preguntes ✍️ de la pràctica del dia i les dates previstes.
 """
 
-def _s(sa, s, titol, avui, vocab, prova=False):
+def _s(sa, s, titol, avui, vocab, prova=False, practiques="", dates=None,
+       davant=(), darrere=()):
+    """Una sessió. Des del T2 (7-12-2026) els fulls porten preguntes:
+    `davant` (1a hora, dilluns) i `darrere` (2a hora, dimarts) són llistes de
+    preguntes fetes amb L/T/D; `dates` són les dates previstes (dl, dt)."""
     return {"sa": sa, "s": s, "titol": titol, "avui": avui, "vocab": vocab,
-            "prova": prova}
+            "prova": prova, "practiques": practiques, "dates": dates,
+            "davant": list(davant), "darrere": list(darrere)}
+
+
+# Preguntes dels fulls (les ✍️ «Apunta-ho» de cada pràctica, en paper):
+def L(text, linies=2):
+    """Pregunta amb `linies` ratlles de resposta."""
+    return {"tipus": "linies", "text": text, "linies": linies}
+
+
+def T(text, capcalera, files):
+    """Taula per omplir: les cel·les buides ("") són les que omple l'alumne."""
+    return {"tipus": "taula", "text": text, "capcalera": capcalera, "files": files}
+
+
+def D(text, alt_mm):
+    """Caixa amb quadrícula de punts per dibuixar (esquema, diagrama…)."""
+    return {"tipus": "dibuix", "text": text, "alt": alt_mm}
 
 SESSIONS = {
     1: [
@@ -50,40 +75,188 @@ SESSIONS = {
            prova=True),
     ],
     2: [
-        _s("SA4", 1, "El servomotor (la base del braç)",
-           "Controlar l'angle d'un servo amb un potenciòmetre · Centrar els 4 servos del braç (pas 0)",
-           "Servo.h · attach() · write(angle) · map() · pas 0 · alimentació externa"),
-        _s("SA4", 2, "Motor DC i pont H (+ pinça del braç)",
-           "Fer girar un motor endavant i enrere amb seguretat · Muntar i calibrar la pinça del braç",
-           "pont H (L298N) · IN1/IN2 · ENA · PWM · massa comuna · calibratge"),
-        _s("SA4", 3, "Del sensor al braç",
-           "Fer que el braç reaccioni a un objecte · Muntar l'estructura central del MeArm",
-           "ultrasons · mesuraDistancia() · percepció→acció · llindar · millis()"),
-        _s("SA4", 4, "Producte: el braç amb potenciòmetres",
-           "Controlar les 4 articulacions dins del seu rang segur · Documentar i defensar el braç",
-           "rang segur · zona morta · funcions amb paràmetres · angles límit · defensa"),
+        _s("SA4", 1, "El servomotor i el motor DC (la base del braç)",
+           "Controlar l'angle d'un servo amb un potenciòmetre i centrar els 4 servos del braç (pas 0) · "
+           "Fer girar un motor endavant i enrere amb un pont H",
+           "Servo.h · attach() · write(angle) · map() · pas 0 · pont H (L298N) · IN1/IN2 · ENA · massa comuna",
+           practiques="① El servo amb potenciòmetre (dilluns) · ② Motor DC i pont H, passos 1-3 (dimarts)",
+           dates=("11-01", "12-01"),
+           davant=[
+               L("PREDIU: què farà el servo de la base en girar el potenciòmetre? On apuntarà amb el "
+                 "potenciòmetre al 0 i al 1023?", 2),
+               D("Esquema: servo de la base (senyal al pin 9, 5V, GND) i potenciòmetre (pota del mig a A0)", 38),
+               L("Rang d'angles de write(): de ______ a ______ graus. Quina funció reescala 0-1023 → 0-180?", 1),
+               L("Com sap un servo on s'ha d'aturar? Quin és el concepte nou més important d'avui?", 2),
+               T("Pas 0 del taller: marca-ho quan estigui fet (un servo cada vegada, amb write(90))",
+                 ["Servo", "A 90°", "Etiquetat"],
+                 [["Base", "", ""], ["Esquerre", "", ""], ["Dret", "", ""], ["Pinça", "", ""]]),
+           ],
+           darrere=[
+               T("Pont H: canvia IN1 i IN2 i apunta què fa el motor (mai tots dos HIGH!)",
+                 ["IN1", "IN2", "Què fa el motor"],
+                 [["HIGH", "LOW", ""], ["LOW", "HIGH", ""], ["LOW", "LOW", ""]]),
+               L("Com es regula la velocitat del motor? Per quin pin?", 1),
+               L("Per què cal un pont H (driver) per moure un motor? Per què han d'estar units el GND de "
+                 "les piles i el de l'Arduino?", 2),
+           ]),
+        _s("SA4", 2, "Del sensor al braç (+ pinça)",
+           "Fer que el braç reaccioni a un objecte amb l'ultrasons · Muntar i calibrar la pinça (blocs C-D) "
+           "i començar l'estructura central (bloc E)",
+           "ultrasons · mesuraDistancia() · return · percepció→acció · llindar · calibratge · angles límit",
+           practiques="③ Del sensor al braç · taller de la ② (blocs C-D) i bloc E",
+           dates=("18-01", "19-01"),
+           davant=[
+               L("PREDIU: mirant només el loop(), què farà el braç amb la mà a 10 cm? I a 30 cm?", 2),
+               D("Esquema: servos de la base (9) i la pinça (11) amb el portapiles; ultrasons TRIG al 7 i "
+                 "ECHO al 8. Marca la massa comuna", 42),
+               T("Mesura-ho amb el Serial Plotter obert",
+                 ["Objecte a", "Distància mesurada", "Què fa el braç"],
+                 [["5 cm", "", ""], ["15 cm (llindar)", "", ""], ["30 cm", "", ""]]),
+               L("Com sap el braç a quina distància és un objecte? (pensa en el ratpenat)", 2),
+           ],
+           darrere=[
+               L("Què és la massa comuna i per què és important?", 2),
+               L("Què fa el braç quan l'objecte és just a 15 cm? Per què?", 2),
+               T("Taller C-D: angles límit del calibratge (Pràctica 2 · passa'ls al formulari)",
+                 ["Servo", "Mínim (°)", "Màxim (°)"],
+                 [["Pinça (tancada / oberta)", "", ""], ["Esquerre", "", ""], ["Dret", "", ""]]),
+           ]),
+        _s("SA4", 3, "Producte: el braç amb potenciòmetres",
+           "Controlar les 4 articulacions dins del seu rang segur · Acabar el muntatge i el cablatge · "
+           "Defensar el braç en 1 minut",
+           "rang segur · angles límit · zona morta · funcions amb paràmetres · cablatge · defensa",
+           practiques="④ El braç amb potenciòmetres + Entrega final",
+           dates=("25-01", "26-01"),
+           davant=[
+               L("Pseudocodi del control d'UNA articulació (3-5 línies): què llegeixes, com ho converteixes "
+                 "i què fas amb el servo", 4),
+               T("Cablatge definitiu i angles límit (posa'ls a les constants _MIN i _MAX)",
+                 ["Articulació", "Pin servo", "Potenciòmetre", "Mínim (°)", "Màxim (°)"],
+                 [["Base", "", "", "", ""], ["Esquerre", "", "", "", ""],
+                  ["Dret", "", "", "", ""], ["Pinça", "", "", "", ""]]),
+               L("Com has trobat els angles límit i com saps que cap servo no força el topall?", 2),
+           ],
+           darrere=[
+               L("Zona morta triada: ______ °. Què passa amb ZONA_MORTA = 0? Per què has triat aquest valor?", 2),
+               L("Defensa d'1 minut: com funciona el braç i UNA decisió tècnica justificada", 3),
+           ]),
         _s("SA5", 1, "Primers passos amb MicroPython",
            "Escriure el primer programa en Python · Fer un selector d'articulació amb pantalla i botons",
-           "from microbit import * · display.show() · llista · indentació · botons A/B"),
+           "from microbit import * · display.show() · llista · índex · indentació · was_pressed()",
+           practiques="① El selector d'articulació",
+           dates=("01-02", "02-02"),
+           davant=[
+               L("PREDIU: quina lletra surt en engegar? I si prems B cinc vegades?", 2),
+               L("Diferència entre display.show() i display.scroll()", 2),
+               L("Per què ARTICULACIONS[0] és \"B\" i no \"E\"?", 2),
+               L("Per què el programa fa servir was_pressed() i no is_pressed()?", 2),
+           ],
+           darrere=[
+               L("Per què la indentació és important en Python? Què la substitueix a C++?", 2),
+               L("Com tries una articulació amb només dos botons? Explica-ho amb les teves paraules", 2),
+           ]),
         _s("SA5", 2, "La inclinació com a gest",
-           "Llegir l'acceleròmetre amb llindars · Connectar la micro:bit pont al braç",
-           "acceleròmetre · get_x()/get_y() · llindar · was_gesture() · pont P1→D0"),
+           "Llegir l'acceleròmetre i triar un llindar (dilluns) · Fer que el braç obeeixi ordres de text "
+           "pel Monitor sèrie (dimarts)",
+           "acceleròmetre · get_x()/get_y() · llindar · Serial · ordre · protocol d'ordres",
+           practiques="② La inclinació com a gest (dilluns) · ③ El braç obeeix ordres (dimarts)",
+           dates=("08-02", "09-02"),
+           davant=[
+               L("PREDIU: quant valdran x i y amb la placa plana sobre la taula? I de cantell?", 2),
+               T("Valors de l'acceleròmetre",
+                 ["Posició de la placa", "x", "y"],
+                 [["Plana", "", ""], ["Inclinada a la dreta", "", ""], ["Inclinada endavant", "", ""]]),
+               L("Llindar triat: ______. Per què no és 0?", 2),
+               L("Com converteixes un gest de la mà en una ordre? Quin és el concepte nou més important?", 2),
+           ],
+           darrere=[
+               L("PREDIU: si escrius B+ deu vegades, quants graus es mou la base? I amb b+ (minúscula)? I amb X?", 2),
+               T("Dona-li ordres pel Monitor sèrie",
+                 ["Ordre", "Què fa el braç"],
+                 [["B+", ""], ["B-", ""], ["P", ""], ["", ""]]),
+               L("Què és el protocol d'ordres i per què ha de ser el mateix a la micro:bit i a l'Arduino?", 2),
+           ]),
         _s("SA5", 3, "Ràdio: el comandament del braç",
-           "Moure el braç per ràdio des d'una altra micro:bit · Comparar C++ i Python",
-           "radio.on() · radio.config(group) · send() · receive() · protocol d'ordres · taula comparativa"),
+           "Moure el braç per ràdio amb el comandament i el pont cap a l'Arduino · Comparar C++ i Python",
+           "radio.on() · radio.config(group) · send() · receive() · pont P1→D0 · protocol d'ordres",
+           practiques="④ Ràdio: el comandament del braç + Entrega final",
+           dates=("15-02", "16-02"),
+           davant=[
+               L("Pseudocodi del comandament (3-5 línies)", 4),
+               L("PREDIU: la teva placa té GRUP = 10 i la del company GRUP = 12. Què passa quan inclines la teva?", 2),
+               L("Què han de compartir les dues plaques per «sentir-se»? I què ha de ser diferent del dels companys?", 2),
+               L("Instrucció que envia: ____________________   ·   Instrucció que rep: ____________________", 1),
+               D("Esquema del pont: la micro:bit que rep (P1) → D0 de l'Arduino del braç, amb GND comú", 28),
+           ],
+           darrere=[
+               T("El mateix protocol, dos llenguatges: completa la columna de Python",
+                 ["Aspecte", "Arduino (C/C++)", "micro:bit (Python)"],
+                 [["Estructura", "setup() / loop()", ""], ["Final d'instrucció", ";", ""],
+                  ["Blocs de codi", "{ }", ""], ["Declarar una variable", "int aBase = 90;", ""],
+                  ["Comparar un text", "if (ordre == \"B+\")", ""], ["Mostrar un valor", "Serial.println(x)", ""]]),
+           ]),
         _s("SA6", 1, "Llaç obert, llaç tancat i homing",
            "Distingir llaç obert de llaç tancat · Fer el homing del braç amb un final de carrera",
-           "consigna · realimentació · llaç obert/tancat · final de carrera · homing"),
+           "consigna · realimentació · llaç obert/tancat · final de carrera · homing · diagrama de blocs",
+           practiques="① El homing del braç · taller: sensor de col·lisió a la base",
+           dates=("22-02", "23-02"),
+           davant=[
+               L("PREDIU: si has muntat el final de carrera a 30°, en quin mode la base l'acabarà tocant? I si fos a 15°?", 2),
+               L("Zero real de la teva base (a quants graus ha tocat en mode tancat): ______ °", 1),
+               L("Diferència principal entre llaç obert i llaç tancat", 2),
+               D("Diagrama de blocs del teu braç: consigna → comparador (error) → controlador → actuador → "
+                 "sistema, i el sensor que realimenta", 50),
+           ],
+           darrere=[
+               T("El teu braç com a sistema de control",
+                 ["Bloc", "Al meu braç és…"],
+                 [["Consigna", ""], ["Controlador", ""], ["Actuador", ""], ["Sensor", ""]]),
+               L("Què és la realimentació en un sistema de control? Com sap el braç on és quan s'engega?", 2),
+           ]),
         _s("SA6", 2, "Histèresi: la pinça automàtica",
-           "Fer una pinça que no faci «clic-clic» · Entendre per què calen dos llindars",
-           "control tot/res · histèresi · dos llindars · ultrasons · angles límit"),
+           "Fer una pinça que no faci «clic-clic» · Entendre per què calen dos llindars · Deixar els angles "
+           "límit definitius",
+           "control tot/res · histèresi · dos llindars · memòria (estat) · Serial Plotter · angles límit",
+           practiques="② La pinça automàtica · taller: angles límit i cablatge",
+           dates=("01-03", "02-03"),
+           davant=[
+               L("PREDIU: acostes la mà de 20 cm a 3 cm i després l'allunyes. A quina distància es tanca la "
+                 "pinça? A quina s'obre? I amb la mà quieta a 8 cm?", 3),
+               L("Llindars del codi: es tanca a ______ cm  ·  s'obre a ______ cm", 1),
+               D("Dibuixa el cicle d'histèresi: distància (eix X) → pinça oberta/tancada (eix Y), amb els "
+                 "dos llindars i fletxes", 45),
+               L("Què passaria sense histèresi (amb un sol llindar)? Què has vist en treure-la?", 2),
+           ],
+           darrere=[
+               L("Per què serveix la histèresi? Posa un exemple de la vida real (termòstat, nevera…)", 2),
+               T("Taller: angles límit definitius de cada servo",
+                 ["Servo", "Mínim (°)", "Màxim (°)"],
+                 [["Base", "", ""], ["Esquerre", "", ""], ["Dret", "", ""], ["Pinça", "", ""]]),
+           ]),
         _s("SA6", 3, "Màquina d'estats del braç + tancament del producte",
-           "Organitzar el braç en estats (repòs, manual, replay, emergència) · Programar sense bloquejar",
-           "enum · switch · estats · transicions · millis() · emergència"),
+           "Organitzar el braç en estats (repòs, manual, replay, emergència) · Programar sense bloquejar · "
+           "El comandament mana · Defensa de 2-3'",
+           "enum · switch · estats · transicions · millis() · emergència",
+           practiques="③ La màquina d'estats del braç + Entrega final",
+           dates=("08-03", "09-03"),
+           davant=[
+               D("Diagrama d'estats: REPÒS, MANUAL, REPLAY i EMERGÈNCIA (un cercle per estat) i les fletxes "
+                 "amb el que les provoca", 58),
+               L("Una línia per fletxa: ESTAT → ESTAT quan …", 4),
+               L("PREDIU: toques el sensor de col·lisió a mig replay. Què fa el braç? I si el deixes anar "
+                 "però no prems A?", 2),
+           ],
+           darrere=[
+               L("Per què la comprovació de l'emergència va abans del switch i no dins d'un case?", 2),
+               T("Producte: el comandament mana",
+                 ["Ordre", "Quin canvi d'estat fa"],
+                 [["A", ""], ["R", ""], ["G", ""]]),
+               L("Defensa de 2-3': UNA decisió tècnica justificada (per què aquests llindars? per què aquests estats?)", 2),
+           ]),
         _s("SA6", 4, "PROVA PRÀCTICA T2 (individual)",
            "Demostrar tot sol la pinça amb histèresi · Fer el comandament de micro:bit en solitari",
            "histèresi · màquina d'estats · micro:bit · quadern consultable",
-           prova=True),
+           prova=True, dates=("15-03", "16-03")),
     ],
     3: [
         _s("SA7", 1, "Moviment i cinemàtica diferencial",
@@ -133,8 +306,11 @@ PROVES = {
     1: {"titol": "Llum de seguretat intel·ligent",
         "material": "Arduino UNO · protoboard · LDR + 10 kΩ · LED + 220 Ω · polsador · brunzidor · cables",
         "reflexio_final": False},
-    2: {"titol": "Control climàtic + estació remota",
-        "material": "Arduino UNO · ventilador/pont H (o LED PWM) · NTC o potenciòmetre · 2 micro:bit",
+    2: {"titol": "La pinça intel·ligent + el comandament del braç",
+        "material": "Arduino UNO · el teu braç MeArm (o un servo solt fent de pinça) · ultrasons HC-SR04 · "
+                    "LED + 220 Ω · 2 micro:bit",
+        "lliurament": "Deixa-hi el diagrama de blocs de la pinça (Part A) i la taula d'una ordre "
+                      "enviada/rebuda (Part B)",
         "reflexio_final": False},
     3: {"titol": "Robot autònom + sistema connectat",
         "material": "Robot mòbil (el rover del curs, o Imagina 3dBot) · pista de proves · micro:bit",

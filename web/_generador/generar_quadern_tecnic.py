@@ -111,6 +111,27 @@ CSS = """
   .callout { background: #eaf4fb; border-left: 4px solid #2b8ac6;
              padding: 5pt 9pt; margin: 6pt 0; font-size: 9.8pt; }
   strong { font-weight: 700; }
+  /* Fulls amb preguntes (T2 des del 7-12-2026) */
+  .cap .prev { font-size: 8.5pt; color: #2b8ac6; font-weight: 600; margin-left: 8pt; }
+  .pract { font-size: 9.4pt; margin: 0 0 3pt; color: #234; }
+  .preg { margin: 0 0 4pt; }
+  .q { margin: 0 0 3.5pt; page-break-inside: avoid; }
+  .q .qt { font-size: 9.4pt; font-weight: 600; color: #1d3f57; line-height: 1.25; }
+  .q .qt .n { display: inline-block; min-width: 13pt; color: #2b8ac6; }
+  .q .ll { border-bottom: 1px solid #8a97a0; height: 7mm; }
+  table.qtau { width: 100%; border-collapse: collapse; margin-top: 2pt; }
+  table.qtau th, table.qtau td { border: 1px solid #a9b6bf; padding: 0 5pt;
+                                 font-size: 9pt; height: 7mm; text-align: left; }
+  table.qtau thead th { background: #eef3f7; height: 5.5mm; }
+  table.qtau td.pre { color: #333; background: #f7f9fa; font-family: Consolas, monospace;
+                      font-size: 8.6pt; white-space: nowrap; }
+  .q .dib { margin-top: 2pt; overflow: hidden; }
+  .q .dib .dots { height: 100%; }
+  /* Quadrícula que s'ajusta: les files que no hi caben salten a una 2a
+     columna fora de la caixa (flex-wrap), així mai no es veu mitja fila. */
+  .dots.omple { display: flex; flex-direction: column; flex-wrap: wrap;
+                align-content: flex-start; min-height: 15mm; }
+  .dots.omple .df { flex: 0 0 5mm; width: 100%; }
 """
 
 
@@ -134,9 +155,48 @@ def esc(t: str) -> str:
     return html.escape(t, quote=False)
 
 
+def dots_omple(files: int = 60) -> str:
+    """Quadrícula que omple l'espai lliure sense tallar cap fila (vegeu .omple)."""
+    return ('<div class="dots omple">' + ('<div class="df">' + "·" * 37 + "</div>") * files
+            + "</div>")
+
+
+def pregunta(n: int, q: dict) -> str:
+    """Una pregunta del full: ratlles, taula per omplir o caixa de dibuix."""
+    cap = f'<div class="qt"><span class="n">{n}.</span>{esc(q["text"])}</div>'
+    if q["tipus"] == "linies":
+        cos = '<div class="ll"></div>' * q["linies"]
+    elif q["tipus"] == "taula":
+        th = "".join(f"<th>{esc(c)}</th>" for c in q["capcalera"])
+        files = ""
+        for fila in q["files"]:
+            cel = []
+            for j, c in enumerate(fila):
+                if j == 0:
+                    cel.append(f"<td><strong>{esc(c)}</strong></td>" if c else "<td></td>")
+                elif c:
+                    cel.append(f'<td class="pre">{esc(c)}</td>')
+                else:
+                    cel.append("<td></td>")
+            files += "<tr>" + "".join(cel) + "</tr>"
+        cos = f'<table class="qtau"><thead><tr>{th}</tr></thead><tbody>{files}</tbody></table>'
+    else:  # dibuix
+        cos = f'<div class="dib" style="height:{q["alt"]}mm">{dots_omple(14)}</div>'
+    return f'<div class="q">{cap}{cos}</div>'
+
+
+def bloc_preguntes(qs: list[dict], inici: int) -> str:
+    return ('<div class="preg">' + "".join(pregunta(inici + i, q) for i, q in enumerate(qs))
+            + "</div>")
+
+
 def cap_sessio(t: int, i: int, total: int, s: dict, continuacio: bool = False) -> str:
     """Capçalera d'una pàgina de sessió."""
     seg = " · 2a hora" if continuacio else ""
+    if s.get("dates"):
+        dia = (f"dimarts {s['dates'][1]}" if continuacio else f"dilluns {s['dates'][0]}")
+        seg += f'<span class="prev">previst: {dia}</span>'
+
     data = ('' if continuacio else
             '<span class="data">Data: <span class="ratlla"></span></span>')
     return (f'<div class="cap"><div class="fila">'
@@ -175,8 +235,33 @@ def peu_tancament(pendent: bool = True) -> str:
     return "".join(parts)
 
 
+def pagines_sessio_preguntes(t: int, i: int, total: int, s: dict) -> list[str]:
+    """Full amb preguntes (T2): davant = 1a hora (dilluns), darrere = 2a hora
+    (dimarts). Les preguntes són les ✍️ de les pràctiques: s'apunten aquí
+    mentre es treballa i després es passen al formulari de Classroom."""
+    pract = (f'<div class="pract">🧭 <strong>Pràctiques:</strong> {esc(s["practiques"])} '
+             f'— apunta aquí les respostes ✍️ i després passa-les al formulari de Classroom.</div>'
+             if s.get("practiques") else "")
+    davant = (
+        f'<div class="page">{cap_sessio(t, i, total, s)}'
+        f'<div class="avui"><div>🎯 <strong>Avui:</strong> {esc(s["avui"])}</div>'
+        f'<div>📚 <strong>Vocabulari:</strong> <span class="vocab">{esc(s["vocab"])}</span></div></div>'
+        f'{pract}{bloc_preguntes(s["davant"], 1)}'
+        f'<div class="etiq">✍️ Apunts · esquemes · pseudocodi</div>'
+        f'{dots_omple()}</div>')
+    darrere = (
+        f'<div class="page">{cap_sessio(t, i, total, s, continuacio=True)}'
+        f'{bloc_preguntes(s["darrere"], len(s["davant"]) + 1)}'
+        f'<div class="etiq">✍️ Apunts · esquemes · pseudocodi</div>'
+        f'{dots_omple()}'
+        f'{peu_tancament()}</div>')
+    return [davant, darrere]
+
+
 def pagines_sessio(t: int, i: int, total: int, s: dict) -> list[str]:
     """Full d'una sessió normal: davant (1a hora) + darrere (2a hora)."""
+    if s.get("davant") or s.get("darrere"):
+        return pagines_sessio_preguntes(t, i, total, s)
     davant = (
         f'<div class="page">{cap_sessio(t, i, total, s)}'
         f'<div class="avui"><div>🎯 <strong>Avui:</strong> {esc(s["avui"])}</div>'
@@ -196,7 +281,9 @@ def pagines_prova(t: int, i: int, total: int, s: dict) -> list[str]:
     p = PROVES[t]
     cap = (f'<div class="cap"><div class="fila">'
            f'<span class="marca">📓 Quadern tècnic · Trimestre {t}</span>'
-           f'<span class="num">Sessió {i} de {total} · PROVA</span></div>'
+           f'<span class="num">Sessió {i} de {total} · PROVA'
+           + (f'<span class="prev">previst: dilluns {s["dates"][0]} i dimarts {s["dates"][1]}</span>'
+              if s.get("dates") else "") + '</span></div>'
            f'<div class="fila"><span class="titol">🧪 Prova pràctica T{t} — '
            f'«{esc(p["titol"])}»</span>'
            f'<span class="data">Data: <span class="ratlla"></span></span></div></div>')
@@ -205,7 +292,9 @@ def pagines_prova(t: int, i: int, total: int, s: dict) -> list[str]:
         f'<div class="callout"><strong>Pots consultar aquest quadern i els '
         f'esquemes durant la prova.</strong> Material: {esc(p["material"])}. '
         f'La prova és per nivells: el nucli ben fet és un 5-6; cada ampliació '
-        f'puja cap al 7-10.</div>'
+        f'puja cap al 7-10.'
+        + (f' <strong>Lliurament:</strong> {esc(p["lliurament"])}.' if p.get("lliurament") else "")
+        + '</div>'
         f'<div class="etiq">✍️ Full de treball de la prova (esquema · '
         f'pseudocodi · càlculs · anotacions)</div>'
         f'{dots(DOTS_PROVA_DAVANT)}</div>')
@@ -270,6 +359,7 @@ def portada(t: int, sessions: list[dict]) -> str:
 
 
 def pagina_us(t: int, sessions: list[dict]) -> str:
+    amb_preg = any(s.get("davant") for s in sessions)
     files = "".join(
         f'<tr><td class="c"><strong>{s["sa"]} · S{s["s"]}</strong></td>'
         f'<td>{"🧪 " if s["prova"] else ""}{esc(s["titol"])}</td>'
@@ -280,9 +370,15 @@ def pagina_us(t: int, sessions: list[dict]) -> str:
         '<div class="fila"><span class="titol">Com s\'usa i com s\'avalua</span>'
         '</div></div>'
         '<h2>Les 5 regles</h2><ol class="regles">'
-        '<li><strong>Un full per sessió:</strong> davant a la 1a hora, darrere '
-        'a la 2a. Els objectius i el vocabulari ja hi són impresos.</li>'
-        '<li><strong>Escriu a cada sessió, no tot al final.</strong> 2-3 minuts '
+        + ('<li><strong>Un full per setmana:</strong> el davant és el '
+           '<strong>dilluns</strong> (1a hora) i el darrere, el <strong>dimarts</strong> '
+           '(2a hora). Cada full porta les <strong>preguntes ✍️ de la pràctica del '
+           'dia</strong>: respon-les mentre treballes i després passa-les al '
+           'formulari de Classroom. La data prevista és a dalt de cada pàgina.</li>'
+           if amb_preg else
+           '<li><strong>Un full per sessió:</strong> davant a la 1a hora, darrere '
+           'a la 2a. Els objectius i el vocabulari ja hi són impresos.</li>')
+        + '<li><strong>Escriu a cada sessió, no tot al final.</strong> 2-3 minuts '
         'després de cada part és suficient.</li>'
         '<li><strong>Els esquemes i diagrames, a mà</strong> sobre la '
         'quadrícula: circuit, diagrama de flux, pseudocodi.</li>'

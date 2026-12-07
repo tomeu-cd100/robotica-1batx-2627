@@ -27,7 +27,7 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 
 🚩 **Final de la Sessió 3:** formulari de la ④ enviat, **Entrega final** feta i el full del 📓 quadern omplert.
 
-> 🧩 **Sessió 4 (opcional, d'ampliació):** reptes ⭐ de la SA5 o millores del comandament.
+> 🧩 **Sessió 4 (opcional, d'ampliació):** reptes ⭐ de la SA5 o millores del comandament. *Curs 2026-27: el calendari del T2 no té temps per a aquesta sessió; els reptes ⭐ es fan a casa o en acabar abans.*
 
 ## 🏁 Entrega final
 
