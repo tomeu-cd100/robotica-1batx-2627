@@ -15,7 +15,7 @@
 ## Materials per a la sessió
 - 1 Arduino UNO + cable USB (per a demostració i, si n'hi ha, **per alumne/a**).
 - Ordinadors amb accés a **Tinkercad** (tinkercad.com) i a l'**Arduino Web Editor** (`create.arduino.cc/editor`).
-- Projector. **Quadern tècnic en paper** per a cada alumne/a (imprès a doble cara, un full per sessió: [`00_Quadern_tecnic.md`](../00_General/00_Quadern_tecnic.md)).
+- Projector. **Quadern tècnic (25 %):** al T1, les preguntes dels formularis de pràctica i el full resum en paper; al T2 i al T3, el quadern imprès, que es contesta a classe i es passa als formularis. El quadern imprès del T1 és opcional ([`00_Quadern_tecnic.md`](../00_General/00_Quadern_tecnic.md)).
 
 > 💻 **Quina eina de programació?** L'aula treballa amb **Chromebooks**: l'alumnat programa amb l'**Arduino Web Editor** des del navegador, **no** amb l'IDE d'escriptori ([`SA0_guia_web_editor_chromebook.md`](../SA0/SA0_guia_web_editor_chromebook.md); preparació a [`GUIA_INICI_DOCENT.md`](../../GUIA_INICI_DOCENT.md)). Si el teu centre té PC amb l'IDE instal·lat, tot el material funciona igual: només canvia on s'escriu el sketch. Aquesta SA fa servir sobretot **Tinkercad** (simulador), que va igual a totes dues vies.
 
@@ -133,7 +133,7 @@ La SA1 no només respon *"què és un robot?"*: també presenta **com treballare
 | Fitxa-pòster | Anàlisi d'un sistema + dilema ètic (ODS) | CA5.3 | **R4** | Sí |
 | Quadern tècnic | Documentació i reflexió del procés | CA5.1 | **R4** | Sí |
 | Observació d'aula | Cooperació, autonomia, seguretat | CA5.3 | **R5** | Sí |
-| **Prova SA1** (50', individual, en paper; [`Prova_SA1.md`](../../Avaluació/Prova_SA1.md)) — es fa a la **sessió de marge** entre la SA1 i la SA2 | Conceptes (E-P-S, placa, seguretat, mètode) + lectura i escriptura de `Blink` | CA5.1, CA1.1 | — (graella) | **Sí** (Proves pràctiques, 30 % de la dimensió al 1r trimestre) |
+| **Prova SA1** (50', individual, en paper; [`Prova_SA1.md`](../../Avaluació/Prova_SA1.md)) — es fa a la **sessió de marge** entre la SA1 i la SA2 | Conceptes (E-P-S, placa, seguretat, mètode) + lectura i escriptura de `Blink` | CA5.1, CA1.1 | — (graella) | **Sí** (Proves pràctiques, 20 % de la dimensió al 1r trimestre) |
 
 *(CA5.1 = gestionar un projecte tecnològic; CA5.3 = valorar l'impacte ètic/social/ambiental i cooperar. Vegeu [`Programació didàctica/06_Avaluacio_criteris_qualificacio.md`](../../Programació%20didàctica/06_Avaluacio_criteris_qualificacio.md).)*
 

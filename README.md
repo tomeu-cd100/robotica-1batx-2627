@@ -1,8 +1,8 @@
 # Robòtica · 1r de Batxillerat (curs 2026-2027)
 
-Material docent complet per a la matèria optativa **Robòtica** de 1r de Batxillerat (modalitats científica i tecnològica), en el marc de la **LOMLOE** a **Catalunya** (Decret 171/2022).
+Material docent complet per a la matèria optativa **Robòtica** de 1r de Batxillerat (oficial i trimestral, oberta a totes les modalitats, que es fa els tres trimestres), en el marc de la **LOMLOE** a **Catalunya** (Decret 171/2022).
 
-> **2 hores setmanals · curs anual (≈70 h) · nivell alt · en català**
+> **2 hores setmanals · tres trimestres (≈70 h), amb nota pròpia cadascun · nivell alt · en català**
 > Programació real amb **Arduino (C/C++)** i **micro:bit (MicroPython)**, electrònica, sistemes de control i robòtica mòbil.
 
 > 🌐 **Tot el material, com a web navegable:** <https://tomeu-cd100.github.io/robotica-1batx-2627/> — amb **vista Alumnat** (per defecte) i **vista Docent**, cercador i PDF imprimibles. És la manera més còmoda de consultar-lo.
@@ -31,14 +31,14 @@ La matèria s'organitza en **9 situacions d'aprenentatge (SA1-SA9)** distribuïd
 | **`Classes/`** | Material d'aula per SA (guia docent, fitxa d'alumnat, esquemes de connexions i **codi** `.ino`/`.py`), amb `Solucionari/` de les ampliacions («+ repte») de les pràctiques. |
 | **`Reptes/`** | Tres reptes triables (contextos diferents, mateixos continguts) per a cada SA1-SA8, amb el seu `Solucionari/` (versions mínim i ampliat). |
 | **`Simulacions/`** | Circuits i codi en format **Wokwi** (text reproduïble) de les pràctiques i dels reptes, amb enllaços públics interactius. |
-| **`Avaluació/`** | 3 proves pràctiques (una per trimestre), amb enunciat per nivells, graella de correcció i solució orientativa. |
+| **`Avaluació/`** | 5 proves: 3 de pràctiques (una per trimestre), amb enunciat per nivells, graella de correcció i solució orientativa, i 2 en paper al 1r trimestre (Prova SA1 i Prova SA2-SA3). |
 | **`Memòria treball/`** | Registre datat de l'evolució del projecte. |
 
 ---
 
 ## 🧰 Maquinari de referència
 
-Pensat per a kits **Arduino** (UNO i compatibles), **micro:bit** (amb micro:shield), placa **Imagina 3dBot** (robòtica mòbil) i components d'electrònica bàsica (LED, LDR, NTC, servos, pont H L298N, ultrasons HC-SR04…). Es pot treballar sense maquinari amb els simuladors **Tinkercad Circuits** i **Wokwi**.
+Pensat per a kits **Arduino** (UNO i compatibles), **micro:bit** (amb micro:shield), **rover propi** (robòtica mòbil; placa **Imagina 3dBot** de reserva) i components d'electrònica bàsica (LED, LDR, NTC, servos, pont H L298N, ultrasons HC-SR04…). Es pot treballar sense maquinari amb els simuladors **Tinkercad Circuits** i **Wokwi**.
 
 > ℹ️ El codi inclou comentaris en català **sense accents** de manera intencionada, per evitar problemes de codificació a l'IDE d'Arduino i a les plaques.
 

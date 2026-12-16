@@ -40,6 +40,8 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 
 Per preparar-la: repassa les pràctiques ①, ② i ③ i fes el [qüestionari de conceptes](SA3_questionari_conceptes.md).
 
+> 📝 **En acabar la SA3** hi ha també la **Prova SA2-SA3**: individual, en paper, 60', amb el teu full resum. El docent et dirà el dia. A les proves del trimestre: Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %.
+
 ## 📦 Què has d'entregar
 
 | Quan | Què | On |
@@ -51,7 +53,7 @@ Per preparar-la: repassa les pràctiques ①, ② i ③ i fes el [qüestionari d
 | ⭐ | Un repte (opcional) | El docent el valida al [tauler de reptes](../00_General/00_Tauler_reptes.md) |
 | 🤖 | El **tamagotchi**: és el producte d'aquesta SA i el robot del trimestre | [Dossier del tamagotchi](../00_General/00_Projecte_T1_Mascota.md) |
 
-> 📓 El **quadern tècnic** (25 %) són les preguntes de reflexió de cada formulari de pràctica: no cal cap full a part.
+> 📓 **Quadern tècnic (25 %):** al T1, les preguntes dels formularis de pràctica i el teu full resum en paper; al T2 i al T3, el quadern imprès, que contestes a classe i passes als formularis. A les proves pots consultar el full resum (T1) o el quadern imprès (T2 i T3), i els esquemes.
 
 ## 📚 Per repassar a casa
 

@@ -111,6 +111,6 @@ L'objectiu és una finestreta nova, la **número 3**, on el groc fa pampallugues
 ## 🔗 On ho aplicaràs
 
 - **Sessió 3:** el [panell de senyalització](../05_panell_senyalitzacio/EXPLICACIO.md) també té estats (tot correcte, avís, alarma).
-- **SA6:** faràs servir aquesta mateixa idea (una pantalla que diu què toca) en màquines més grans, com un termòstat. La diferència és que el número de la pantalla el canviarà un sensor, no el rellotge.
+- **SA6:** faràs servir aquesta mateixa idea (una pantalla que diu què toca) en màquines més grans, com el braç robòtic. La diferència és que el número de la pantalla el canviarà un sensor, no el rellotge.
 
 > ⭐ **Has acabat abans?** Tria un repte a **[Reptes de la SA2](../../../../Reptes/Reptes_SA2.md)** i, quan el docent te'l validi, pinta l'estrella al [tauler de reptes](../../../00_General/00_Tauler_reptes.md).

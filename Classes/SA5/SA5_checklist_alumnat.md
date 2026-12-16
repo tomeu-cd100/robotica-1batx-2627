@@ -29,4 +29,4 @@
 ## 🆘 Si m'encallo
 Segueixo **DEPURA**: **D**escriu · **E**xamina (errors de Python, **indentació**) · **P**rova una hipòtesi cada cop · **U**bica · **R**epara · **A**punta. Comprovo que el codi és a `main.py`. **Sense placa?** Provo-ho al simulador [python.microbit.org](https://python.microbit.org). Encara encallat? **[Targeta de rescat](../00_General/00_Targetes_rescat.md)** (començo per la 🟢).
 
-> Tens dos o més 🔴? Repassa la Part B i C de la [guia de programació SA0](../SA0/SA0_guia_programacio.md). La **versió nucli** (app amb un sensor o la ràdio + taula comparativa) ja és assoliment satisfactori.
+> Tens dos o més 🔴? Repassa la Part B i C de la [guia de programació SA0](../SA0/SA0_guia_programacio.md). La **versió nucli** (el comandament mou almenys una articulació del braç per ràdio + taula comparativa) ja és assoliment satisfactori.

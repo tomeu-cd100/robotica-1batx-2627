@@ -11,7 +11,7 @@
 |---|---|---|---|
 | **1** | **Graella d'activació** (3 preguntes projectades, tothom escriu, no qualifica) | Primers 5' de cada sessió | És la **memòria del curs**: amb 2 h/setmana, sense repàs espaiat el que s'aprèn a l'octubre s'esborra al febrer. Banc llest per projectar: [`00_Banc_activacio_repas.md`](00_Banc_activacio_repas.md). |
 | **2** | **Predir abans d'executar** (projecta el codi nou i recull prediccions **sense** executar-lo) | ~5' a l'inici de cada modelatge | És el cor de **PRIMM**: predir és el pas que més consolida la comprensió. Sense això, el modelatge és només "mirar codi". |
-| **3** | **2-3 minuts de quadern** al tancament (què he fet, un error i com l'he resolt) | Final de cada sessió | El quadern és el **25 % de la nota** i el material permès a les proves. Si no es reserva el moment, no s'escriu mai. |
+| **3** | **2-3 minuts de quadern** al tancament (què he fet, un error i com l'he resolt) | Final de cada sessió | **Quadern tècnic (25 %):** al T1, les preguntes dels formularis de pràctica i el full resum en paper; al T2 i al T3, el quadern imprès, que es contesta a classe i es passa als formularis. És també el material permès a les proves (llevat de la Prova SA1). Si no es reserva el moment, no s'escriu mai. |
 
 > Si una sessió va malament i només salves aquestes tres coses, **la sessió ha estat correcta**. Tota la resta és millora, no fonament.
 

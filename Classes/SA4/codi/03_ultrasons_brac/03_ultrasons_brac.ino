@@ -5,7 +5,7 @@
   per rebre'l; si no n'hi ha, el brac torna a repos amb la pinca tancada.
   Circuit: servo base=9, servo pinca=11 (piles + GND comu amb l'Arduino);
            ultrasons TRIG=7, ECHO=8, VCC=5V, GND=GND.
-  Quan: S3 - modelatge
+  Quan: S2 - modelatge
 */
 
 #include <Servo.h>

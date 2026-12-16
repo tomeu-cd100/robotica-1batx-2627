@@ -206,7 +206,7 @@ def comprova_cobertura_sa() -> None:
 def comprova_hores() -> None:
     doc = (ARREL / "Programació didàctica" / "08_Sequenciacio_temporal_anual.md")
     text = doc.read_text(encoding="utf-8")
-    hores = [int(m.group(2)) for m in re.finditer(r"\|\s*SA(\d)\s*[*†]?\s*\|[^|]+\|\s*(\d+)\s*\|", text)]
+    hores = [int(m.group(2)) for m in re.finditer(r"\|\s*SA(\d)\s*[*†‡]?\s*\|[^|]+\|\s*(\d+)\s*\|", text)]
     m = re.search(r"Subtotal SA\*\*\s*\|\s*\*\*(\d+)\s*h", text)
     if len(hores) != 9 or not m:
         errors.append(f"[hores] no s'ha pogut llegir la taula del doc 08 (files SA: {len(hores)})")
@@ -214,6 +214,14 @@ def comprova_hores() -> None:
         suma, declarat = sum(hores), int(m.group(1))
         if suma != declarat:
             errors.append(f"[hores] la taula suma {suma} h però declara {declarat} h")
+        # El total del curs ha de quadrar: subtotal de SA + sessions fora de SA
+        # (proves en paper, sessió 0 del rover) + marge.
+        extres = [int(h) for h in re.findall(
+            r"^\|\s*\|\s*\|\s*\|\s*\*\*(?!Subtotal|Total)[^|]+\|\s*\*\*~?(\d+)\s*h\*\*", text, re.M)]
+        tot = re.search(r"\*\*Total\*\*\s*\|\s*\*\*(\d+)\s*h", text)
+        if not tot or declarat + sum(extres) != int(tot.group(1)):
+            errors.append(f"[hores] el total no quadra: {declarat} h de SA + {extres} "
+                          f"≠ {tot.group(1) if tot else '?'} h")
         print(f"3) Hores: {hores} → suma {suma} h (declarat {declarat} h).")
 
 
@@ -239,12 +247,33 @@ def comprova_quadern() -> None:
     doc = (ARREL / "Programació didàctica" / "08_Sequenciacio_temporal_anual.md")
     text = doc.read_text(encoding="utf-8")
     hores = {f"SA{m.group(1)}": int(m.group(2)) for m in
-             re.finditer(r"\|\s*SA(\d)\s*[*†]?\s*\|[^|]+\|\s*(\d+)\s*\|", text)}
+             re.finditer(r"\|\s*SA(\d)\s*[*†‡]?\s*\|[^|]+\|\s*(\d+)\s*\|", text)}
     fallats = 0
     for t, sessions in q.SESSIONS.items():
         per_sa: dict[str, int] = {}
         for s in sessions:
-            per_sa[s["sa"]] = per_sa.get(s["sa"], 0) + 1
+            if not s.get("muntatge"):
+                per_sa[s["sa"]] = per_sa.get(s["sa"], 0) + 1
+        # Sessió 0 de muntatge (fora de cap SA): única, la primera del trimestre,
+        # amb fila pròpia al doc 08 i el títol i les hores del dossier del rover.
+        muntatge = [s for s in sessions if s.get("muntatge")]
+        if t == 3 and not muntatge:
+            errors.append("[quadern] T3: falta la sessió 0 de muntatge del rover")
+            fallats += 1
+        if muntatge:
+            if muntatge != sessions[:1]:
+                errors.append(f"[quadern] T{t}: la sessió 0 ha de ser exactament la primera")
+                fallats += 1
+            s = muntatge[0]
+            fila = re.search(rf"\|\s*\*\*{re.escape(s['titol'])}[^|]*\|\s*\*\*(\d+) h\*\*", text)
+            if not fila or int(fila.group(1)) != 2 * len(muntatge):
+                errors.append(f"[quadern] «{s['titol']}»: el doc 08 no la declara amb 2 h")
+                fallats += 1
+            dossier = (ARREL / "Classes" / "00_General" /
+                       "00_Projecte_T3_Rover.md").read_text(encoding="utf-8")
+            if not re.search(rf"^## {re.escape(s['titol'])} \(2 h\)$", dossier, re.M):
+                errors.append(f"[quadern] «{s['titol']}»: el títol no coincideix amb el dossier del rover")
+                fallats += 1
         for sa, n in per_sa.items():
             if hores.get(sa) != n * 2:
                 errors.append(f"[quadern] {sa}: {n} sessions ({n*2} h) però el "
@@ -255,7 +284,7 @@ def comprova_quadern() -> None:
             fallats += 1
         # Títols coherents amb les guies docents (SA9 usa fases, no capçaleres SESSIÓ).
         for s in sessions:
-            if s["sa"] == "SA9":
+            if s["sa"] == "SA9" or s.get("muntatge"):
                 continue
             guia = (ARREL / "Classes" / s["sa"] /
                     f"{s['sa']}_guia_docent.md").read_text(encoding="utf-8")

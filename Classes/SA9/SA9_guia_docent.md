@@ -1,6 +1,6 @@
 # SA9 · Guia docent — Repte final integrador (opció competició)
 
-**Durada:** 10 h (5 sessions) · **Maquinari:** lliure (Arduino / micro:bit / Imagina 3dBot) · **Llenguatge:** lliure (C/C++ i/o Python)
+**Durada:** 10 h (5 sessions) · **Maquinari:** lliure (Arduino / micro:bit / rover propi; Imagina 3dBot de reserva) · **Llenguatge:** lliure (C/C++ i/o Python)
 **Referència:** [`Programació didàctica/18_SA9_Projecte_final.md`](../../Programació%20didàctica/18_SA9_Projecte_final.md)
 
 > 🧭 **Com s'usa aquesta guia.** **Abans de la SA:** sentit, objectius i materials/plantilles. **A cada sessió:** la seqüència (5 × 2 h) i les orientacions per al docent. **En avaluar:** «Avaluació». **Durant tot el projecte:** pensament computacional i els errors freqüents de gestió.
@@ -78,7 +78,7 @@ El curs acaba amb una prova individual, i això, sol, és un mal final per a un 
 
 - **S4 (deures, en recollir els dossiers):** reparteix (o envia pel Classroom) les dues targetes — [`00_Repas_expres_MicroPython.md`](../00_General/00_Repas_expres_MicroPython.md) (sintaxi + els 5 patrons) i [`00_Repas_expres_Radio.md`](../00_General/00_Repas_expres_Radio.md) (la Part B és, exactament, el patró ràdio: `radio.send("STOP")` en prémer un botó). 10-15' a casa, amb simulador si no tenen placa. **Prioritat:** qui hagi fet el projecte en C++; qui l'ha fet en MicroPython en té prou amb la targeta de ràdio.
 - **S4 (5', dins el tancament, tothom assegut):** «Python flash» col·lectiu — projecta la targeta de ràdio i demana en veu alta: *quines són les tres línies que preparen la ràdio?* (`import radio` · `radio.on()` · `radio.config(group=...)`) → *què retorna `radio.receive()` si no hi ha res?* (`None` — i per això es comprova amb `if msg:`) → *i el `while True:`, hi ha de ser?* (sí: a MicroPython el bucle l'escrius tu, no hi ha `loop()`). Dos o tres ping-pongs reactiven el que la Part B demana.
-- **Qui suspèn l'autotest** de les targetes: que refaci l'activitat 3 de la fitxa de la SA5 (ràdio: dau per ràdio) al simulador abans de la prova.
+- **Qui suspèn l'autotest** de les targetes: que refaci les Pràctiques 2 i 4 de la SA5 (inclinació i ràdio) al simulador abans de la prova.
 
 ## Planificació individual (el que abans eren els rols)
 

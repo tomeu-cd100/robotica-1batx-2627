@@ -1,6 +1,6 @@
 # Prova SA2-SA3 · Guia de correcció (docent)
 
-**Durada:** 60 min · **Individual**, en paper, amb el quadern de treball · **Models:** A i B (mateixa estructura, dades diferents) · **Dificultat:** mitjana (sense càlculs; les preguntes de codi porten esquelet o pista)
+**Durada:** 60 min · **Individual**, en paper, amb el full resum i els esquemes · **Models:** A i B (mateixa estructura, dades diferents) · **Dificultat:** mitjana (sense càlculs; les preguntes de codi porten esquelet o pista)
 
 > Enunciat per imprimir: [`Prova_SA2_SA3.md`](Prova_SA2_SA3.md). **Solucions explicades dels dos models:** [`Prova_SA2_SA3_correccio_comentada.md`](Prova_SA2_SA3_correccio_comentada.md), que és el full que es lliura a l'alumnat **en retornar la prova** (no abans).
 
@@ -10,7 +10,7 @@
 
 La Prova SA1 certificava conceptes de base i la lectura del `Blink`. La **Prova pràctica T1** comprova que l'alumnat sap **muntar i programar**. Aquesta prova mira si cada alumne/a **entén** el que ha fet a la SA2 i la SA3: per què el LED porta resistència, què fa el PWM, què passa quan falta un `break` o per què «s'acaba de prémer» no és el mateix que «està premut».
 
-**Sense càlculs.** A l'aula no s'han fet càlculs de resistències ni de mesures, i per això la prova no en demana. Tot és reconèixer, llegir, predir, depurar i completar.
+**Sense càlculs.** La llei d'Ohm i les mesures amb multímetre es treballen breument a la S1 de la SA2, i no són l'objectiu d'aquesta prova. Tot és reconèixer, llegir, predir, depurar i completar.
 
 Té **14 preguntes en 3 blocs**, en l'ordre «entendre → llegir → fer»: circuits, lectura i predicció de codi, i depuració i creació. Les dues preguntes de crear (P13 i P14) porten **esquelet**, i la detecció de canvis ja els la donem feta. Algunes preguntes porten una trampa coneguda, com el límit `<` vs `<=`, el `break` que falta o el `=` que assigna. La correcció comentada les explica.
 
@@ -18,11 +18,15 @@ Té **14 preguntes en 3 blocs**, en l'ordre «entendre → llegir → fer»: cir
 
 - **Impressió:** obre la pàgina de la prova a la web (vista docent) i imprimeix-la amb el navegador (Ctrl+P, A4). El model B comença sempre en **pàgina nova**. Comprova el rang de pàgines a la previsualització i imprimeix la meitat de còpies de cada model.
 - **Models A/B:** reparteix-los **alternats per taules**.
-- **Quadern de treball, sí; ordinador i mòbil, no.** El quadern serveix per consultar, però no resol la prova: gairebé totes les preguntes demanen aplicar (predir, depurar, completar codi).
+- **Full resum en paper i esquemes, sí; ordinador i mòbil, no.** El full resum (Pràctica 4 de la SA3) serveix per consultar, però no resol la prova: gairebé totes les preguntes demanen aplicar (predir, depurar, completar codi).
 - **Temps:** 60'. Avisa als 12' («hauríeu de ser al Bloc 2») i als 37' («Bloc 3»).
 - **Retorn:** lliura la prova corregida **amb la correcció comentada** i deixa 20-30' de classe perquè cadascú la treballi i escrigui el pla de millora.
 
 ## Avaluació
+
+**On compta:** dimensió **«Proves pràctiques» (20 %)** del 1r trimestre: **Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %**.
+
+**Quan es fa:** en acabar la SA3. Ocupa dues hores de classe (un dilluns i un dimarts): 60' de prova i la resta per al retorn.
 
 | Bloc | Què evidencia | Criteri | Rúbrica |
 |---|---|---|---|
@@ -34,7 +38,7 @@ Té **14 preguntes en 3 blocs**, en l'ordre «entendre → llegir → fer»: cir
 
 **Recuperació:** l'alumnat que no arribi a 5 la repeteix amb **l'altre model** (A ↔ B). Abans de la recuperació, la versió de l'altre model s'ha de fer **sense** la correcció comentada al davant, perquè la correcció explica tots dos models.
 
-**Pla de millora:** com a les altres proves, cadascú escriu al quadern les 3 línies (què m'ha fallat · què practicaré · com ho comprovaré). La correcció comentada acaba amb la taula que els orienta.
+**Pla de millora:** com a les altres proves, cadascú escriu al dors del full resum les 3 línies (què m'ha fallat · què practicaré · com ho comprovaré). La correcció comentada acaba amb la taula que els orienta.
 
 ---
 

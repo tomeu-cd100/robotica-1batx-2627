@@ -4,7 +4,7 @@
   retrocedeix una mica i gira. Control en llac tancat (el sensor decideix).
 
   === PINS (AJUSTAR) ===
-  Quan: S3 - modelatge
+  Quan: S2 (2a hora) - modelatge
 */
 
 const int ESQ_DIR = 4, ESQ_VEL = 5, DRET_DIR = 7, DRET_VEL = 6;

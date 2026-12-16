@@ -33,7 +33,7 @@ La SA0 reuneix en un sol lloc el **vocabulari** i els **conceptes de programaci�
 |---|---|---|---|
 | SA1 | robot, sistema embegut, E-P-S, digital/analògic | esquelet `setup()`/`loop()`, `digitalWrite`, `delay` | `10_SA1...` |
 | SA2 | sortida digital, PWM, LED, resistència, RGB | `analogWrite` (0–255), pins `~` | `11_SA2...` |
-| SA3 | sensor, actuador, debounce, LDR, ultrasons | `analogRead` (0–1023), `if/else`, funcions | `12_SA3...` |
+| SA3 | sensor, actuador, debounce, LDR, pantalla OLED | `analogRead` (0–1023), `if/else`, funcions | `12_SA3...` |
 | SA4 | servo, motor DC, pont H, llibreria | `#include`, llibreria `Servo.h` | `13_SA4...` |
 | SA5 | micro:bit, MicroPython, indentació, ràdio | sintaxi Python, `while True`, `radio` | `14_SA5...` |
 | SA6 | llaç obert/tancat, histèresi, màquina d'estats, P | condicionals encadenats, estats, variables d'estat | `15_SA6...` |

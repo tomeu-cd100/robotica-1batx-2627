@@ -17,7 +17,7 @@ Es revisen **la setmana següent a l'avaluació** de cada trimestre. Cada indica
 | **Distribució de semàfors dels mini-checks** | `Avaluació/Full_seguiment_grup.md` | ≥ ⅓ de 🟡/🔴 en un check | Repesca col·lectiva de 10′ (ja prevista a `00_Mini_checks_individuals.md`) **i** anotar la pràctica com a candidata a revisió |
 | **Ús de targetes de rescat** (quantes i de quin nivell) | Quaderns + graella de grup | Moltes 🔴 al mateix punt | El problema no és de l'alumnat: revisar la pràctica o el modelatge d'aquell pas |
 | **Quadern tècnic al dia** | Revisions R4 | < 70 % al dia | Reservar 5′ de tancament de sessió per al quadern durant 2 setmanes |
-| **Participació equilibrada a les defenses** (qui parla, qui respon preguntes, per gènere i perfil) | Observació amb `00_Guia_defensa_oral.md` | Desequilibri sistemàtic | Aplicar les pautes coeducatives de `04_Metodologia.md` §4.6 (torns, «qui no ha programat la part, la defensa») |
+| **Participació equilibrada a les defenses** (qui parla, qui respon preguntes, per gènere i perfil) | Observació amb `00_Guia_defensa_oral.md` | Desequilibri sistemàtic | Aplicar les pautes coeducatives de `04_Metodologia.md` §4.6 (torns de paraula i preguntes repartides) |
 
 ## 2. Qüestionari a l'alumnat (final de cada trimestre)
 

@@ -11,7 +11,7 @@ Tria un repte segons la teva ambició. Tots integren electrònica + programació
 4. **Semàfor adaptatiu:** màquina d'estats amb polsador de vianants.
 
 ## Nivell ⭐⭐ (cal integrar diversos mòduls)
-5. **Robot seguidor de línia** amb cronòmetre i millores (Imagina 3dBot).
+5. **Robot seguidor de línia** amb cronòmetre i millores (amb el rover).
 6. **Robot evita-obstacles** amb estratègia de navegació.
 7. **Sistema domòtic:** llum + clima + alarma controlats i monitorats.
 8. **Mà/braç robòtic** amb diversos servos per a una tasca (classificar, saludar).

@@ -119,11 +119,16 @@
 
 **Sense graella d'activació ni mini-check** (el mini-check va ser a la S3). Qui acabi abans: ampliacions de la mateixa prova o reptes ⭐ de la SA.
 
+### Prova SA2-SA3 (en acabar la SA3)
+
+> 📝 [`Prova_SA2_SA3`](../../Avaluació/Prova_SA2_SA3.md): individual, en paper, models A/B, amb el full resum i els esquemes. Es fa **en acabar la SA3**, fora de les seves 8 h, i ocupa **dues hores de classe** (un dilluns i un dimarts): 60' de prova i la resta per al retorn amb la [correcció comentada](../../Avaluació/Prova_SA2_SA3_correccio_comentada.md) i el pla de millora. Pesos dins de «Proves pràctiques» (20 %): **Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %**. Graella: [`Prova_SA2_SA3_solucionari`](../../Avaluació/Prova_SA2_SA3_solucionari.md).
+
 ### Mapa d'avaluació (traçabilitat)
 | Instrument | Què evidencia | Criteri | Rúbrica |
 |---|---|---|---|
 | Producte: **el tamagotchi** (**S3**) | Necessitats, botons, sensors i estats + fitxa de personalitat | CA1.1, CA2.1, CA2.2 | Rúbrica del robot (dossier) |
 | **Prova T1 (S4, individual)** | Circuit + codi + documentació en solitari | CA1.1, CA2.1, CA2.2 | R1, R2, R4 |
+| **Prova SA2-SA3** (en acabar la SA) | Entendre, llegir i depurar circuits i codi, en paper | CA1.1, CA2.1, CA2.2 | R1, R2 (orientatives) |
 | Quadern tècnic (25 %) = **mitjana dels formularis de pràctica** (P1, P2, P3, P4), cadascun sobre 33 punts a Classroom | Respostes ✍️ de cada pràctica (taula de lectures, funció, mascota) + pregunta de reflexió | CA1.1, CA2.2 | **R4** |
 | Observació + depuració sèrie | Ús del monitor/traçador, divisor de tensió | CA2.2 | R2 |
 | Ajuda entre iguals i **revisió creuada** de codi | Cooperació sense producte compartit: línia d'ajuda del quadern + una millora concreta i un dubte al company | CA5.3 | **R5** |
@@ -135,7 +140,7 @@
 |---|---|---|
 | El polsador "salta" sol | Sense *debounce* o sense *pull-up* | Usar `INPUT_PULLUP` i antirebot. |
 | Lectura analògica sempre 0 o 1023 | Divisor mal connectat | Revisar la resistència de 10 kΩ i el punt mig al pin analògic. |
-| Distància sempre 0 o molt gran | TRIG/ECHO intercanviats | Verificar TRIG (sortida) i ECHO (entrada). |
+| (Repte B) Distància sempre 0 o molt gran | TRIG/ECHO intercanviats | Verificar TRIG (sortida) i ECHO (entrada). |
 | El LED no regula amb el potenciòmetre | Pin de sortida sense PWM | LED en pin `~` i usar `map()` a 0-255. |
 | Al tamagotchi, una necessitat cau a 0 de cop | Es resta a cada volta del `loop()` (centenars de vegades per segon) | Restar només dins de `baixaAmbElTemps()` (amb `millis()`), o amb un temps d'espera com l'espant del soroll. |
 
@@ -155,7 +160,7 @@
 | Via | Mesura |
 |---|---|
 | **Bastida** (qui s'encalla) | Començar amb el **polsador** (digital) abans de l'analògic; al tamagotchi, començar per la versió nucli (MENJAR ja fet + JUGAR + la llum); l'**esquelet amb `// TODO`** del llum automàtic a la secció «Si t'encalles» de la [pàgina de la pràctica d'entrades analògiques](codi/02_potenciometre_ldr/EXPLICACIO.md); ajuda puntual d'un company que ja ho tingui resolt. |
-| **+ Ampliació** (qui va sobrat) | Mitjana de 3 mesures, detectar acostament/allunyament; reptes ⭐ de [`Reptes/Reptes_SA3.md`](../../Reptes/Reptes_SA3.md). |
+| **+ Ampliació** (qui va sobrat) | Afegir un sensor o un estat més al tamagotchi; reptes ⭐ de [`Reptes/Reptes_SA3.md`](../../Reptes/Reptes_SA3.md). |
 | **Representació múltiple** | Esquema, **Serial Plotter** (dada visual), simulació Wokwi, codi comentat. |
 | **Implicació** | Cada alumne/a tria llindars i el tipus d'avís del seu producte. |
 

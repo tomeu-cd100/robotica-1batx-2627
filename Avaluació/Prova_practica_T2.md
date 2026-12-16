@@ -1,7 +1,7 @@
 # Prova pràctica — Trimestre 2 (SA4-SA6)
 ## "La pinça intel·ligent + el comandament del braç"
 
-**Durada:** una sessió sencera — **la S4 de la SA6**. Compta **~80-85' reals de prova**: la sessió de 2 h dona ~95-105' efectius i les instruccions (5-10') i la recollida (10') en surten. El **nucli (histèresi) està calibrat per a ~60'**; les ampliacions són per a qui acabi abans · **Individual** · **Material:** Arduino UNO + el teu braç MeArm (o, si no és disponible, un servo solt fent de pinça) + ultrasons HC-SR04 + LED amb 220 Ω; 2 micro:bit. Es permet consultar esquemes i quadern.
+**Durada:** una sessió sencera — **la S4 de la SA6**, en dos dies: **Part A el dilluns i Part B el dimarts**, ~45-50' de prova cadascuna (les instruccions i la recollida surten de la resta de l'hora). El codi de la Part A es lliura el dilluns i no es toca el dimarts. El nucli és el que s'ha de prioritzar; les ampliacions són per a qui acabi abans · **Individual** · **Material:** Arduino UNO + el teu braç MeArm (o, si no és disponible, un servo solt fent de pinça) + ultrasons HC-SR04 + LED amb 220 Ω; 2 micro:bit. Es permet consultar el quadern imprès i els esquemes.
 
 ### Competències i criteris avaluats
 - **CE-R3** (control) → CA3.1 · **CE-R1** (programar) → CA1.1, CA1.2
@@ -11,14 +11,16 @@
 
 ## Enunciat (dues parts)
 
-### PART A — La pinça intel·ligent amb Arduino (nucli, 6 punts)
+### PART A — La pinça intel·ligent amb Arduino (dilluns · 6 punts)
 Programa la **pinça automàtica** de l'estació de recollida:
 1. Llegeix la distància amb l'ultrasons (TRIG = 7, ECHO = 8) i mou el servo de la pinça (D11).
 2. **Nivell satisfactori:** control **tot/res amb histèresi**: la pinça es tanca quan l'objecte és a menys d'un llindar i només s'obre quan s'allunya més d'un altre llindar (tria'ls i justifica'ls).
 3. **Ampliació (notable):** afegeix un **indicador** d'estat (LED al D5: encès = pinça tancada).
 4. **Ampliació (excel·lent):** fes que la pinça **no salti**: s'acosta a l'angle objectiu amb **control proporcional** (cada volta, una fracció `K` de l'error) i mostra l'angle i l'objectiu al **Serial Plotter**.
 
-### PART B — El comandament amb micro:bit (3 punts + 1 de documentació)
+> ⚠️ El control proporcional és **ampliació** (2 punts, nivell excel·lent): no s'ha treballat amb tothom. Sense aquests 2 punts encara pots arribar a un 8.
+
+### PART B — El comandament amb micro:bit (dimarts · 3 punts + 1 de documentació)
 
 > 🐍 Fa setmanes que treballes en C++: **repassa MicroPython abans de la prova** amb la targeta `Classes/00_General/00_Repas_expres_MicroPython.md` (el docent la reparteix a la S2 de la SA6).
 

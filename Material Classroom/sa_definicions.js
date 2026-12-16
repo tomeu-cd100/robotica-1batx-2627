@@ -1,3 +1,10 @@
+// OBSOLET (2026-12-16): aquestes definicions ja no reflecteixen les fitxes
+// actuals (des del novembre del 2026 el curs fa un formulari per practica:
+// vegeu practiques_definicions.js). Es conserva nomes perque l'importen
+// crear_mearm_classroom.js, actualitzar_fitxes_individual.mjs i
+// actualitzar_form_fitxa_sa.mjs. NO els executis ni el facis servir per crear
+// ni actualitzar formularis.
+//
 // Definicions dels Forms de les fitxes base SA1-SA9.
 // Transcripció fidel de Classes/SAn/SAn_fitxa_alumnat.md:
 // - Activitats -> preguntes (obertes; les pràctiques com a instruccions).

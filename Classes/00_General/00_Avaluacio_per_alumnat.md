@@ -6,18 +6,20 @@
 
 ## 1 · D'on surt la nota (les 4 parts)
 
+**Cada trimestre té la seva nota**, independent de les altres, amb aquestes 4 parts aplicades a les SA d'aquell trimestre. No hi ha cap nota mitjana de tot el curs.
+
 | Part | Pes | Què hi entra | Com anar-hi bé |
 |---|---|---|---|
-| **Projectes i productes** | **45 %** | El producte de cada SA (panell, alarma, braç robòtic, sistema de control, robot…) i la seva defensa. | Fes-lo funcionar, però sobretot **entén-lo**: a la defensa t'ho preguntaran. |
-| **Quadern tècnic i pràctiques** | **25 %** | El teu [**quadern imprès**](00_Quadern_tecnic.md) (un per trimestre, un full per sessió): apunts, pseudocodi, esquemes, errors i com els has resolt, reflexions. | **Escriu-hi cada sessió** (no tot al final). Un error ben documentat hi suma. |
-| **Proves pràctiques** | **20 %** | Una prova per trimestre (T1, T2, T3), integrada a l'última sessió de SA3, SA6 i SA9. Al 1r trimestre, a més, la **Prova SA1** (50', en paper, a la sessió de marge entre la SA1 i la SA2). | Practica **tot sol** abans: els mini-checks t'avisen a temps de com vas. |
+| **Projectes i productes** | **45 %** | El producte de cada SA (panell, tamagotchi, braç robòtic, sistema de control, robot…) i la seva defensa. | Fes-lo funcionar, però sobretot **entén-lo**: a la defensa t'ho preguntaran. |
+| **Quadern tècnic i pràctiques** | **25 %** | Al T1, les preguntes dels formularis de pràctica i el teu full resum en paper; al T2 i al T3, el [**quadern imprès**](00_Quadern_tecnic.md), que contestes a classe i passes als formularis. | **Escriu-hi cada sessió** (no tot al final). Un error ben documentat hi suma. |
+| **Proves pràctiques** | **20 %** | Una prova per trimestre (T1, T2, T3), integrada a l'última sessió de SA3, SA6 i SA9. Al 1r trimestre, a més, dues proves en paper: la **Prova SA1** (50', entre la SA1 i la SA2) i la **Prova SA2-SA3** (60', en acabar la SA3). Aquell trimestre, aquest 20 % es reparteix així: Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %. | Practica **tot sol** abans: els mini-checks t'avisen a temps de com vas. |
 | **Actitud, cooperació i autoregulació** | **10 %** | Com ajudes i et deixes ajudar, com gestiones els errors, el material i els terminis. | Fes les revisions creuades de veritat, anota al quadern qui t'ha ajudat i a qui has ajudat, i quan t'encallis aplica DEPURA abans de rendir-te. |
 
 ## 2 · Amb quina escala se't valora
 
 Tot es valora amb **rúbriques de 4 nivells** que veuràs **abans** de començar cada producte:
 
-**Insuficient** (0-4) · **Suficient/Bé** (5-6) · **Notable** (7-8) · **Excel·lent** (9-10). La teva **nota és el número** (0-10); els noms només indiquen la banda.
+**Insuficient** (0-4) · **Suficient/Bé** (5-6) · **Notable** (7-8) · **Excel·lent** (9-10). La teva **nota és el número**; els noms només indiquen la banda. Els productes i les tasques es corregeixen de 0 a 10, però la nota del trimestre que surt al butlletí va **de l'1 al 10, sense decimals**: si el càlcul dona un 0, al butlletí hi ha un 1.
 
 Les 5 rúbriques del curs, en una línia cadascuna:
 
@@ -35,7 +37,7 @@ Les 5 rúbriques del curs, en una línia cadascuna:
 
 | Activitat | Per a què serveix |
 |---|---|
-| **Prova diagnòstica** (SA1) | Saber d'on parteix cadascú i fer parelles equilibrades. |
+| **Prova diagnòstica** (SA1) | Saber d'on parteix cadascú i repartir bé l'ajuda. |
 | **Graella d'activació** (cada sessió) | Recordar el que vas aprendre fa setmanes perquè no s'esborri. Respondre-la malament **no penalitza**: avisa. |
 | **Mini-check individual** (un per SA) | 10 minuts de codi tot sol. És el teu **radar**: et diu si vas bé abans que ho digui una prova. |
 | **Qüestionari de repàs** (un per SA, al Classroom) | Autocorrectiu i **repetible**: fes-lo en tancar la SA i torna-hi setmanes després perquè no s'esborri. Si al mini-check vas treure 🔴, comença per aquí. |
@@ -55,13 +57,13 @@ En aquesta matèria **equivocar-se és part del contingut**: tot falla la primer
 ## 5 · Les proves pràctiques (una per trimestre)
 
 - **Les tres proves es fan individualment**; a la T3 (robot) la part de micro:bit es fa a la taula i la part de robot **per torns a la pista** (estacions rotatives).
-- **Pots consultar el teu quadern i els esquemes** durant la prova: no s'avalua la memòria, sinó que sàpigues fer i trobar. (Un [quadern](00_Quadern_tecnic.md) ben portat és el teu millor material permès — per això és **en paper**.)
+- **Pots consultar** el teu full resum en paper (T1 i Prova SA2-SA3) o el [quadern imprès](00_Quadern_tecnic.md) (T2 i T3), i els esquemes: no s'avalua la memòria, sinó que sàpigues fer i trobar. L'única excepció és la **Prova SA1**, que es fa sense apunts.
 - Estan **per nivells**: el nucli ben fet és un 5-6; cada ampliació puja cap al 7-10. Tria fins on arribes.
 - Després de cada prova escriuràs el **pla de millora personal** (3 línies): què m'ha fallat, què practicaré, com ho comprovaré. Es reprèn a l'inici de la SA següent.
 
 ## 6 · Si una SA no et surt bé
 
-La recuperació és **millorar el producte o el codi** dins del termini (cultura de prototip: itera!), no un examen memorístic. Parla amb el docent, pacta què has de millorar i lliura-ho.
+Abans de tancar el trimestre pots **millorar el producte o el codi** dins del termini (cultura de prototip: itera!). Parla amb el docent, pacta què has de millorar i lliura-ho.
 
 **Si suspens el trimestre:** la primera setmana del següent rebràs un **pla de recuperació** d'una pàgina amb què tens pendent, què has de lliurar i la data límit (3 setmanes). Segons què hagi fallat: repetir la **prova** (versió equivalent), **millorar el producte** i defensar-lo (5'), o posar el **quadern al dia**. La nota nova **substitueix** la vella. Al juny, el **projecte final (SA9)** és la primera via per certificar el que tinguis pendent; si no n'hi ha prou, hi ha una **prova pràctica global** amb el mateix format nucli/ampliacions de sempre.
 

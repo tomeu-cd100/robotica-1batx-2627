@@ -42,7 +42,7 @@ En finalitzar el curs, l'alumnat ha de ser capaç de:
 1. Explicar l'arquitectura d'un **sistema embegut** (microcontrolador, entrades, sortides, alimentació) i el flux de senyal.
 2. Escriure programes en **C/C++ (Arduino)** amb variables, tipus, estructures de control, funcions i ús de llibreries.
 3. Escriure programes en **MicroPython (micro:bit)** i comparar paradigmes amb C/C++.
-4. Dissenyar i muntar **circuits** amb sensors (analògics i digitals) i actuadors (LED, servos, motors DC, relés) de manera segura.
+4. Dissenyar i muntar **circuits** amb sensors (analògics i digitals) i actuadors (LED, servos, motors DC) de manera segura.
 5. Implementar **sistemes de control** senzills (llaç obert/tancat, màquines d'estats, regulació proporcional bàsica).
 6. Programar un **robot mòbil** perquè segueixi trajectòries, eviti obstacles o segueixi una línia mitjançant algorismes.
 7. Aplicar **tecnologies emergents** (telemetria, IoT, introducció a la IA) al control d'un sistema.

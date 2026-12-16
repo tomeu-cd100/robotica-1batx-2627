@@ -1,14 +1,14 @@
 # SA7 · Checklist docent — Robòtica mòbil: cinemàtica i trajectòries
 
-**8 h (4 sessions) · Imagina 3dBot (Arduino) + sensors IR i ultrasons · Criteris CA1.1, CA3.1, CA4.1 · Rúbriques R1 (codi), R3 (robot/control), R4 (documentació)**
+**6 h (3 sessions) + sessió 0 de muntatge (2 h) · Rover propi (UNO + L298N) + sensors IR i ultrasons; 3dBot de reserva · Criteris CA1.1, CA3.1, CA4.1 · Rúbriques R1 (codi), R3 (robot/control), R4 (documentació)**
 
 > Eina d'acció d'una cara. Condensa la [`SA7_guia_docent.md`](SA7_guia_docent.md). Marca `[x]` a mesura que ho tinguis fet.
  **Quan s'usa:** imprimeix-lo en **preparar la SA** (§1) i tingues-lo **a taula a cada sessió** (§2–§4).
 
 ## 🧰 1. Logística prèvia (preparar abans de començar la SA)
 - [ ] **Un robot per alumne/a** amb piles/bateria a punt i cable de programació:
-  - **amb fil conductor** → el **rover** de cada alumne/a, muntat a la **sessió 0** ([dossier T3](../00_General/00_Projecte_T3_Rover.md)); la 3dBot queda de reserva
-  - **sense fil conductor** → Imagina 3dBot muntada per alumne/a
+  - el **rover** de cada alumne/a, muntat a la **sessió 0** ([dossier T3](../00_General/00_Projecte_T3_Rover.md))
+  - **reserva** → Imagina 3dBot, per si un rover falla
 - [ ] Sensors de línia IR + ultrasons segons dotació
 - [ ] ⚙️ **Pins i funció `motors()` fixats una sola vegada**:
   - 3dBot → comprovar el manual de pins de la placa (bloc `// === PINS (AJUSTAR) ===` de cada `.ino`), depèn del model
@@ -25,15 +25,15 @@
 - [ ] `01_moviment_basic`: funcions de moviment; girar = rodes a velocitats/sentits diferents
 - ⚠️ *Error:* no va recte per motors desiguals (cal calibrar)
 
-**Sessió 2 — Trajectòries programades**
+**Sessió 2, 1a hora — Trajectòria programada**
 - [ ] `02_trajectoria_quadrat`: seqüència + temps; **calibrar el gir de 90°**
 - ⚠️ *Clau:* el control per temps és imprecís (depèn de bateria/superfície) → connexió realimentació SA6
 
-**Sessió 3 — Evitar obstacles (comportament reactiu)**
+**Sessió 2, 2a hora — Evitar obstacles (comportament reactiu)**
 - [ ] `03_evita_obstacles`: percepció→decisió→acció amb ultrasons (llaç tancat, SA6)
 - ⚠️ *Error:* estratègia massa simple → es queda encallat
 
-**Sessió 4 — Seguidor de línia + repte de pista**
+**Sessió 3 — Seguidor de línia + repte de pista**
 - [ ] **Mini-check individual** a l'inici (10', no qualifica): `loop()` reactiu amb funcions donades (substitueix la graella d'activació)
 - [ ] `04_seguidor_linia`: calibrar llindar IR; lògica de correcció
 - [ ] **Repte de pista:** completar el recorregut, **mesurar temps** i **iterar**

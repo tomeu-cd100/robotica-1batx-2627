@@ -20,7 +20,7 @@ Els sabers s'organitzen en **sis blocs**, coherents amb el bloc *Automatització
 - Ús de llibreries.
 
 ## Bloc C · Electrònica: sensors i actuadors
-- Sortides digitals i **PWM**: LED, intensitat, to (piezo), relés.
+- Sortides digitals i **PWM**: LED, intensitat, to (piezo).
 - Entrades digitals: polsadors, *pull-up/pull-down*, antirebot (*debounce*).
 - Entrades analògiques: potenciòmetres, LDR, NTC, sensors de la gamma Keyestudio.
 - Actuadors de moviment: **servomotor**, **motor DC**, driver/pont H.

@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** el **producte de la SA**: entrenar un classificador amb exemples teus, descobrir quan falla i per què, i reflexionar sobre les dades i la privacitat.
 
-⏱️ La segona part de la Sessió 3 (~50')
+⏱️ La segona part de la Sessió 2 (~50')
 
 📦 Un ordinador o tauleta amb càmera o micròfon i navegador ([teachablemachine.withgoogle.com](https://teachablemachine.withgoogle.com))
 
@@ -75,6 +75,6 @@ Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara i 
 
 **Temporització (~50'):** demo del cicle (10') · recollir i entrenar (15') · provar i trencar-lo (10') · millorar (5') · reflexió (10').
 
-**Currículum:** CA5.1 (IA aplicada), CA5.3 (biaix, dades, privadesa). Rúbriques: R3 (el classificador funciona i s'itera) i R4 (documentació i reflexió).
+**Currículum:** CA4.2 (IA aplicada), CA5.3 (biaix, dades, privadesa). Rúbriques: R3 (el classificador funciona i s'itera) i R4 (documentació i reflexió).
 
 </div>

@@ -11,8 +11,8 @@
 ## ✅ Abans d'acabar aquesta SA he de…
 - [ ] Programar **moviments** amb funcions i entendre la cinemàtica diferencial (S1)
 - [ ] Fer una **trajectòria** (quadrat) i **calibrar** el gir de 90° (S2)
-- [ ] Aconseguir un **evita-obstacles** i dibuixar-ne la decisió (percepció→acció) (S3)
-- [ ] Fer un **seguidor de línia**, completar el **repte de pista** i **mesurar temps** (S4)
+- [ ] Aconseguir un **evita-obstacles** i dibuixar-ne la decisió (percepció→acció) (S2)
+- [ ] Fer un **seguidor de línia**, completar el **repte de pista** i **mesurar temps** (S3)
 - [ ] ✏️ Escriure **un repte a full en blanc** (només pseudocodi + full-xuleta, editor buit) — entrenament per a la SA9
 - [ ] Lliurar el **comportament autònom** + el **registre d'iteracions** → *R1, R3, R4*
 - [ ] Haver enviat els **formularis de Classroom** i la **foto** de les Pràctiques 1, 2, 3 i 4 (cadascun en acabar la seva pràctica) i l'**Entrega final**

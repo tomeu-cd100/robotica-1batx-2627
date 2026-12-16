@@ -12,7 +12,7 @@
 
 ---
 
-## Activitat 1 · Telemetria (S1)
+## Activitat 1 · Telemetria (S1, 1a hora)
 0. **PREDIU** (abans d'executar): mirant [`01_telemetria_emissor.py`](codi/01_telemetria_emissor.py) i [`02_telemetria_receptor.py`](codi/02_telemetria_receptor.py), què creus que mostrarà la placa receptora? ____________________
 1. Carrega [`01_telemetria_emissor.py`](codi/01_telemetria_emissor.py) i [`02_telemetria_receptor.py`](codi/02_telemetria_receptor.py) en **les teves dues plaques** (mateix `group` a totes dues, i **diferent del dels companys**: fes servir el teu número de llista) i **comprova** la predicció.
 2. Quines magnituds envies? __________________ Cada quant? __________
@@ -28,8 +28,8 @@
 
 4. **Repte:** envia dues magnituds etiquetades (`T:..`, `L:..`). **+ Repte:** alerta per llindar.
 
-## Activitat 2 · Disseny IoT (S2, després de l'auditoria)
-A la S2 has **auditat** un producte del mercat ([SA8_auditoria_iot.md](SA8_auditoria_iot.md)). Ara canvia de bàndol: dissenya un sistema IoT del teu entorn (hort, aula, casa...) **que passaria la teva pròpia auditoria**:
+## Activitat 2 · Disseny IoT (S1, després de l'auditoria)
+A la S1 has **auditat** un producte del mercat ([SA8_auditoria_iot.md](SA8_auditoria_iot.md)). Ara canvia de bàndol: dissenya un sistema IoT del teu entorn (hort, aula, casa...) **que passaria la teva pròpia auditoria**:
 
 | Element | La teva proposta |
 |---|---|
@@ -41,7 +41,7 @@ A la S2 has **auditat** un producte del mercat ([SA8_auditoria_iot.md](SA8_audit
 | Un risc de privacitat/seguretat | |
 | Una mesura per reduir-lo (minimitzar, xifrar, no conservar…) | |
 
-## Activitat 3 · Introducció a la IA (S3)
+## Activitat 3 · Introducció a la IA (S2)
 1. Carrega [`03_ia_gestos.py`](codi/03_ia_gestos.py). Quins gestos classifica? ____________________
 2. Quina diferència hi ha entre **regles fetes a mà** i **aprenentatge automàtic**? ____________
 3. **De regles a ML real:** fes la pràctica [`SA8_practica_teachable_machine.md`](SA8_practica_teachable_machine.md) (entrena un classificador amb **exemples**). Quantes classes has fet servir i quants exemples per classe? __________
@@ -55,9 +55,9 @@ A la S2 has **auditat** un producte del mercat ([SA8_auditoria_iot.md](SA8_audit
 **Autoavaluació** (situa't; la nota és 0-10):
 | Criteri | Nivell |
 |---|---|
-| El sistema connectat / classificador funciona (R1, R3) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| El disseny IoT considera riscos i privacitat (R3) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| La reflexió ètica és argumentada (R4) | ☐ NA ☐ AS ☐ AN ☐ AE |
+| El sistema connectat / classificador funciona (R1, R3) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| El disseny IoT considera riscos i privacitat (R3) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| La reflexió ètica és argumentada (R4) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
 
 ---
 
@@ -65,10 +65,10 @@ A la S2 has **auditat** un producte del mercat ([SA8_auditoria_iot.md](SA8_audit
 
 El sistema és **teu**: tu escrius l'emissor i el receptor, tu fas l'auditoria i tu entrenes el classificador. La cooperació no és repartir-se la feina, sinó **fer avançar els altres**. Apunta a cada sessió qui t'ha ajudat i a qui has ajudat (és el mateix que va al quadern):
 
-| | S1 | S2 | S3 |
-|---|---|---|---|
-| Qui m'ha ajudat i en què | | | |
-| A qui he ajudat i com | | | |
+| | S1 | S2 |
+|---|---|---|
+| Qui m'ha ajudat i en què | | |
+| A qui he ajudat i com | | |
 
 ---
 

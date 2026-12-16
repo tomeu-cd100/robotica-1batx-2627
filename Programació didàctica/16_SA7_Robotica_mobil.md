@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | **Trimestre** | 3r |
-| **Durada** | 8 h (4 sessions) |
-| **Maquinari** | Placa Imagina 3dBot (Arduino) + sensors de línia/distància |
+| **Durada** | 6 h (3 sessions) + sessió 0 de muntatge (2 h) |
+| **Maquinari** | **Rover propi** (Arduino UNO + L298N) + sensors de línia/distància; Imagina 3dBot de reserva |
 | **Llenguatge** | C/C++ |
 
 ## Vincle competencial
@@ -24,23 +24,21 @@ Robòtica mòbil; xassís i rodes; **cinemàtica diferencial**; algorismes de co
 ## Repte/pregunta inicial
 > *"Com fa un robot per girar exactament 90° i per no xocar mai?"*
 
-> 🤖 **Fil conductor de robots:** amb el fil conductor actiu
-> ([`Classes/00_General/00_Fil_conductor_robots.md`](../Classes/00_General/00_Fil_conductor_robots.md)),
+> 🤖 **Fil conductor de robots**
+> ([`Classes/00_General/00_Fil_conductor_robots.md`](../Classes/00_General/00_Fil_conductor_robots.md)):
 > el trimestre s'obre amb una **sessió 0 (2 h)** de muntatge del rover propi
 > (pla detallat al
 > [dossier T3](../Classes/00_General/00_Projecte_T3_Rover.md), secció
-> «Sessió 0 de muntatge»), abans de la sessió 1; les 2 h surten de comprimir
-> SA8 de 6 a 4 h. La SA es fa amb el **rover propi**; la Imagina 3dBot queda
-> de reserva.
+> «Sessió 0 de muntatge»), abans de la sessió 1. La SA es fa amb el **rover
+> propi**; la Imagina 3dBot queda de reserva.
 
 ## Seqüència de sessions
 
 | Sessió | Activitats |
 |---|---|
-| **1** | «Flash de trasllat» de represa (5': el termòstat de SA6 traduït al domini del robot). Control bàsic de motors del 3dBot: funcions `endavant()`, `gira()`, `atura()`. Cinemàtica diferencial. |
-| **2** | **Trajectòria programada**: full de càlcul previ (perímetre de roda, velocitat, temps teòric del gir de 90° — connexió amb Matemàtiques I); recórrer un quadrat; calibratge de temps/velocitat de gir i comparació teòric↔calibrat. |
-| **3** | Comportament reactiu: **evita-obstacles** (ultrasons) o **seguidor de línia** (sensors IR). |
-| **4** | Repte de pista: completar un recorregut autònom. Proves, mesura d'errors i **iteració**. Documentació. |
+| **1** | «Flash de trasllat» de represa (5': la pinça automàtica de SA6 traduïda al domini del robot). Control bàsic dels motors del rover: funcions `endavant()`, `gira()`, `atura()`. Cinemàtica diferencial. |
+| **2** | 1a hora, **trajectòria programada**: full de càlcul previ (perímetre de roda, velocitat, temps teòric del gir de 90° — connexió amb Matemàtiques I); recórrer un quadrat; comparació teòric↔calibrat. 2a hora, comportament reactiu: **evita-obstacles** (ultrasons). |
+| **3** | **Seguidor de línia** (sensors IR) + **repte de pista**: completar un recorregut autònom. Proves, mesura d'errors i **iteració**. Documentació. |
 
 ## Producte
 Robot mòbil que completa un repte autònom (seguir línia o evitar obstacles / recorregut) amb codi modular i registre d'iteracions de millora.

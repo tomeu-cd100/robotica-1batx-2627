@@ -24,9 +24,9 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 
 🚩 **Final de la Sessió 3:** formulari de la ③ enviat, **Entrega final** feta i el full del 📓 quadern omplert. El producte **es tanca avui**.
 
-🚩 **Sessió 4 · Prova pràctica T2:** individual, la sessió sencera. Pots consultar el teu quadern i els esquemes. El nucli és la pinça amb histèresi.
+🚩 **Sessió 4 · Prova pràctica T2:** individual, en dos dies: **Part A el dilluns** (la pinça, amb Arduino) i **Part B el dimarts** (el comandament, amb micro:bit). Pots consultar el teu quadern imprès i els esquemes. El nucli és la pinça amb histèresi.
 
-> ⭐ **Ampliació:** el [control proporcional](codi/04_control_proporcional/EXPLICACIO.md), perquè el braç freni sol en arribar. No entra a la prova.
+> ⭐ **Ampliació:** el [control proporcional](codi/04_control_proporcional/EXPLICACIO.md), perquè el braç freni sol en arribar. ⚠️ A la prova T2 hi entra **només com a ampliació** (2 punts, nivell excel·lent): per aprovar no el necessites, però per arribar al 9-10 sí.
 
 ## 🏁 Entrega final
 
@@ -44,7 +44,7 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 | S1 | Formulari i foto de la Pràctica 1 | Una tasca de Classroom per pràctica (enllaç a l'últim pas de cada pràctica) |
 | S2 | Formulari i foto de la Pràctica 2 | La tasca de Classroom de la pràctica |
 | S3 | Formulari i foto de la Pràctica 3 + **el braç amb màquina d'estats** i defensa de 2-3' + **Entrega final** | A l'aula i a Classroom. S'avalua amb **R1**, **R3** i **R4** |
-| S4 | **Prova pràctica T2 (individual)** | A l'aula, sessió sencera |
+| S4 | **Prova pràctica T2 (individual)** | A l'aula: Part A el dilluns, Part B el dimarts |
 | ⭐ | [Repte triat (A, B o C)](../../Reptes/Reptes_SA6.md) | El docent el valida i pinteu l'estrella al [tauler de reptes](../00_General/00_Tauler_reptes.md) |
 | 📓 | Full del quadern tècnic de cada sessió | En paper, en acabar la sessió |
 | 🤖 | El braç amb màquina d'estats i emergència (el producte de la SA, es tanca a la S3) | És el robot del trimestre: [dossier del braç](../00_General/00_Projecte_T2_Brac.md) |

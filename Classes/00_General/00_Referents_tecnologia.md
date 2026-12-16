@@ -24,11 +24,11 @@ Enginyera formada al MIT, fundadora d'**Adafruit** (2005), empresa referent del 
 
 ## SA3 · Marie Van Brittan Brown — la inventora de l'alarma amb càmera
 
-**Ganxo:** *«El producte d'aquesta SA és una alarma. El primer sistema de videovigilància domèstica el va patentar el 1966… una infermera. Per què ella?»*
+**Ganxo:** *«El teu tamagotchi percep i avisa, igual que una alarma. El primer sistema de videovigilància domèstica el va patentar el 1966… una infermera. Per què ella?»*
 
 Infermera de Queens (Nova York) que tornava a casa a hores intempestives en un barri insegur. Amb el seu marit va patentar el 1966 el **primer sistema de seguretat domèstica**: una càmera que es movia entre espieres, monitor a l'habitació, intercomunicador i botó d'alarma. La patent es cita encara en sistemes de videovigilància actuals.
 
-**Fil amb la SA:** sensors que perceben + decisió + avís — el mateix esquema entrada→procés→sortida de la vostra alarma. Va inventar la solució qui **tenia el problema**.
+**Fil amb la SA:** sensors que perceben + decisió + avís — el mateix esquema entrada→procés→sortida del vostre tamagotchi. Va inventar la solució qui **tenia el problema**.
 
 ## SA4 · Edith Clarke — la primera enginyera elèctrica
 

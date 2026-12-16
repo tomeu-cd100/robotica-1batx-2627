@@ -95,7 +95,7 @@
 ## Per on començar
 1. **Pensa:** què ha de **notar** el circuit i què ha de **fer** quan ho nota?
 2. **Endevina:** quins números creus que donarà el sensor? Quina ratlla posaràs?
-3. **Comença d'una pràctica:** parteix del codi d'una pràctica de la SA3 (el polsador, el sensor de llum, l'ultrasons o l'alarma).
+3. **Comença d'una pràctica:** parteix del codi d'una pràctica de la SA3 (el polsador, el sensor de llum o el tamagotchi; per a l'ultrasons, la guia del repte B).
 4. **Prova:** mira els números de veritat al Monitor sèrie i ajusta la ratlla.
 5. **Millora:** posa dues ratlles, fes funcions o fes servir `map()`.
 

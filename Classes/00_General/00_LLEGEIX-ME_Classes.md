@@ -24,7 +24,7 @@ Vista d'un cop d'ull. **El detall de cada SA** (materials, sessions i codi) és 
 | **SA4** | Moviment: servos, motors i ponts H | [obre →](../SA4/README.md) |
 | **SA5** | micro:bit i MicroPython | [obre →](../SA5/README.md) |
 | **SA6** | Sistemes de control | [obre →](../SA6/README.md) |
-| **SA7** | Robòtica mòbil (Imagina 3dBot) | [obre →](../SA7/README.md) |
+| **SA7** | Robòtica mòbil (rover propi) | [obre →](../SA7/README.md) |
 | **SA8** | IoT i IA | [obre →](../SA8/README.md) |
 | **SA9** | Projecte final integrador | [obre →](../SA9/README.md) |
 
@@ -36,7 +36,7 @@ Vista d'un cop d'ull. **El detall de cada SA** (materials, sessions i codi) és 
 - Comentaris en català sense accents als fitxers de codi per evitar problemes de codificació.
 - Els esquemes es poden muntar físicament o simular a **Tinkercad Circuits** / **Wokwi** abans del muntatge real.
 - Vincle amb la programació didàctica: vegeu `Programació didàctica/10_SA1...` fins a `18_SA9...`.
-- **SA7** (Imagina 3dBot): cal **ajustar els pins** dels motors al codi segons el manual de la placa (bloc marcat a cada `.ino`).
+- **SA7** (rover propi): els `.ino` estan escrits per a la Imagina 3dBot (reserva); per al rover, segueix l'apartat «Adaptar els sketches de SA7 al rover» del [dossier](00_Projecte_T3_Rover.md).
 - **SA8**: codi micro:bit en `.py`; l'ESP32 és **opcional/avançat**.
 - **SA9**: el codi el crea l'alumnat; es proporcionen **plantilles** de treball.
 - **Mode supervivència (primer any amb el material):** [`00_Mode_supervivencia.md`](00_Mode_supervivencia.md) — les **3 rutines no negociables** de cada sessió (graella d'activació · predir abans d'executar · 2-3' de quadern) i l'**ordre d'adopció** de la resta (capes 2 i 3). Perquè el primer any no intentis fer-ho tot de cop.

@@ -1,6 +1,6 @@
 # Prova SA2-SA3 · Correcció comentada (per a l'alumnat)
 
-**Per a qui és?** Per a tu, quan et tornin la prova corregida. **Durada:** uns 30 min · **Material:** la teva prova, aquest full i el quadern.
+**Per a qui és?** Per a tu, quan et tornin la prova corregida. **Durada:** uns 30 min · **Material:** la teva prova, aquest full i el teu full resum.
 
 > 🎯 **Una prova no s'acaba quan la lliures.** El que t'ha sortit malament et diu què has de repassar, i el que t'ha sortit bé, què ja domines. Aquest full t'explica el **perquè** de cada resposta i quins són els **errors típics**, perquè sàpigues d'on ve el teu.
 
@@ -9,7 +9,7 @@
 1. **Busca el teu model** (A o B) a cada pregunta. L'explicació (💡) i els errors típics (⚠️) serveixen per als dos models.
 2. Per a cada pregunta que **no** tinguis bé, llegeix l'apartat ⚠️ **Errors típics** i troba quin ha estat el teu. No n'hi ha prou amb copiar la resposta bona: el que has d'entendre és **per què** t'has equivocat.
 3. Mira el **semàfor** que vas pintar abans de lliurar (🟢🟡🔴). Coincideix amb la nota de cada bloc? Si et pensaves que un bloc t'havia anat bé i no és així, aquell és el que més has de repassar.
-4. Al final, omple el **pla de millora** (3 línies al quadern).
+4. Al final, omple el **pla de millora** (3 línies al dors del full resum).
 
 <style>
 @media print {
@@ -299,7 +299,7 @@ També és correcte fer-ho en dues línies: primer `int lectura = analogRead(A1)
 
 ## 📝 El meu pla de millora
 
-Escriu al quadern **3 línies** (com a la prova de la SA1):
+Escriu al dors del full resum **3 línies** (com a la prova de la SA1):
 
 1. **Què m'ha fallat:** quin bloc o quina idea, no només «la P6».
 2. **Què practicaré:** quina pràctica de les 🔁 tornaré a fer o a llegir.

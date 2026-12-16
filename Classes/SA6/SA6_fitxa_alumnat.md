@@ -6,7 +6,7 @@
 
 <!-- /web:only-github -->
 
-> Faràs que el **teu braç MeArm es controli sol**: que trobi el seu zero (homing), que la pinça agafi sola els objectes (histèresi) i que tingui modes i una emergència (màquina d'estats). El control proporcional és **+ampliació** (opcional).
+> Faràs que el **teu braç MeArm es controli sol**: que trobi el seu zero (homing), que la pinça agafi sola els objectes (histèresi) i que tingui modes i una emergència (màquina d'estats). El control proporcional és **+ampliació** (opcional; a la prova T2 val 2 punts, per al nivell excel·lent).
 
 > 💻 **On programo?** Tornem a l'**editor d'Arduino** ([Web Editor al Chromebook](../SA0/SA0_guia_web_editor_chromebook.md), o l'IDE si treballes en un PC) i al **C++** (el parèntesi Python de la SA5 s'ha acabat): `;`, `{}` i compilar+pujar, com a SA1-SA4. Res de `main.py` ni d'indentació obligatòria — però l'hàbit d'indentar bé, conserva'l.
 
@@ -67,9 +67,9 @@ En aquesta pàgina hi tens els **objectius i l'avaluació** (a dalt) i la rutina
 > 💡 Si t'encalles muntant el patró, parteix de l'**esquelet** de la secció «Si t'encalles» de la [pàgina de la pràctica de la màquina d'estats](codi/03_maquina_estats/EXPLICACIO.md) (el patró `enum`/`switch` + `millis()` ja hi és; tu omples els `// TODO`). El `millis()` no bloquejant ja el vas practicar a la SA4 (`05_dos_servos_millis`). Vols la **recepta del patró** (per què `enum` + `switch` i no una pila d'`if-else`) amb les 3 regles? → [fitxa ampliada, «La recepta»](SA6_fitxa_ampliada.md).
 
 ### 4 · Prova pràctica T2 (S4, individual)
-La sessió 4 **sencera** és la **prova T2**: individual, dues parts (pinça amb histèresi + comandament micro:bit), i pots consultar **el teu quadern i els esquemes**. El nucli (histèresi) ben fet = 5-6; ampliacions = 7-10.
+La sessió 4 **sencera** és la **prova T2**: individual, dues parts (**dilluns**, la pinça amb histèresi; **dimarts**, el comandament micro:bit), i pots consultar **el teu quadern i els esquemes**. El nucli (histèresi) ben fet = 5-6; ampliacions = 7-10 (el control proporcional, 2 punts, és la del nivell excel·lent).
 
-> 🐍 **La Part B és en MicroPython i fa setmanes que fas C++!** Abans de la prova, repassa la targeta [`00_Repas_expres_MicroPython.md`](../00_General/00_Repas_expres_MicroPython.md) (10-15': taula C++↔Python, els 5 patrons de la prova i un autotest). Si no superes l'autotest, refés les activitats 1-2 de la [fitxa de la SA5](../SA5/SA5_fitxa_alumnat.md).
+> 🐍 **La Part B és en MicroPython i fa setmanes que fas C++!** Abans de la prova, repassa la targeta [`00_Repas_expres_MicroPython.md`](../00_General/00_Repas_expres_MicroPython.md) (10-15': taula C++↔Python, els 5 patrons de la prova i un autotest). Si no superes l'autotest, refés les Pràctiques 2 i 4 de la [SA5](../SA5/README.md).
 
 ### +Ampliació (opcional) · Control proporcional
 > **Per a qui vagi sobrat** (dins S2/S3 si acabes aviat, a casa amb Wokwi, o com a ampliació de la prova): el nucli de la SA són la histèresi i la màquina d'estats.

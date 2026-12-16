@@ -31,7 +31,7 @@ Sistema de control; **llaç obert vs llaç tancat**; realimentació, consigna i 
 | **1** | «C++ flash» de reentrada (5': traducció Python→C++ amb la targeta de repàs exprés). Concepte de control. Llaç obert (la base enviada a un angle) vs tancat (**homing** amb el final de carrera). Diagrama de blocs del braç. Taller: sensor de col·lisió. |
 | **2** | **Pinça automàtica** tot/res amb l'ultrasons i histèresi (dos llindars + estat). Taller: angles límit i cablatge endreçat. |
 | **3** | **Màquina d'estats del braç**: `switch`/enum amb repòs, manual, replay i emergència (prioritat de la seguretat, `millis()`); producte amb el comandament per ràdio. **Tancament del producte** (documentació + defensa 2-3'). |
-| **4** | **Prova pràctica T2** (individual, sessió sencera — vegeu `Avaluació/Prova_practica_T2.md`). La **regulació proporcional** és **+ampliació** (material i repte ⭐ per a qui va sobrat; no és nucli). |
+| **4** | **Prova pràctica T2** (individual, sessió sencera: Part A el dilluns i Part B el dimarts — vegeu `Avaluació/Prova_practica_T2.md`). La **regulació proporcional** és **+ampliació** (material i repte ⭐ per a qui va sobrat; a la prova val 2 punts, nivell excel·lent). |
 
 > 🤖 **Fil conductor de robots (des del 28-10-2026):** tots els sistemes de
 > control de la SA són **del braç MeArm** (el termòstat i el semàfor s'han

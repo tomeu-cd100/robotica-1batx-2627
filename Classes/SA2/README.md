@@ -47,7 +47,7 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 | ⭐ | Un repte (opcional) | El docent el valida al [tauler de reptes](../00_General/00_Tauler_reptes.md) |
 | 🤖 | Els colors, llums i sons que programis: són les «expressions» del teu **tamagotchi** | Guarda el codi: el reaprofitaràs al [robot del trimestre](../00_General/00_Projecte_T1_Mascota.md) |
 
-> 📓 El **quadern tècnic** (25 %) són les preguntes de reflexió de cada formulari de pràctica: no cal cap full a part.
+> 📓 **Quadern tècnic (25 %):** al T1, les preguntes dels formularis de pràctica i el teu full resum en paper; al T2 i al T3, el quadern imprès, que contestes a classe i passes als formularis. A les proves pots consultar el full resum (T1) o el quadern imprès (T2 i T3), i els esquemes.
 
 ## 📚 Per repassar a casa
 
@@ -77,7 +77,7 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 | Sketch | Què mostra |
 |---|---|
 | `01_led_basic.ino` | **Bastida** (no és sessió pròpia): un sol LED al pin 8, per a qui s'encalla amb el semàfor. |
-| `02_semafor.ino` | Estructures de control (`for`, `if`) i temporització (amb esquelet «Si t'encalles» a la seva pàgina). |
+| `02_semafor.ino` | Estructures de control (`if`) i temporització (amb esquelet «Si t'encalles» a la seva pàgina). |
 | `02b_semafor_switch.ino` | El mateix semàfor amb `switch` sobre una variable de fase (llavor de la SA6). |
 | `03_fade_pwm.ino` | PWM amb `analogWrite` i funció `map()`. |
 | `04_rgb.ino` | Barreja de colors amb LED RGB. |
@@ -89,7 +89,7 @@ Cada sketch té la seva **pàgina de pràctica** a la web (per què es fa + codi
 
 ## Producte i avaluació
 
-- **Producte:** dispositiu de senyalització programable (semàfor amb fase nocturna o panell d'estat RGB + so + càrrega).
+- **Producte:** dispositiu de senyalització programable (semàfor amb fase nocturna o panell d'estat RGB + so).
 - **Criteris:** CA1.1, CA2.1, CA2.2 · **Rúbriques:** **R1** (codi) i **R2** (circuit).
 
 ## Continuïtat

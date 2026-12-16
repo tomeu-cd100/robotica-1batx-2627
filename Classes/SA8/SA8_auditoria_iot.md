@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** fer d'**auditor/a de privacitat** d'un producte que existeix de debò: dibuixar per on viatgen les seves dades, trobar-ne els riscos i defensar el teu informe davant d'un company.
 
-⏱️ 60' de la Sessió 2 (40' d'auditoria + 20' de peritatge)
+⏱️ La 2a hora de la Sessió 1 (25' d'auditoria + 10' de peritatge)
 
 📦 Paper i bolígraf (avui no programes: audites)
 
@@ -135,7 +135,7 @@ Presenta el teu informe en **90 segons** a un company o companya, que fa d'**adv
 
 📷 [Penja la foto de la teva pràctica a la tasca «Foto · SA8 · Pràctica 3»](https://classroom.google.com/c/ODY4ODU4Njk0NTEy/a/ODk5NDU4OTI4ODU4/details)
 
-Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara i **guarda l'informe**: a la S3 et preguntaràs què passa quan el teu producte, a més de recollir dades, **decideix** amb elles. A la sessió següent: **[Pràctica 4 · IA de gestos](codi/03_ia_gestos_EXPLICACIO.md)**.
+Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara i **guarda l'informe**: a la S2 et preguntaràs què passa quan el teu producte, a més de recollir dades, **decideix** amb elles. A la sessió següent: **[Pràctica 4 · IA de gestos](codi/03_ia_gestos_EXPLICACIO.md)**.
 
 ⭐ **Si acabes abans:** mira com és de debò el tram «dispositiu → xarxa» amb l'**[ESP32 per WiFi](codi/04_esp32_telemetria/EXPLICACIO.md)** (ampliació ⭐⭐⭐). Més reptes a **[Reptes de la SA8](../../Reptes/Reptes_SA8.md)**.
 

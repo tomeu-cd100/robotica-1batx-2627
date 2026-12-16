@@ -115,7 +115,7 @@ Declarar l'ús **no baixa nota**; amagar-lo o no saber explicar-lo, **sí**.
 
 Per passar de *regles* a **ML real** **sense maquinari extra** (només navegador), la SA8 incorpora una pràctica amb **Google Teachable Machine**: l'alumnat **recull exemples**, **entrena** un classificador (imatge, so o postura), el **prova en directe** i **observa el biaix**.
 
-→ Material complet: **[`Classes/SA8/SA8_practica_teachable_machine.md`](../SA8/SA8_practica_teachable_machine.md)**. És integrable com a **ampliació de la SA8 · Sessió 3** o com a **opció de repte a la SA9**. Té **Pla B** sense internet.
+→ Material complet: **[`Classes/SA8/SA8_practica_teachable_machine.md`](../SA8/SA8_practica_teachable_machine.md)**. És integrable com a **ampliació de la SA8 · Sessió 2** o com a **opció de repte a la SA9**. Té **Pla B** sense internet.
 
 ---
 

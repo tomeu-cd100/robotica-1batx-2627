@@ -10,14 +10,14 @@ Plantilla operativa per **qualificar per competències** d'acord amb `Programaci
 
 Conversió única per a totes les rúbriques (vegeu `Programació didàctica/07_Rubriques.md`):
 
-| Nivell (nom de la banda) | Nota (0-10) |
+| Nivell (nom de la banda) | Nota interna (0-10) |
 |---|---|
 | Insuficient | 0–4 |
 | Suficient / Bé | 5–6 |
 | Notable | 7–8 |
 | Excel·lent | 9–10 |
 
-> La qualificació trimestral i final s'expressa amb un **enter del 0 al 10 (sense decimals)**, com estableix el Decret 171/2022. Els decimals s'usen només en el càlcul intern; s'arrodoneix al final.
+> **Cada trimestre té nota pròpia**, i no es calcula cap nota final anual. La qualificació del trimestre s'expressa amb un **enter de l'1 al 10, sense decimals**, com estableix el Decret 171/2022. L'escala 0-10 i els decimals s'usen només en el càlcul intern: s'arrodoneix al final, i un 0 intern (o qualsevol resultat per sota d'1) és un **1 a l'acta**.
 
 ---
 
@@ -38,13 +38,13 @@ Conversió única per a totes les rúbriques (vegeu `Programació didàctica/07_
 
 ---
 
-## 3. Dimensions de ponderació (Decret 171/2022 · doc. 06)
+## 3. Dimensions de ponderació (doc. 06)
 
 | Dimensió | Pes | Instruments | Rúbriques |
 |---|---|---|---|
 | **Projectes i productes** | **45 %** | Productes de cada SA + defenses orals | R1, R2, R3 |
-| **Quadern tècnic i pràctiques** | **25 %** | *Logbook*, pràctiques guiades i reptes | R4 (quadern), R1 |
-| **Proves pràctiques** | **20 %** | Reptes individuals curts (proves T1/T2/T3) | R1, R2, R3, R4 |
+| **Quadern tècnic i pràctiques** | **25 %** | T1: formularis de pràctica + full resum en paper · T2 i T3: quadern imprès + formularis | R4 (quadern), R1 |
+| **Proves pràctiques** | **20 %** | Proves T1/T2/T3; al 1r trimestre, Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 % | R1, R2, R3, R4 |
 | **Actitud, cooperació i autoregulació** | **10 %** | Observació, revisió creuada, autoavaluació | R5 |
 
 > **Recomanació de l'enfocament:** dins de cada dimensió, **agrega per competència** (mitjana dels CA implicats), no per activitat solta. Així la nota reflecteix el grau d'assoliment competencial, no el nombre de tasques lliurades.
@@ -68,13 +68,13 @@ Anota la **nota (0-10)** de cada evidència. Les files canvien segons el trimest
 
 ### 4.2. Càlcul per dimensió
 
-| Dimensió | Pes | Nota dimensió (mitjana de les evidències) | Aportació (nota × pes) |
+| Dimensió | Pes | Nota de la dimensió (per cada CA, l'evidència més recent; després, mitjana dels CA) | Aportació (nota × pes) |
 |---|---|---|---|
 | Projectes i productes | 0,45 | | |
 | Quadern tècnic i pràctiques | 0,25 | | |
 | Proves pràctiques | 0,20 | | |
 | Actitud, cooperació i autoregulació | 0,10 | | |
-| **TOTAL** | **1,00** | — | **= nota trimestral (arrodonir a enter)** |
+| **TOTAL** | **1,00** | — | **= nota del trimestre (arrodonir a enter; mínim 1)** |
 
 > **Exemple de càlcul:** Productes 7,5 × 0,45 = 3,375 · Pràctiques/quadern 8 × 0,25 = 2,0 · Proves 6 × 0,20 = 1,2 · Actitud 9 × 0,10 = 0,9 → **total 7,475 → nota 7**.
 
@@ -82,20 +82,20 @@ Anota la **nota (0-10)** de cada evidència. Les files canvien segons el trimest
 
 ## 5. Quines competències s'avaluen cada trimestre (guia de farciment)
 
-> Mapatge orientatiu segons `Programació didàctica/08_Sequenciacio_temporal_anual.md`. La prova pràctica de cada trimestre va **integrada** a la darrera SA (no afegeix hores).
+> Mapatge orientatiu segons `Programació didàctica/08_Sequenciacio_temporal_anual.md`. La prova pràctica de cada trimestre va **integrada** a la darrera SA (no afegeix hores). Cada trimestre té nota pròpia, amb els pesos de §3.
 
 | Trimestre | SA | CA principals | Prova pràctica |
 |---|---|---|---|
-| **1r** | SA1–SA3 | CA5.1, CA1.1, CA2.1, CA2.2 | **Prova SA1** (50', sessió de marge entre SA1 i SA2; 30 %) + **T1** dins de SA3 (sessió 4; 70 %) |
+| **1r** | SA1–SA3 | CA5.1, CA1.1, CA2.1, CA2.2 | **Prova SA1** (50', sessió de marge entre SA1 i SA2; 20 %) + **Prova SA2-SA3** (60', en acabar la SA3; 30 %) + **T1** dins de SA3 (sessió 4; 50 %) |
 | **2n** | SA4–SA6 | CA1.1, CA1.2, CA3.1, CA2.1 | **T2** dins de SA6 (sessió 4) |
-| **3r** | SA7–SA9 | CA4.1, CA4.2, CA3.1, CA5.1, CA5.2, CA5.3 | **T3** dins de SA9 (defensa) |
+| **3r** | SA7–SA9 | CA4.1, CA4.2, CA3.1, CA5.1, CA5.2, CA5.3 | **T3** dins de SA9 (sessió 5, pròpia i independent de la defensa) |
 
 ---
 
 ## 6. Notes d'ús
 
-- **Avaluació contínua:** un CA treballat en diverses SA es pot **reavaluar**; preval l'evidència més recent i consolidada (la millora compta).
-- **Recuperació:** quan un CA queda **suspès (per sota de 5)**, l'activitat de recuperació és **millorar el producte/codi** (no un examen memorístic). Actualitza el nivell del CA, no afegeixis una nota a part.
+- **Avaluació contínua:** un CA treballat en diverses SA del trimestre es pot **reavaluar**; preval l'evidència més recent i consolidada (la millora compta).
+- **Recuperació:** depèn de la dimensió suspesa (vegeu el doc. 06 §6.4): repetir la **prova** en versió equivalent, **millorar el producte** i defensar-lo, o posar el **quadern al dia**. La nota nova **substitueix** l'anterior; no se'n fa mitjana.
 - **R5 (actitud/cooperació):** es valora **al llarg del trimestre** (acumulant observació de diverses sessions), no sessió a sessió. Amb treball individual, les evidències són la **revisió creuada de codi** i la línia d'ajuda del quadern (vegeu nota a `07_Rubriques.md`).
 - **Transparència:** comparteix aquest full i les rúbriques amb l'alumnat **a l'inici** del curs i de cada SA.
 

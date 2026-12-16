@@ -1,6 +1,6 @@
 # SA8 · Checklist docent — IoT i IA: el robot connectat i intel·ligent
 
-**6 h (3 sessions) · 2× micro:bit + Micro:shield · ESP32 (WiFi) opcional · Criteris CA3.1, CA4.2 · Rúbriques R1 (codi), R3 (sistema/decisió), R4 (documentació/reflexió)**
+**4 h (2 sessions) · 2× micro:bit + Micro:shield · ESP32 (WiFi) opcional · Criteris CA3.1, CA4.2 · Rúbriques R1 (codi), R3 (sistema/decisió), R4 (documentació/reflexió)**
 
 > Eina d'acció d'una cara. Condensa la [`SA8_guia_docent.md`](SA8_guia_docent.md). 🤖 És la SA on **culmina la IA**: repassa `../00_IA_a_la_materia.md`.
  **Quan s'usa:** imprimeix-lo en **preparar la SA** (§1) i tingues-lo **a taula a cada sessió** (§2–§4).
@@ -8,24 +8,24 @@
 ## 🧰 1. Logística prèvia (preparar abans de començar la SA)
 - [ ] **2 micro:bit (emissora + receptora) per alumne/a** + cables USB — ⚠️ **compta-les abans de la S1** i assigna un **`group` de ràdio diferent a cadascú** (p. ex. el número de llista): si no, les transmissions es barregen
 - [ ] (Opcional) ESP32 per a la demo WiFi/MQTT · editor Python o Thonny
-- [ ] **S3 (ML):** 1 ordinador/tauleta amb **navegador + càmera/micròfon** per alumne/a (Teachable Machine) — *Pla B: demo projectada*
+- [ ] **S2 (ML):** 1 ordinador/tauleta amb **navegador + càmera/micròfon** per alumne/a (Teachable Machine) — *Pla B: demo projectada*
 - [ ] Sketches provats: `01_telemetria_emissor` · `02_telemetria_receptor` · `03_ia_gestos` · (`04_esp32_telemetria`)
 - [ ] Preparar la [`SA8_practica_teachable_machine.md`](SA8_practica_teachable_machine.md) i triar el mini-debat d'ètica de dades
 - [ ] Compartir rúbriques **R1, R3 i R4** amb l'alumnat *abans* del producte
 
 ## ⏱️ 2. Moments (punts de control per sessió)
 
-**Sessió 1 — Telemetria: el robot que informa**
+**Sessió 1, 1a hora — Telemetria: el robot que informa**
 - [ ] Referent (1') Fei-Fei Li (+ menció Hedy Lamarr) · `01/02_telemetria` (`radio.send/receive`, registre pel sèrie)
 - [ ] Enviar magnitud etiquetada (`"T:23"`) i registrar-la
 - ⚠️ *Clau:* mateix `group` a les dues plaques · *Error:* dades barrejades sense etiqueta
 
-**Sessió 2 — IoT: arquitectura, aplicacions i riscos**
+**Sessió 1, 2a hora — IoT: arquitectura, aplicacions i riscos**
 - [ ] Arquitectura **dispositiu → xarxa → núvol → app** + protocols
-- [ ] Auditoria **individual** d'un **producte IoT real** (targetes + informe) i **peritatge creuat** per parelles rotatives
+- [ ] Auditoria **individual** d'un **producte IoT real** (targetes + informe) i **peritatge creuat** amb un company
 - ⚠️ *Error:* veure l'IoT com a "màgia" sense riscos
 
-**Sessió 3 — Introducció a la IA: de les regles a l'aprenentatge**
+**Sessió 2 — Introducció a la IA: de les regles a l'aprenentatge**
 - [ ] **Mini-check individual** a l'inici (10', no qualifica): explicar línia a línia un emissor de telemetria (substitueix la graella d'activació)
 - [ ] `03_ia_gestos` (classificació per **regles**) → salt a **ML real** amb Teachable Machine (recollir, entrenar, provar, **trencar-lo a propòsit**)
 - [ ] Reflexió ètica: biaix, dades, consentiment (RGPD, ODS 11/16)

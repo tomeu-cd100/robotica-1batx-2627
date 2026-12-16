@@ -78,10 +78,10 @@ Es pot fer servir com a **alternativa al producte de la SA**, com a **repte ober
 - **Termòstat de maqueta.** Funció: mantenir una consigna. · Usuari: casa. · Base: sensor + actuador (LED/ventilador) tot/res amb histèresi. · Carcassa: caixa amb indicador d'estat. · Repte: consigna ajustable amb potenciòmetre.
 - **Incubadora didàctica.** Funció: temperatura estable. · Usuari: granja escola. · Base: control en llaç tancat. · Carcassa: caixa aïllada amb finestreta. · Repte: alarma si surt de rang.
 
-### SA7 · Robòtica mòbil (Imagina 3dBot)
-- **Robot repartidor.** Funció: portar un objecte d'un punt a un altre. · Usuari: magatzem/casa de maqueta. · Base: 3dBot + trajectòria/seguidor. · Carcassa: safata o compartiment (cartró/3D). · Repte: completar una ruta amb càrrega.
-- **Robot netejador (tipus Roomba).** Funció: recórrer una superfície. · Usuari: casa. · Base: 3dBot + evita-obstacles. · Carcassa: faldó/raspall frontal. · Repte: no caure d'una taula (sensor de vora).
-- **Vehicle de competició (seguidor de línia).** Funció: completar un circuit ràpid. · Usuari: cursa d'aula. · Base: 3dBot + sensors IR. · Carcassa: carrosseria lleugera i aerodinàmica (cartró/3D). · Repte: millorar el temps de volta iterant.
+### SA7 · Robòtica mòbil (rover)
+- **Robot repartidor.** Funció: portar un objecte d'un punt a un altre. · Usuari: magatzem/casa de maqueta. · Base: rover + trajectòria/seguidor. · Carcassa: safata o compartiment (cartró/3D). · Repte: completar una ruta amb càrrega.
+- **Robot netejador (tipus Roomba).** Funció: recórrer una superfície. · Usuari: casa. · Base: rover + evita-obstacles. · Carcassa: faldó/raspall frontal. · Repte: no caure d'una taula (sensor de vora).
+- **Vehicle de competició (seguidor de línia).** Funció: completar un circuit ràpid. · Usuari: cursa d'aula. · Base: rover + sensors IR. · Carcassa: carrosseria lleugera i aerodinàmica (cartró/3D). · Repte: millorar el temps de volta iterant.
 
 ### SA8 · IoT i IA
 - **Estació meteo connectada.** Funció: mesurar i transmetre dades ambientals. · Usuari: hort/aula. · Base: micro:bit/ESP32 + sensors (telemetria). · Carcassa: abric tipus *Stevenson* (ventilat, protegit de la pluja) de cartró/3D. · Repte: registre i alerta per llindar.
@@ -89,7 +89,7 @@ Es pot fer servir com a **alternativa al producte de la SA**, com a **repte ober
 - **Control domòtic per gestos.** Funció: encendre/controlar amb moviments. · Usuari: accessibilitat a la llar. · Base: micro:bit (acceleròmetre, IA per regles) + ràdio. · Carcassa: comandament de mà o guant. · Repte: afegir una nova classe de gest.
 
 ### SA9 · Projecte final — objecte lliure integrador
-- L'equip **tria o inventa** un objecte que combini sensors + actuadors + control (i, si vol, IoT/IA), amb una **carcassa/maqueta acabada**.
+- Cada alumne/a **tria o inventa** un objecte que combini sensors + actuadors + control (i, si vol, IoT/IA), amb una **carcassa/maqueta acabada**.
 - Guia de tria: *quin problema real resol? qui l'usarà? quins continguts de SA1–SA8 integra? com serà físicament?*
 - Useu el `plantilles/Banc_de_reptes.md` i el `Dossier_tecnic_PLANTILLA.md`; documenteu també les **decisions de disseny de producte** (per què aquesta forma, materials i mida).
 

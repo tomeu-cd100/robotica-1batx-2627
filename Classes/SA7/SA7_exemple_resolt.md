@@ -1,13 +1,13 @@
 # SA7 · Exemple resolt (model «jo ho faig») — El robot prudent que manté la distància
 
-> 🧑‍🎓 **Quan toca mirar-lo?** Després del teu **primer intent** amb l'evita-obstacles de l'**Activitat 3 (S3)** — mai abans. És un comportament **anàleg** (mantenir la distància, no esquivar) per veure *com es pensa*, no una solució per copiar.
+> 🧑‍🎓 **Quan toca mirar-lo?** Després del teu **primer intent** amb l'evita-obstacles de l'**Activitat 3 (S2)** — mai abans. És un comportament **anàleg** (mantenir la distància, no esquivar) per veure *com es pensa*, no una solució per copiar.
 
 > 🗺️ **Com es llegeix per apartats:** **🔑 El repte model** primer, per situar-te · **🧭 Com ho penso** abans d'escriure el **teu** codi (és l'apartat més important: el raonament) · **💡 La solució anotada** només **després del teu intent**, per comparar · **🔬 Provo i mesuro** quan provis el teu: copia'n el **mètode**, no el resultat · **⚠️ Contraexemple** quan una cosa no rutlli — i com a repàs abans d'entregar · **📔 Diari de bord** quan escriguis la teva entrada del quadern.
 
 > 🔗 **D'on ve i on va.** Aquest exemple és el **bessó comentat** de la pràctica [Evita-obstacles: percepció, decisió, acció](codi/03_evita_obstacles/EXPLICACIO.md): el mateix cicle percepció → decisió → acció amb un comportament expressament diferent (aquí el robot **manté la distància**, no esquiva) — serveix per veure **com es pensa**, no per copiar-lo. Quan l'hagis entès, torna a la pàgina de la pràctica i fes-la teva.
 
 > **Nota docent:** mostra'l **després del primer intent** amb `03_evita_obstacles.ino`, mai abans.
-> No és la solució del repte de pista (S3/S4): és un problema **anàleg** resolt pas a pas perquè
+> No és la solució del repte de pista (S3): és un problema **anàleg** resolt pas a pas perquè
 > l'alumnat vegi *com es pensa* un comportament autònom, no què s'ha de copiar. Comenta en veu
 > alta el pas «🧭 Com ho penso» (predicció abans de codi, PRIMM) i el «⚠️ Contraexemple». Aquí el
 > robot **manté una distància**, no esquiva: així no és calcable com a evita-obstacles ni seguidor.
@@ -153,7 +153,7 @@ void loop() {
 
 ## 📔 Diari de bord (entrada model, 1a persona)
 
-> **Sessió 3:** He fet un **robot prudent** que manté la distància amb l'ultrasons. El `loop()`
+> **Sessió 2:** He fet un **robot prudent** que manté la distància amb l'ultrasons. El `loop()`
 > segueix el cicle **percepció → decisió → acció**: llegeixo `distancia()`, decideixo amb un
 > `if/else if/else` i crido `enrere()`, `endavant()` o `atura()`. Al principi el robot **tremolava**
 > just al límit: avançava i reculava sense parar. Ho vaig arreglar posant **dos llindars** (`A_PROP`

@@ -87,6 +87,8 @@ Regula com el centre concreta el currículum, les franges d'optatives, els míni
 
 ### 3.2. Tres vies legals per oferir la teva matèria (2 h anuals, robòtica + programació)
 
+> ✅ **Via triada (curs 2026-27):** la **1**, l'optativa oficial trimestral «Robòtica», que es fa els tres trimestres amb un tipus de robòtica diferent a cadascun i **nota pròpia per trimestre**.
+
 1. **Optativa oficial "Robòtica"** (trimestral) i/o **"Programació"** (anual), organitzades pel centre en una franja de 2 h. *(El centre decideix l'organització de franges segons el seu projecte educatiu.)*
 2. **Optativa pròpia de centre:** el centre pot dissenyar la seva optativa, que **ha de tenir un nom diferent** de les del decret (p. ex. "Sistemes Robòtics i Programació", "Robòtica i Sistemes Embeguts"...) i **vincular-se a les competències específiques** d'una matèria de modalitat de referència (aquí: **Tecnologia i Enginyeria I**).
 3. **Itinerari** que combini la franja anual amb la trimestral per cobrir programació + robòtica al llarg del curs.
@@ -178,8 +180,8 @@ Sabers complementaris d'altres blocs que reforcen la matèria:
 
 ## 8. Checklist normatiu per a la programació didàctica
 
-- [ ] Confirmar amb direcció: optativa **oficial** ("Robòtica"/"Programació") o **pròpia de centre** (nom propi).
-- [ ] Confirmar **hores reals** (2 h / 3 h) i **franja** (anual/trimestral).
+- [x] Tipus d'optativa: **oficial**, «Robòtica» (trimestral), que es fa els tres trimestres.
+- [x] **Hores:** 2 h setmanals. Cada trimestre es qualifica per separat.
 - [ ] Ancorar objectius a **CE5 de Tecnologia i Enginyeria I** + sabers del bloc **Automatització**.
 - [ ] Definir **criteris d'avaluació** propis derivats de 5.1 i 5.2 + rúbriques.
 - [ ] Planificar **situacions d'aprenentatge** per projectes (Arduino / micro:bit / Python / C++).

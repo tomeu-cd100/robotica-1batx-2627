@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** que una micro:bit mesuri la temperatura i la llum i les enviï per ràdio, etiquetades, cada 2 segons.
 
-⏱️ La primera part de la sessió (després, la Pràctica 2)
+⏱️ La primera part de la 1a hora de la Sessió 1 (després, la Pràctica 2)
 
 📦 Dues micro:bit amb el cable USB (avui fas servir la primera)
 

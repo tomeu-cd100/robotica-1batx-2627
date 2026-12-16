@@ -1,12 +1,12 @@
-# Pràctica 4 · ESP32: telemetria per WiFi, el pas cap a l'IoT real
+# Ampliació · ESP32: telemetria per WiFi, el pas cap a l'IoT real
 
-**Quan es fa:** Sessió 2 (demo opcional del docent · repte ⭐⭐⭐) · **Fitxer:** `04_esp32_telemetria.ino` · **Muntatge:** [connexions i entorn](../../SA8_connexions.md) (opció ESP32)
+**Quan es fa:** Sessió 1, 2a hora (demo opcional del docent · repte ⭐⭐⭐) · **Fitxer:** `04_esp32_telemetria.ino` · **Muntatge:** [connexions i entorn](../../SA8_connexions.md) (opció ESP32)
 
 ## 🎯 Per què fem aquesta pràctica
 
 La ràdio de les micro:bit uneix **dues plaques a la mateixa aula**. Els productes IoT de debò (la polsera, la càmera, l'altaveu de l'[auditoria](../../SA8_auditoria_iot.md)) fan servir **WiFi i internet**: les dades surten del dispositiu, travessen la xarxa i acaben en un servidor al núvol. Aquest sketch mostra el **primer tram** d'aquesta arquitectura — **dispositiu → xarxa** — amb un ESP32: un microcontrolador barat amb WiFi integrat que és, literalment, el que hi ha dins de molts productes IoT reals.
 
-De pas, reprèn el **fil dels dos llenguatges** de la SA5: torna el **C++** de l'Arduino (`setup()`/`loop()`, `Serial`, `analogRead`), ara sobre una placa amb connectivitat. És material **opcional i avançat**: demo del docent a la S2, o repte ⭐⭐⭐ si hi vas.
+De pas, reprèn el **fil dels dos llenguatges** de la SA5: torna el **C++** de l'Arduino (`setup()`/`loop()`, `Serial`, `analogRead`), ara sobre una placa amb connectivitat. És material **opcional i avançat**: demo del docent a la S1, o repte ⭐⭐⭐ si hi vas.
 
 ## 🔮 Abans d'executar: prediu
 
@@ -69,7 +69,7 @@ El mateix patró *mesura → publica → espera* de l'emissora micro:bit, en C++
 
 ## 🔗 On ho aplicaràs
 
-- **A la S2:** posa nom tècnic al diagrama de l'**[auditoria IoT](../../SA8_auditoria_iot.md)** — ara ja saps què hi ha exactament al tram «dispositiu → xarxa» d'un producte real.
+- **A la S1 (2a hora):** posa nom tècnic al diagrama de l'**[auditoria IoT](../../SA8_auditoria_iot.md)** — ara ja saps què hi ha exactament al tram «dispositiu → xarxa» d'un producte real.
 - **Sense placa:** el projecte té **simulació Wokwi** (ESP32 + potenciòmetre, xarxa `Wokwi-GUEST`): enllaç a [connexions i entorn](../../SA8_connexions.md).
 - **Repte ⭐⭐⭐ / SA9:** completar el tram que falta (publicar a un broker MQTT i veure les dades en un panell) és una ampliació de primera per al **projecte final**.
 - **Compara:** l'[emissora micro:bit](../01_telemetria_emissor.py) fa el mateix paper amb ràdio local — mateixa idea de telemetria, abast i arquitectura diferents.

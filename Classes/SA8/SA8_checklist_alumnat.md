@@ -11,8 +11,8 @@
 ## ✅ Abans d'acabar aquesta SA he de…
 - [ ] Enviar i rebre **dades a distància** (telemetria per ràdio, mateix `group`) i registrar-les (S1)
 - [ ] Enviar una **magnitud etiquetada** (`T:23`) i, si puc, dues
-- [ ] **Auditar un producte IoT real** (informe: diagrama, 3 dades, 2 riscos, 2 recomanacions) i defensar-lo al peritatge creuat (S2)
-- [ ] Entendre la diferència entre **regles fetes a mà** i **aprenentatge automàtic** (S3)
+- [ ] **Auditar un producte IoT real** (informe: diagrama, 3 dades, 2 riscos, 2 recomanacions) i defensar-lo al peritatge creuat (S1, 2a hora)
+- [ ] Entendre la diferència entre **regles fetes a mà** i **aprenentatge automàtic** (S2)
 - [ ] **Entrenar un classificador** amb Teachable Machine i pensar-ne el **biaix**
 - [ ] ✏️ Escriure **un repte a full en blanc** (emissor o receptor des de l'editor buit)
 - [ ] Lliurar el **producte** (sistema connectat o classificador) + la **reflexió ètica** → *R1, R3, R4*

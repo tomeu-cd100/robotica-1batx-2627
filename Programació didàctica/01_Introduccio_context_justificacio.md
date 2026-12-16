@@ -4,10 +4,11 @@
 
 | Element | Detall |
 |---|---|
-| **Matèria** | Robòtica (optativa) |
-| **Etapa i curs** | 1r de Batxillerat — modalitat de Ciències i Tecnologia (i oberta a la modalitat General) |
+| **Matèria** | Robòtica (optativa oficial trimestral; es fa els tres trimestres) |
+| **Etapa i curs** | 1r de Batxillerat — optativa oberta a totes les modalitats, orientada a Ciències i Tecnologia |
 | **Curs acadèmic** | 2026-2027 |
-| **Càrrega lectiva** | 2 h setmanals · anual (≈ 70 h) |
+| **Càrrega lectiva** | 2 h setmanals · tres trimestres (≈ 70 h en total) |
+| **Qualificació** | Una nota pròpia per trimestre |
 | **Llengua vehicular** | Català |
 | **Matèria de referència** | Tecnologia i Enginyeria I (per a l'ancoratge competencial) |
 
@@ -26,7 +27,7 @@ La matèria pretén que l'alumnat:
 
 - **Estatal:** LOMLOE (LO 3/2020) → **RD 243/2022** (ensenyaments mínims de batxillerat).
 - **Catalunya:** **Decret 171/2022** i la seva **modificació per al curs 2026-2027**; desplegament als documents d'organització i gestió de centres (DOIGC).
-- **Encaix de la matèria:** a Catalunya "Robòtica" figura com a **optativa oficial de 1r** (especialitat Tecnologia) i "Programació" com a optativa anual; alternativament, optativa **pròpia de centre** ancorada a *Tecnologia i Enginyeria I*.
+- **Encaix de la matèria:** a Catalunya "Robòtica" figura com a **optativa oficial trimestral de 1r** (especialitat Tecnologia). Al centre es fa **els tres trimestres**, i cada un treballa un tipus de robòtica diferent: T1 **Arduino** (el tamagotchi), T2 **braç robòtic**, T3 **robot mòbil** (el rover) i IoT. Cada trimestre té nota pròpia. El referent competencial és *Tecnologia i Enginyeria I*.
 
 > Documentació completa i fonts oficials a la carpeta `Normativa`.
 

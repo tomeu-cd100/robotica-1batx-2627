@@ -2,7 +2,7 @@
 ### Curs 2026-2027 · LOMLOE · Catalunya (Decret 171/2022)
 
 > Conjunt de documents Markdown que conformen la programació didàctica completa de la matèria.
-> **Hores:** 2 h setmanals · **Modalitat:** anual (≈ 70 h) · **Llengua:** català.
+> **Hores:** 2 h setmanals · **Tipus:** optativa oficial trimestral, que es fa els tres trimestres (≈ 70 h en total) · **Llengua:** català.
 > **Referent curricular:** *Tecnologia i Enginyeria I* (Ciències i Tecnologia), especialment la **Competència específica 5** (control programat i robòtica) i el bloc de sabers **Automatització**. Vegeu la carpeta `Normativa`.
 
 ---
@@ -45,12 +45,12 @@
 
 1. **Seqüència de llenguatges: Arduino C/C++ primer, Python (micro:bit) després.**
    *Justificació:* es comença pel maquinari concret i la programació estructurada de baix nivell (sabers d'electrònica i automatització), i s'introdueix Python quan ja hi ha base, per fer transferència i comparació de paradigmes. *(Si prefereixes Python-primer, es reordenen SA2-SA5.)*
-2. **2 h setmanals anuals (≈ 70 h).** Si finalment són 3 h, cada SA s'amplia amb les activitats marcades com a *"+ ampliació"*.
+2. **2 h setmanals durant tot el curs (≈ 70 h), amb una nota per trimestre.** Cada trimestre treballa un tipus de robòtica diferent: T1 Arduino i el tamagotchi, T2 el braç, T3 el robot mòbil (rover) i l'IoT. Si finalment són 3 h, cada SA s'amplia amb les activitats marcades com a *"+ ampliació"*.
 3. **Avaluació per projectes/situacions d'aprenentatge** amb quadern tècnic (*logbook*) i defenses orals.
-4. **Maquinari prioritari:** Arduino UNO + kit Keyestudio KS0011/bàsic; micro:bit + Micro:shield; placa **Imagina 3dBot (Arduino)** per a robòtica mòbil. *(LEGO/mBot descartats per nivell.)*
+4. **Maquinari prioritari:** Arduino UNO + kit Keyestudio KS0011/bàsic; micro:bit + Micro:shield; **rover propi** (Arduino UNO + L298N) per a robòtica mòbil, amb la placa **Imagina 3dBot** de reserva. *(LEGO/mBot descartats per nivell.)*
 5. **Simuladors** (Tinkercad Circuits, Wokwi) com a suport per a aules nombroses o treball previ.
 
-> ⚠️ **A confirmar amb el centre** (heretat de la fase de normativa): optativa oficial vs pròpia, hores exactes (2/3 h) i continuïtat a 2n. Vegeu `Normativa/01_Normativa_LOMLOE_Robotica_1Batx_Catalunya.md`.
+> ✅ **Encaix oficial (curs 2026-27):** és l'optativa oficial trimestral «Robòtica», que es fa els tres trimestres, 2 h setmanals. Cada trimestre es qualifica per separat. ⚠️ Queda per confirmar amb el centre la continuïtat a 2n. Vegeu `Normativa/01_Normativa_LOMLOE_Robotica_1Batx_Catalunya.md`.
 
 ---
 
@@ -64,10 +64,10 @@
 | 2n | SA4 | Moviment: servos, motors i ponts H | 6 | Arduino + KS0011 | C/C++ |
 | 2n | SA5 | micro:bit i MicroPython: un altre paradigma | 6 | micro:bit + Micro:shield | Python |
 | 2n | SA6 | Sistemes de control: llaç obert/tancat i màquines d'estats | 8 | Arduino / micro:bit | C++ / Python |
-| 3r | SA7 | Robòtica mòbil: cinemàtica i trajectòries | 8 | Imagina 3dBot | C/C++ |
-| 3r | SA8 | IoT i IA: el robot connectat i intel·ligent | 6 | micro:bit ràdio / ESP32* | Python / C++ |
+| 3r | SA7 | Robòtica mòbil: cinemàtica i trajectòries | 6 | Rover propi (3dBot de reserva) | C/C++ |
+| 3r | SA8 | IoT i IA: el robot connectat i intel·ligent | 4 | micro:bit ràdio / ESP32* | Python / C++ |
 | 3r | SA9 | Repte final integrador (opció competició) | 10 | Lliure | Lliure |
 
 *ESP32 opcional segons disponibilitat.*
 
-**Total: ≈ 64 h de SA** + 2 h de la sessió de marge de la Prova SA1 (entre SA1 i SA2) + marge ~2 h per a diagnòstic i imprevistos fins a 70 h. Les proves T1 i T2 ocupen, senceres, la S4 de SA3 i SA6 (vegeu `08_Sequenciacio_temporal_anual.md`).
+**Total: 60 h de SA** + 2 h de la sessió de marge de la Prova SA1 + 2 h de la Prova SA2-SA3 i el retorn + 2 h de la sessió 0 de muntatge del rover + marge ~4 h per a diagnòstic i imprevistos = **70 h**. Les proves T1, T2 i T3 ocupen, senceres, la darrera sessió de SA3, SA6 i SA9 (vegeu `08_Sequenciacio_temporal_anual.md`).

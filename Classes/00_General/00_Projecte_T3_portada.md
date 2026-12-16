@@ -5,7 +5,7 @@
 > començar SA7**: és la plataforma amb què es treballaran els reptes de SA7,
 > SA8 i SA9.
 
-**Durada:** sessió 0 del 3r trimestre (muntatge) + tot el trimestre (ús) · **Maquinari:** UNO, L298N, 2 motoreductors, HC-SR04, seguidors de línia, micro:bit + OLED, caixa DM 3 mm de 2 pisos
+**Durada:** sessió 0 del 3r trimestre (muntatge) + tot el trimestre (ús) · **Maquinari:** UNO, L298N, 2 motoreductors, HC-SR04, seguidors de línia, micro:bit + OLED, xassís de DM 3 mm amb encaixos
 
 ## Què és
 
@@ -30,7 +30,7 @@ La personalització del rover (nom, decoració del xassís) té idees al
 
 ## Referències de fabricació
 
-- **Plantilla de tall làser** del xassís: `rover.svg`, al material de
+- **Plantilla de tall làser** del xassís: `xassis_rover_ARomero.svg`, al material de
   fabricació del docent ([Recursos · plantilles làser](../../Recursos/plantilles_laser/LLEGEIX-ME.md)).
 - **Peces 3D** (suports de motor i sensors): [Recursos · peces 3D](../../Recursos/peces_3d/LLEGEIX-ME.md).
 - **Calendari:** la sessió 0 surt de la

@@ -61,6 +61,6 @@ radio.config(group=10)
 
 ## On practicar
 
-- **Codi de la SA5:** [`../SA5/codi/`](../SA5/codi/) (el joc de ràdio de la S3) i la [fitxa de la SA5](../SA5/SA5_fitxa_alumnat.md).
+- **Codi de la SA5:** [`../SA5/codi/`](../SA5/codi/) (el comandament per ràdio de la S3) i la [fitxa de la SA5](../SA5/SA5_fitxa_alumnat.md).
 - **El que ve ara:** [`../SA8/codi/01_telemetria_emissor.py`](../SA8/codi/01_telemetria_emissor.py) i [`02_telemetria_receptor.py`](../SA8/codi/02_telemetria_receptor.py) — mira'ls abans de la S1 i **prediu** què farà cadascun.
 - **Sintaxi general de Python rovellada?** Torna a la targeta [Repàs exprés de MicroPython](00_Repas_expres_MicroPython.md).

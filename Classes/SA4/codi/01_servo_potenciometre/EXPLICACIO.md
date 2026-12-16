@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** que el servo de la **base del braç** segueixi el potenciòmetre, i deixar els quatre servos del MeArm a punt per muntar-los.
 
-⏱️ La sessió (pràctica + torn de taller de 35')
+⏱️ La 1a hora de la Sessió 1 (40', amb el pas 0; el taller dels blocs A-B es fa la 2a hora)
 
 📦 1 servo, 1 potenciòmetre, cables i les peces dels blocs A-B del MeArm
 

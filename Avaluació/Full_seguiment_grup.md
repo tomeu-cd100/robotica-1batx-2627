@@ -27,8 +27,8 @@ Codis: mini-checks 🟢🟡🔴 · diana d'autoavaluació (nivell que s'ha posat
 - Les **dianes** sistemàticament per sobre del que després mostren les proves → treballar el calibratge de l'autoavaluació (comparar diana vs resultat en el retorn de la prova).
 
 **Per files (el problema és d'un alumne/a concret):**
-- **Dos senyals febles seguits** (🔴+🔴, o 🔴 + diana NA) → activar mesures addicionals de `Programació didàctica/05_Atencio_a_la_diversitat.md` §5.2 (versió nucli com a objectiu explícit, targetes, seient prop del docent, **agrupament puntual** de suport —dues persones ajuntades només per a aquella sessió—). No esperar la prova trimestral.
-- **Tot 🟢 i dianes AE** → ampliacions de `Reptes/` i mentoria entre iguals (§5.4).
+- **Dos senyals febles seguits** (🔴+🔴, o 🔴 + diana Insuficient) → activar mesures addicionals de `Programació didàctica/05_Atencio_a_la_diversitat.md` §5.2 (versió nucli com a objectiu explícit, targetes, seient prop del docent, **agrupament puntual** de suport —dues persones ajuntades només per a aquella sessió—). No esperar la prova trimestral.
+- **Tot 🟢 i dianes Excel·lent** → ampliacions de `Reptes/` i mentoria entre iguals (§5.4).
 - Contrast **mini-check vs producte propi**: com que el producte és individual (`Programació didàctica/04_Metodologia.md` §4.3), producte bo + mini-check 🔴 vol dir que la feina s'ha resolt **amb el sketch al davant o amb massa ajuda**, no que hi hagi cap passatger — demana-li que expliqui una decisió del seu codi i, si cal, retira-li la bastida (referència tancada) a la pràctica següent.
 - **Cooperació (R5)**: mira si les **revisions creuades de codi** s'han fet i si el retorn era concret (una millora + un dubte), i si la **línia d'ajuda del quadern** està sempre en el mateix sentit — si sempre són els mateixos qui expliquen i els mateixos qui escolten, cal repartir a qui es demana ajuda.
 

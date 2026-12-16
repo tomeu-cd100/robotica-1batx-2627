@@ -23,13 +23,13 @@
 2. Completa: per girar a la dreta, la roda esquerra ha d'anar __________ que la dreta.
 3. **Repte:** seqüència de "ball". **+ Repte:** ajusta velocitats per anar recte.
 
-## Activitat 2 · Trajectòries (S2)
+## Activitat 2 · Trajectòries (S2, 1a hora)
 1. Recorre un **quadrat** amb `02_trajectoria_quadrat.ino`.
 2. Calibra el gir de 90°: temps de gir = ______ ms.
 3. Quant s'allunya del punt inicial després d'una volta? ______ cm. Per què? ____________
 4. **Repte:** triangle o forma "L". **+ Repte:** tornar al punt de sortida.
 
-## Activitat 3 · Evita-obstacles (S3)
+## Activitat 3 · Evita-obstacles (S2, 2a hora)
 1. Carrega `03_evita_obstacles.ino`. A quina distància decideix girar? ______ cm.
 2. Dibuixa la **decisió** (percepció → acció):
 
@@ -38,7 +38,7 @@
 ```
 3. **Repte:** millora l'estratègia (retrocedir, gir aleatori). **+ Repte:** gir proporcional a la proximitat.
 
-## Activitat 4 · Seguidor de línia + repte de pista (S4)
+## Activitat 4 · Seguidor de línia + repte de pista (S3)
 1. Calibra els sensors de línia. Valor "línia" = ______ / "fons" = ______
 2. Temps de volta — intent 1: ____ s · intent 2: ____ s · intent 3: ____ s
 3. Quines **millores** has fet entre intents? ___________________________
@@ -47,9 +47,9 @@
 **Autoavaluació** (situa't; la nota és 0-10):
 | Criteri | Nivell |
 |---|---|
-| El codi del robot és modular i comentat (R1) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| El robot completa el repte autònom (R3) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| He registrat proves i iteracions de millora (R4) | ☐ NA ☐ AS ☐ AN ☐ AE |
+| El codi del robot és modular i comentat (R1) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| El robot completa el repte autònom (R3) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| He registrat proves i iteracions de millora (R4) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
 
 ---
 
@@ -57,10 +57,10 @@
 
 El robot és **teu**: tu ajustes els pins, tu escrius el codi i tu el proves. La cooperació no és repartir-se la feina, sinó **fer avançar els altres**. Apunta a cada sessió qui t'ha ajudat i a qui has ajudat (és el mateix que va al quadern):
 
-| | S1 | S2 | S3 | S4 |
-|---|---|---|---|---|
-| Qui m'ha ajudat i en què | | | | |
-| A qui he ajudat i com | | | | |
+| | S1 | S2 | S3 |
+|---|---|---|---|
+| Qui m'ha ajudat i en què | | | |
+| A qui he ajudat i com | | | |
 
 ---
 

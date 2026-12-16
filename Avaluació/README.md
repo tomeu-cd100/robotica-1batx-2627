@@ -1,11 +1,11 @@
 # Avaluació — proves pràctiques
 
-**3 proves pràctiques** (una per trimestre), coherents amb els criteris d'avaluació i les rúbriques de la `Programació didàctica`.
+**5 proves**: 3 de pràctiques (una per trimestre) i 2 en paper al 1r trimestre (Prova SA1 i Prova SA2-SA3), coherents amb els criteris d'avaluació i les rúbriques de la `Programació didàctica`.
 
 | Prova | Trimestre | SA | Maquinari |
 |---|---|---|---|
 | `Prova_SA1.md` (+ `Prova_SA1_solucionari.md`) | 1r | SA1 | En paper (50', teoria + `Blink`), models A/B |
-| `Prova_SA2_SA3.md` (+ `_solucionari` i `_correccio_comentada` per a l'alumnat) | 1r | SA2-SA3 | En paper (60', amb el quadern, sense càlculs), models A/B |
+| `Prova_SA2_SA3.md` (+ `_solucionari` i `_correccio_comentada` per a l'alumnat) | 1r | SA2-SA3 | En paper (60', amb el full resum, sense càlculs), models A/B |
 | `Prova_practica_T1.md` | 1r | SA1-SA3 | Arduino + sensors/actuadors |
 | `Prova_practica_T2.md` | 2n | SA4-SA6 | Arduino (control) + micro:bit |
 | `Prova_practica_T3.md` | 3r | SA7-SA9 | Robot mòbil + IoT/IA |
@@ -16,7 +16,7 @@
 - **Graella de correcció** (punts + rúbrica).
 - **Solució orientativa** per al docent (codi) — no es lliura a l'alumnat.
 
-> Durada: 2 h (una sessió). Es permet consultar esquemes i el quadern tècnic propi. Vegeu també `00_LLEGEIX-ME_Avaluacio.md` i les rúbriques a [`../Programació didàctica/07_Rubriques.md`](../Programació%20didàctica/07_Rubriques.md).
+> Durada de les proves pràctiques: 2 h (una sessió). A les proves es pot consultar el full resum (T1) o el quadern imprès (T2 i T3), i els esquemes. La Prova SA1 es fa sense apunts. Vegeu també `00_LLEGEIX-ME_Avaluacio.md` i les rúbriques a [`../Programació didàctica/07_Rubriques.md`](../Programació%20didàctica/07_Rubriques.md).
 
 ## Qualificació per competències
 

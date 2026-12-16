@@ -4,7 +4,7 @@ Llista de compra orientativa per **engegar la matèria des de zero**, derivada d
 
 > ⚠️ **Els preus són orientatius (mercat 2026, IVA inclòs) i varien molt** segons proveïdor, marca i si la placa és **oficial** o **compatible (clon)**. Demana sempre pressupost a diversos proveïdors educatius. Tot el curs es pot fer **sense maquinari** amb simuladors (Tinkercad/Wokwi) si el pressupost és nul.
 
-> 📦 **Ja tens material?** Aquesta guia és per **comprar des de zero**. La **dotació real del centre** (3 kits/alumne + micro:bit + Imagina 3dBot) està inventariada a **`09c_Inventari_kits_disponibles.md`**; segons aquell inventari, **l'única compra pendent és el pont H L298N (SA4)**.
+> 📦 **Ja tens material?** Aquesta guia és per **comprar des de zero**. La **dotació real del centre** (3 kits/alumne + micro:bit + Imagina 3dBot) està inventariada a **`09c_Inventari_kits_disponibles.md`**; segons aquell inventari, **les compres pendents són el pont H L298N (SA4), els servos i la ferreteria del braç i els consumibles dels robots**.
 
 ---
 
@@ -35,7 +35,7 @@ Llista de compra orientativa per **engegar la matèria des de zero**, derivada d
 | Sensor d'ultrasons HC-SR04 | 1 | 1,5–3 € | SA3–SA4 |
 | Servo SG90 | 1 | 2–4 € | SA4 |
 | Motor DC + **driver pont H L298N** | 1+1 | 3–6 € | SA4 |
-| Mòdul relé | 1 | 1–2 € | SA2 |
+| Mòdul relé | 1 | 1–2 € | SA9 (opcional) |
 | Portapiles 4×AA + piles (alim. externa) | 1 | 2–3 € | SA4 |
 
 > **Estimació per parella:** **~30–50 €** (compatible) → **×15 parelles ≈ 450–750 €**. Un bon **kit d'iniciació** que ja inclogui la majoria d'aquests components sol estar a **25–45 €/kit**.

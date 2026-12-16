@@ -34,8 +34,9 @@
 - ⚠️ *Error:* un `case` sense transició → la màquina es "penja"
 
 **Sessió 4 — PROVA T2 (sessió sencera, individual)**
-- [ ] Instruccions (5-10') · prova Part A + Part B (**~80-85' reals**; el nucli, la Part A, està calibrat per a ~60') · recollida (10')
-- [ ] Material consultable: quadern propi i esquemes · només incidències de material
+- [ ] **Dilluns: Part A** (pinça amb histèresi) · **Dimarts: Part B** (comandament) · instruccions (5') + 45-50' de prova + recollida, cada dia
+- [ ] Avisar abans que el control proporcional hi entra com a ampliació (2 punts, excel·lent)
+- [ ] Material consultable: quadern imprès i esquemes · només incidències de material
 - [ ] Recordar el **pla de millora personal** (es reprèn a l'inici de SA7)
 - *(+Ampliació fora de sessió: `04_control_proporcional` — error, `K`, salt vs moviment proporcional de la base)*
 

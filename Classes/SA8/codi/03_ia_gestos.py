@@ -1,9 +1,9 @@
 # SA8 - 03_ia_gestos.py
-# Introduccio a la IA: classificador de gestos amb l'acceleròmetre (basat en REGLES).
+# Introduccio a la IA: classificador de gestos amb l'accelerometre (basat en REGLES).
 # Llegeix x, y, z i decideix en quina posicio esta la placa.
 # Es una "IA" senzilla feta a ma; el ML real APREN les regles a partir d'exemples
 # (es pot explorar amb l'extensio "Code & AI" de MakeCode).
-# Quan: S3 - modelatge
+# Quan: S2 - modelatge
 
 from microbit import *
 

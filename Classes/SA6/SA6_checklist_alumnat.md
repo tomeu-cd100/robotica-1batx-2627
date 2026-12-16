@@ -6,7 +6,7 @@
 
 > 🧑‍🎓 **Quan toca?** Tingues-lo obert **durant tota la SA** (marca a mesura que avances) i repassa'l **sencer abans d'entregar** — és l'últim pas de l'itinerari.
 
-> Faràs que el **teu braç es controli sol**. ⚠️ La S4 **és, sencera, la prova pràctica T2** (individual): el producte es tanca a la S3. El control proporcional és **+ampliació** (opcional).
+> Faràs que el **teu braç es controli sol**. ⚠️ La S4 **és, sencera, la prova pràctica T2** (individual): el producte es tanca a la S3. El control proporcional és **+ampliació**: a la prova val 2 punts, per al nivell excel·lent.
 
 ## ✅ Abans d'acabar aquesta SA he de…
 - [ ] Distingir **llaç obert** i **llaç tancat**, fer el **homing** de la base i dibuixar el **diagrama de blocs** del braç (S1)
@@ -17,7 +17,7 @@
 - [ ] **Dissenyar abans de codificar:** el diagrama d'estats és el pseudocodi (cap `case` fora del dibuix; al formulari de la Pràctica 3)
 - [ ] Haver enviat els **formularis de Classroom** i la **foto** de les Pràctiques 1, 2 i 3 (cadascun en acabar la seva pràctica) i l'**Entrega final**
 - [ ] Lliurar **el braç amb màquina d'estats i comandament** i defensar-lo **2–3'** a peu de taula (una decisió tècnica justificada) → *R1, R3, R4* (S3)
-- [ ] Fer la **prova T2** (S4, individual — amb el quadern al dia com a material permès)
+- [ ] Fer la **prova T2** (S4, individual: Part A el dilluns i Part B el dimarts — amb el quadern al dia com a material permès)
 - [ ] Tenir el **quadern tècnic** al dia (què és la realimentació, per què serveix la histèresi, un error resolt)
 - [ ] 🤖 Tancar el **braç** (el robot del trimestre) segons la seva rúbrica → [dossier](../00_General/00_Projecte_T2_Brac.md)
 

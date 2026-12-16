@@ -13,7 +13,7 @@
 - **Competències clau:** STEM, CD.
 
 ## Sabers (Blocs B i C)
-Estructura del sketch; variables, constants i operadors; `pinMode`, `digitalWrite`, `delay`; **PWM** (`analogWrite`); estructures de control (`for`, `if`, `switch`); llei d'Ohm aplicada (càlcul de la resistència limitadora); LED, LED RGB, piezo, relé; protoboard i esquemes.
+Estructura del sketch; variables, constants i operadors; `pinMode`, `digitalWrite`, `delay`; **PWM** (`analogWrite`); estructures de control (`for`, `if`, `switch`); llei d'Ohm aplicada (càlcul de la resistència limitadora); LED, LED RGB, piezo; protoboard i esquemes.
 
 ## Objectius d'aprenentatge
 1. Escriure programes amb variables, constants i estructures de control.

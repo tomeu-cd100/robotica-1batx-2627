@@ -4,7 +4,7 @@
 |---|---|
 | **Trimestre** | 1r |
 | **Durada** | 8 h (4 sessions) |
-| **Maquinari** | Arduino UNO + Keyestudio (polsador, potenciòmetre, LDR, NTC, ultrasons HC-SR04) |
+| **Maquinari** | Arduino UNO + Keyestudio (polsador, potenciòmetre, sensor de llum, pantalla OLED, micròfon, PIR) |
 | **Llenguatge** | C/C++ |
 
 ## Vincle competencial
@@ -37,7 +37,7 @@ Entrades digitals (`digitalRead`, *pull-up*, *debounce*); entrades analògiques 
 **El tamagotchi** (fil conductor, `Classes/00_General/00_Projecte_T1_Mascota.md`): la carcassa en forma d'ou de la SA2 amb pantalla OLED, 3 botons i sensors; una mascota virtual amb necessitats (gana, son, felicitat) que es cuida, i la seva fitxa de personalitat. Cada sensor fa **llegir → comparar amb un llindar → decidir**. **Es tanca a la S3**; la S4 és la prova T1 individual. *(Decisions: 18-10-2026, la mascota reactiva substitueix l'alarma d'aparcament; 3-11-2026, el tamagotchi substitueix la mascota reactiva i els **ultrasons passen a la SA4**.)*
 
 ## Avaluació
-- Instruments: producte (S3) + quadern tècnic + **prova pràctica T1** (S4, individual). El quadern tècnic són els **formularis de pràctica** de Classroom (Pràctiques 1-4, 33 punts cadascun), cadascun amb una pregunta de reflexió; no hi ha quadern en paper. A la prova T1 es pot consultar un **full resum en paper** que l'alumnat omple al final de la Pràctica 4. Tancament amb una **Entrega final** sense nota (autoavaluació + checklist).
+- Instruments: producte (S3) + quadern tècnic + **prova pràctica T1** (S4, individual) + **Prova SA2-SA3** (60', individual, en paper; es fa en acabar la SA, fora de les seves hores, i amb el retorn ocupa dues hores de classe). A la dimensió «Proves pràctiques» del trimestre: Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %. El quadern tècnic són els **formularis de pràctica** de Classroom (Pràctiques 1-4, 33 punts cadascun), cadascun amb una pregunta de reflexió; no cal quadern imprès. A la prova T1 es pot consultar un **full resum en paper** que l'alumnat omple al final de la Pràctica 4. Tancament amb una **Entrega final** sense nota (autoavaluació + checklist).
 - Rúbriques: rúbrica del robot del dossier del tamagotchi (producte); R1, R2, R4 (prova).
 
 ## Atenció a la diversitat

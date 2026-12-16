@@ -22,7 +22,7 @@
 | **Sistema connectat o classificador** (producte) | **R1** i **R3** | Projectes (45 %) |
 | **Reflexió ètica** (privacitat, biaix, consentiment) | **R4** | Projectes (45 %) |
 | **Quadern tècnic** (dades enviades, informe d'auditoria IoT, errors) | **R4** | Quadern tècnic i pràctiques (25 %) |
-| Mini-check individual (inici S3) | semàfor | **No qualifica** (em situa) |
+| Mini-check individual (inici S2) | semàfor | **No qualifica** (em situa) |
 
 > 🪜 **Versió nucli (ja és assoliment satisfactori):** telemetria d'**una** magnitud etiquetada que es rep i es mostra + reflexió ètica amb un risc i una mesura. **Versió completa:** dues magnituds o alerta per llindar (o classificador entrenat i provat), amb el biaix analitzat.
 
@@ -42,7 +42,7 @@ En aquesta pàgina hi tens els **objectius i l'avaluació** (a dalt) i la rutina
 
 ## El que has de fer
 
-### 1 · Telemetria (S1)
+### 1 · Telemetria (S1, 1a hora)
 > 📡 La ràdio et sona llunyana (SA5)? Repassa-la en 10' amb la targeta **[Repàs exprés de la ràdio](../00_General/00_Repas_expres_Radio.md)** abans de començar.
 
 0. **PREDIU:** amb [`01_telemetria_emissor.py`](codi/01_telemetria_emissor.py) i [`02_telemetria_receptor.py`](codi/02_telemetria_receptor.py), què mostrarà la receptora? ______________________
@@ -52,7 +52,7 @@ En aquesta pàgina hi tens els **objectius i l'avaluació** (a dalt) i la rutina
 
 > 💡 Si t'encalles amb l'emissora, parteix de l'**esquelet** de la secció «Si t'encalles» de la [pàgina de la pràctica de l'emissor](codi/01_telemetria_emissor_EXPLICACIO.md): la ràdio i el `group` ja estan configurats; tu omples la mesura i l'enviament etiquetat.
 
-### 2 · Auditoria d'un producte IoT (S2)
+### 2 · Auditoria d'un producte IoT (S1, 2a hora)
 Fes d'**auditor/a de privacitat** d'un producte real: tria una targeta de **[SA8_auditoria_iot.md](SA8_auditoria_iot.md)** i omple el teu **informe d'auditoria** (mínim ètic obligatori):
 
 | Secció de l'informe | La teva auditoria |
@@ -66,7 +66,7 @@ Fes d'**auditor/a de privacitat** d'un producte real: tria una targeta de **[SA8
 
 Després, **peritatge creuat**: presenta'l en 90 segons a un company o companya (que farà d'advocat/ada del fabricant) i gireu els papers.
 
-### 3 · Introducció a la IA (S3)
+### 3 · Introducció a la IA (S2)
 1. Carrega [`03_ia_gestos.py`](codi/03_ia_gestos.py). Quins gestos classifica? __________
 2. Diferència entre **regles fetes a mà** i **aprenentatge automàtic**: ____
 

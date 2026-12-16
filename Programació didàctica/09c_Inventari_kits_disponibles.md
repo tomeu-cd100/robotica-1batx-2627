@@ -8,11 +8,11 @@ Aquest document deixa **constància del maquinari que el centre ja té** per a l
 ## Dotació per alumne
 
 - **3 kits combinats per alumne** (hi ha tants kits com alumnes): Kit 1 (Arduino Starter Kit oficial) + Kit 2 (sensors bàsics Keyestudio) + Kit 3 (sensors avançats Keyestudio).
-- **1 micro:bit (+ Micro:shield) per alumne.**
-- **Placa/robot Imagina 3dBot** (reserva/pla B per a la SA7: la SA7 s'imparteix amb el **rover propi de cada parella**, fil conductor de T3).
+- **2 micro:bit (+ Micro:shield) per alumne**: comandament i pont del braç (SA5-SA6), emissor i receptor (SA8).
+- **Placa/robot Imagina 3dBot** (reserva/pla B per a la SA7: la SA7 s'imparteix amb el **rover propi de cada alumne/a**, fil conductor de T3).
 - **Alimentació i cables al centre:** piles AA + carregador, piles 9V (alim. UNO sense USB), cables **micro-USB** per als micro:bit.
 
-> ✅ Amb aquesta dotació, **les 9 SA queden cobertes**. La compra pendent és el **pont H L298N** més els consumibles del fil conductor de robots (vegeu «Compres del fil conductor de robots» al final del document).
+> ✅ Amb aquesta dotació, **les 9 SA queden cobertes**. Les compres pendents són el **pont H L298N**, els servos i la ferreteria del braç MeArm i els consumibles del fil conductor de robots (vegeu «Compres del fil conductor de robots» al final del document).
 
 ---
 
@@ -64,13 +64,13 @@ Aporta els **sensors de percepció** i les **peces mecàniques** de robòtica m�
 | SA | Ús del Kit 2 |
 |---|---|
 | SA2 | Tira NeoPixel WS2812B (sortida de llum avançada). |
-| SA3 | TEMT6000 (llum), LM35 (temperatura), HC-SR04 (ultrasons), PIR, humitat de terra. |
-| SA4 | Micro servos i motoreductor (moviment); el motoreductor fa de motor discret per a la lliçó del pont H. |
-| SA6 | LM35 + actuador per al **termòstat** (llaç tancat). |
-| SA7 | Motoreductors, rodes, seguidor de línia i ultrasò → **reserva/pla B** si cal, davant el rover propi de cada parella. |
+| SA3 | TEMT6000 (llum), LM35 (temperatura), PIR, **pantalla OLED** (tamagotchi); HC-SR04 només al repte B. |
+| SA4 | Micro servos, HC-SR04 (ultrasons) i motoreductor (moviment); el motoreductor fa de motor discret per a la lliçó del pont H. |
+| SA6 | **Sensor de col·lisió KS0021** (homing) i HC-SR04 (histèresi de la pinça). |
+| SA7 | Motoreductors, rodes, seguidor de línia i ultrasò → **reserva/pla B** si cal, davant el rover propi de cada alumne/a. |
 | SA8 | Pantalla OLED per mostrar dades. |
 
-> ℹ️ La SA7 s'imparteix amb el **rover propi de cada parella** (fil conductor de T3); la **Imagina 3dBot** i les peces de robot d'aquest kit queden com a **material de reserva/pla B** (avaries) o per a una construcció alternativa a SA9.
+> ℹ️ La SA7 s'imparteix amb el **rover propi de cada alumne/a** (fil conductor de T3); la **Imagina 3dBot** i les peces de robot d'aquest kit queden com a **material de reserva/pla B** (avaries) o per a una construcció alternativa a SA9.
 
 ---
 
@@ -97,7 +97,6 @@ Aporta **comunicació, actuadors i sensors avançats** per a control, IoT i IA.
 |---|---|
 | SA2 | LED RGB, LEDs, brunzidor (sortides). |
 | SA3 | Sensor de so, polsador, DHT11 (entrades). |
-| SA6 | Relé + DHT11 per a control (termòstat, commutació d'actuadors). |
 | SA8 | **MPU6050** (gestos/IA), BMP280, CCS811, DHT11 (telemetria); comunicació **IR** com a enllaç de curt abast. |
 | SA9 | **Bomba d'aigua + relé** per a projectes de reg/domòtica; qualsevol sensor per al repte lliure. |
 
@@ -107,7 +106,7 @@ Aporta **comunicació, actuadors i sensors avançats** per a control, IoT i IA.
 
 | Element | Quant. | On s'utilitza |
 |---|---|---|
-| **micro:bit V2 + Micro:shield** | 1 per alumne | **SA5** (MicroPython) i **SA8** (telemetria per ràdio). |
+| **micro:bit V2 + Micro:shield** | 2 per alumne | **SA5** (MicroPython) i **SA8** (telemetria per ràdio). |
 | **Imagina 3dBot** (xassís + motors + driver) | dotació de centre | **SA7**: reserva / pla B si el rover del fil conductor no arriba muntat a temps o pateix una avaria — vegeu [`../Classes/00_General/00_Projecte_T3_Rover.md`](../Classes/00_General/00_Projecte_T3_Rover.md). |
 | **Piles AA + carregador** | centre | Alimentació externa de motors (SA4) i robots. |
 | **Piles 9V** | centre | Alimentar la UNO sense cable USB (opcional). |
@@ -123,9 +122,9 @@ Aporta **comunicació, actuadors i sensors avançats** per a control, IoT i IA.
 |---|---|---|---|
 | **SA1** Introducció | UNO + LED + breadboard | Kit 1 | ✅ |
 | **SA2** Sortides/PWM | LED/RGB, PWM, brunzidor, NeoPixel | Kit 1 + 2 + 3 | ✅ |
-| **SA3** Sensors | polsador, potenciòmetre, LDR/TEMT6000, NTC/LM35, DHT11, ultrasò, so, PIR | Kit 1 + 2 + 3 | ✅ (ric) |
+| **SA3** Sensors | polsador, potenciòmetre, LDR/TEMT6000, OLED, so, PIR (NTC/LM35, DHT11 i ultrasò, opcionals) | Kit 1 + 2 + 3 | ✅ (ric) |
 | **SA4** Moviment | braç MeArm (servos, 4 potenciòmetres, ultrasons), motor DC, **pont H L298N** | Kit 1 + 2 + *compra* | 🟡 falten L298N i 2 MG90S/alumne |
-| **SA5** micro:bit | 2 micro:bit (comandament + pont del braç) | micro:bit | 🟡 cal la 2a micro:bit per alumne |
+| **SA5** micro:bit | 2 micro:bit (comandament + pont del braç) | micro:bit | ✅ |
 | **SA6** Control | el braç + sensor de col·lisió KS0021 + ultrasons + 2 polsadors | Kit 1 + 2 | ✅ |
 | **SA7** Robòtica mòbil | Rover del fil conductor (L298N + seguidor + ultrasò) + Imagina 3dBot com a reserva/pla B | Fil conductor (Kit 1 + 2 + compra) + Imagina 3dBot de reserva | ✅ |
 | **SA8** IoT/IA | micro:bit ràdio + MPU6050 + sensors + OLED | micro:bit + Kit 2 + 3 | ✅ |
@@ -137,9 +136,9 @@ Aporta **comunicació, actuadors i sensors avançats** per a control, IoT i IA.
 
 | Element | Per a què | Acció | Quant. orient. | Cost |
 |---|---|---|---|---|
-| **Driver pont H L298N** (o L293D / motor shield) | SA4: ensenyar el **pont H** amb un motor discret a la breadboard (la Imagina 3dBot ja porta driver integrat); el rover del fil conductor de T3 en reutilitza un per parella | **1r: revisar si n'hi ha al departament** (és habitual tenir-ne de cursos anteriors). Si no → **comprar.** | **×14** (12 parelles + 2 de reserva) | ~2–3 €/u |
+| **Driver pont H L298N** (o L293D / motor shield) | SA4: ensenyar el **pont H** amb un motor discret a la breadboard (la Imagina 3dBot ja porta driver integrat); el rover del fil conductor de T3 en reutilitza un per alumne/a | **1r: revisar si n'hi ha al departament** (és habitual tenir-ne de cursos anteriors). Si no → **comprar.** | **×7** (5 alumnes + 2 de reserva) | ~2–3 €/u |
 
-> 💡 No és bloquejant: el L298N **no s'usa fins a la SA4**, així que es pot començar el curs sense tenir-lo resolt. És el component **més barat** de tota la programació. La quantitat (×14) ja té en compte que el mateix L298N de SA4 es reutilitza al rover de SA7-SA9 (fil conductor T3): no calen unitats addicionals.
+> 💡 No és bloquejant: el L298N **no s'usa fins a la SA4**, així que es pot començar el curs sense tenir-lo resolt. És el component **més barat** de tota la programació. La quantitat (×7) ja té en compte que el mateix L298N de SA4 es reutilitza al rover de SA7-SA9 (fil conductor T3): no calen unitats addicionals.
 
 ---
 
@@ -157,7 +156,6 @@ que ara és el pla per defecte, hi suma:
 | **Servo MG90S** | Laterals esquerre i dret del MeArm (aguanten el pes) | ×12 (2 per alumne + 2 de recanvi) |
 | **Potenciòmetre 10 kΩ** | 4t eix del control manual (SA4) | ×5 |
 | **Assortiment de cargols M3** (8-20 mm) + femelles | Muntatge del MeArm | ×1 |
-| **2a micro:bit V2** | El pont del braç (SA5-SA6) | ×5 |
 
 > 🧑‍🏫 Si el prototip del MeArm falla abans de Nadal, el pla B és `brac.svg`
 > (3 servos) i aquestes compres es redueixen al full «Pla A».
@@ -172,17 +170,18 @@ consumeix consumibles propis, no coberts pels 3 kits:
 
 | Material | Quantitat orientativa |
 |---|---|
-| DM 3 mm | ~12 taulers per trimestre |
-| Filament PLA | 2-3 bobines per curs |
-| Portapiles 6×AA | ×12 |
+| DM 3 mm | ~6 taulers per trimestre |
+| Filament PLA | 1 bobina per curs |
+| Portapiles 6×AA | ×6 |
 | Cargols M3 + separadors | segons muntatge |
-| Caniques de 16 mm (per a la roda boja del rover) | ×15 |
+| Caniques de 16 mm (per a la roda boja del rover) | ×8 |
+| Seguidor de línia KS0050 (el rover en porta 2 i el kit n'inclou 1) | ×5 |
 
-**Total orientatiu: 130-180 €.**
+**Total orientatiu per a un grup de 5: 60-90 €** (sense comptar-hi els seguidors de línia).
 
 > ℹ️ El **pont H L298N** ja consta com a compra pendent a la secció
 > anterior («Compra pendent: pont H L298N»), amb la quantitat ampliada
-> a **×14** per cobrir també el seu ús al rover de SA7-SA9. La resta
+> a **×7** per cobrir també el seu ús al rover de SA7-SA9. La resta
 > d'electrònica dels tres robots (Arduino UNO, sensors, servos, micro:bit...)
 > surt dels **kits d'aula existents** i es **retorna al juny**.
 

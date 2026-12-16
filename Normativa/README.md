@@ -14,5 +14,5 @@ Marc legal de la matèria **Robòtica** de 1r de Batxillerat (LOMLOE · Cataluny
 | `Infografia_1Batx_Curs_2026-2027_modificacio.pdf` | Infografia de la modificació de 1r de batxillerat per al curs 2026-2027. |
 
 ## Idees clau
-- **Robòtica** és una optativa oficial en el marc del Decret 171/2022; les 2 h anuals encaixen en les franges d'optativitat.
+- **Robòtica** és una optativa oficial **trimestral** en el marc del Decret 171/2022. Al centre es fa els tres trimestres, 2 h setmanals, i cada trimestre té nota pròpia.
 - Es vincula a **Tecnologia i Enginyeria I**, especialment a la competència específica de control/robòtica i al bloc d'automatització.

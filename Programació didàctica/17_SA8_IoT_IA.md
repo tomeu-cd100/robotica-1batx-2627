@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Trimestre** | 3r |
-| **Durada** | 6 h (3 sessions) |
+| **Durada** | 4 h (2 sessions) |
 | **Maquinari** | micro:bit (ràdio) + Micro:shield; ESP32 (WiFi) *opcional* |
 | **Llenguatge** | Python (micro:bit) / C++ (ESP32) |
 
@@ -24,22 +24,19 @@
 ## Repte/pregunta inicial
 > *"Com pot un sistema aprendre a reconèixer un gest o decidir per si sol?"*
 
-> 🤖 **Fil conductor de robots:** amb el fil conductor actiu
-> ([`Classes/00_General/00_Fil_conductor_robots.md`](../Classes/00_General/00_Fil_conductor_robots.md)),
-> aquesta SA s'imparteix en **4 h**: les sessions 1 (telemetria) i 2 (disseny
-> IoT) es fusionen en una sola sessió (mateixa fusió que ja preveu la
-> retallada de calendari de
+> 🤖 **Fil conductor de robots**
+> ([`Classes/00_General/00_Fil_conductor_robots.md`](../Classes/00_General/00_Fil_conductor_robots.md)):
+> la telemetria i l'auditoria IoT es fan a la mateixa sessió, una hora
+> cadascuna, i la sessió d'IA es manté sencera. Les 2 h que s'estalvien són la
+> **sessió 0** de muntatge del rover, abans de la SA7 (vegeu
 > [`08_Sequenciacio_temporal_anual.md`](08_Sequenciacio_temporal_anual.md)).
-> Les 2 h alliberades passen a ser la **sessió 0** de muntatge del rover
-> (SA7). La sessió 3 d'IA es manté sencera.
 
 ## Seqüència de sessions
 
 | Sessió | Activitats |
 |---|---|
-| **1** | **Telemetria**: una micro:bit envia dades (temperatura/llum) i una altra les rep i mostra/registra. (Opció ESP32: enviar a un panell/MQTT.) |
-| **2** | Concepte d'IoT: arquitectura, aplicacions i **riscos** (privacitat/seguretat). **Auditoria individual d'un producte IoT real** (cadascú el seu informe) + **peritatge creuat** amb un company. |
-| **3** | **Introducció a la IA** en escala de tres graons: llindar (conegut de SA3/SA6) → regles combinades (classificador de gestos amb l'acceleròmetre, amb els valors anotats a la SA5) → ML real (Teachable Machine). Reflexió ètica. |
+| **1** | 1a hora, **telemetria**: una micro:bit envia dades (temperatura/llum) i una altra les rep i mostra/registra. (Opció ESP32: enviar a un panell/MQTT.) 2a hora, **IoT**: arquitectura, aplicacions i **riscos** (privacitat/seguretat), amb l'**auditoria individual d'un producte IoT real** (cadascú el seu informe) + **peritatge creuat** amb un company. |
+| **2** | **Introducció a la IA** en escala de tres graons: llindar (conegut de SA3/SA6) → regles combinades (classificador de gestos amb l'acceleròmetre, amb els valors anotats a la SA5) → ML real (Teachable Machine). Reflexió ètica. |
 
 ## Producte
 Sistema connectat que recull i comunica dades (telemetria) o classifica un gest/patró amb IA senzilla, amb una reflexió escrita sobre ètica i privacitat.

@@ -12,7 +12,7 @@
 from microbit import *
 import radio
 
-GRUP = 10   # CANVIA'L pel numero de la vostra parella
+GRUP = 10   # CANVIA'L pel teu numero de llista
 
 radio.on()
 radio.config(group=GRUP)

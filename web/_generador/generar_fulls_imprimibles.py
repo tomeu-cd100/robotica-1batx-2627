@@ -41,7 +41,7 @@ TARGETS = [
     ("00_General/00_Plantilla_disseny_objecte.md", "checklist"),
     ("00_General/00_Tauler_reptes.md", "checklist"),
     # Targetes de repàs exprés: es reparteixen en paper com a deures de represa
-    # (SA6 S2 la de MicroPython, SA5 S3 la de C++, SA7 S4 la de ràdio).
+    # (SA6 S2 la de MicroPython, SA5 S3 la de C++, SA7 S3 la de ràdio).
     ("00_General/00_Repas_expres_MicroPython.md", "targeta"),
     ("00_General/00_Repas_expres_Cpp.md", "targeta"),
     ("00_General/00_Repas_expres_Radio.md", "targeta"),

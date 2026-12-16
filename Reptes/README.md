@@ -23,9 +23,9 @@ La progressió dels reptes de tothom es pinta al **[tauler de reptes de l'aula](
 | `Reptes_SA1.md` | SA1 · LED, Blink, digital | 🌊 Far costaner · 🚲 Llum de bici · 📡 Morse |
 | `Reptes_SA2.md` | SA2 · Sortides i PWM | 🚦 Semàfor · 💡 Llum d'ambient · 📊 Indicador de nivell |
 | `Reptes_SA3.md` | SA3 · Sensors i entrades | 🌙 Llum nocturna · 🅿️ Sensor d'aparcament · 🎛️ Instrument interactiu |
-| `Reptes_SA4.md` | SA4 · Servos i motors | 🚧 Barrera · 🌬️ Ventilador/vehicle · 🤖 Braç dispensador |
-| `Reptes_SA5.md` | SA5 · micro:bit i MicroPython | 🏃 Comptapassos · 🌃 Llum de nit · 🎲 Joc/ràdio |
-| `Reptes_SA6.md` | SA6 · Sistemes de control | 🌡️ Termòstat · 🚦 Semàfor adaptatiu · ⚙️ Regulador proporcional |
+| `Reptes_SA4.md` | SA4 · Servos i motors | 🏠 Botó de casa · 🍬 Dispensador · 🧠 Registre i replay |
+| `Reptes_SA5.md` | SA5 · micro:bit i MicroPython | 🎛️ Selector per ràdio · 🎚️ Comandament fi · 🎮 Comandament complet amb gravació |
+| `Reptes_SA6.md` | SA6 · Sistemes de control | 🤏 Pinça amb LED d'estat · 🏠 Homing i seqüència segura · 🎚️ Proporcional a 4 articulacions |
 | `Reptes_SA7.md` | SA7 · Robòtica mòbil | 📦 Repartidor · 🧭 Explorador · 🏁 Seguidor de línia |
 | `Reptes_SA8.md` | SA8 · IoT i IA | 🌍 Estació meteo · 🚨 Sistema d'alerta · ✋ Control per gestos |
 
@@ -66,7 +66,7 @@ El repte el resols **tu sol**, amb les **mateixes rutines** que les classes (pò
 
 ## Simulacions interactives (Wokwi)
 
-Els reptes de **SA1–SA4 i SA6** tenen el circuit i el codi de solució de referència muntats a Wokwi (versions **mínim** i **ampliat**): vegeu `Simulacions/Wokwi/Reptes/README.md`. Permeten provar i comparar sense maquinari. **Excepcions dins d'aquest rang:** el repte **SA4_B (ventilador)** i l'**ampliat de SA6_C (proporcional)** usen motor DC + pont H, que no és component estàndard de Wokwi, i no s'hi simulen. *(SA5, SA7 i la part micro:bit de SA8 tampoc no són simulables a Wokwi.)*
+Els reptes de **SA1–SA4 i SA6** tenen el circuit i el codi de solució de referència muntats a Wokwi (versions **mínim** i **ampliat**): vegeu `Simulacions/Wokwi/Reptes/README.md`. Permeten provar i comparar sense maquinari. *(SA5, SA7 i la part micro:bit de SA8 no són simulables a Wokwi.)*
 
 ## Convertir un repte en un objecte (disseny de producte)
 

@@ -4,7 +4,7 @@
 |---|---|
 | **Trimestre** | 3r |
 | **Durada** | 10 h (5 sessions) |
-| **Maquinari** | Lliure (Arduino / micro:bit / Imagina 3dBot, segons projecte) |
+| **Maquinari** | Lliure (Arduino / micro:bit / rover propi, segons projecte; Imagina 3dBot de reserva) |
 | **Llenguatge** | Lliure (C/C++ i/o Python) |
 
 ## Vincle competencial

@@ -16,7 +16,7 @@ La SA1 es qualificava només amb el pòster, el quadern i l'observació: cap ins
 - **Avisa'l a la S3 de la SA1** (data i què entra): la prova només fa efecte si se sap que arriba.
 - **Impressió:** obre la pàgina de la prova a la web (vista docent) i imprimeix-la amb el navegador (Ctrl+P, A4). Cada model ocupa **5 pàgines**: **model A = pàgines 1-5**, **model B = pàgines 6-10** (el B comença sempre en pàgina nova). Imprimeix la meitat de còpies de cada rang.
 - **Models A/B:** reparteix-los **alternats per taules**, de manera que dos companys de costat mai no tinguin el mateix model.
-- **Sense apunts ni dispositius.** A diferència de les proves trimestrals (T1-T3, amb quadern consultable), aquí s'avaluen conceptes de base que s'han de saber sense consultar.
+- **Sense apunts ni dispositius.** A diferència de les proves trimestrals (T1-T3, amb el full resum o el quadern consultable), aquí s'avaluen conceptes de base que s'han de saber sense consultar.
 - **Temps:** 5' de repartiment i instruccions dins dels 50'. Avisa a mitja prova («hauríeu de començar la Part B»).
 
 ## Avaluació
@@ -26,7 +26,7 @@ La SA1 es qualificava només amb el pòster, el quadern i l'observació: cap ins
 | **A · Teoria** (5 p) | Model E-P-S, sistema embegut, placa UNO, seguretat, mètode de projecte | **CA5.1** | — (graella) |
 | **B · Pràctica en paper** (5 p) | Llegir, predir, depurar i escriure un sketch senzill | **CA1.1** | R1 (orientativa) |
 
-**On compta:** dimensió **«Proves pràctiques» (20 %)** del 1r trimestre, juntament amb la [Prova T1](Prova_practica_T1.md): **Prova SA1 = 30 %** i **T1 = 70 %** de la dimensió.
+**On compta:** dimensió **«Proves pràctiques» (20 %)** del 1r trimestre, juntament amb la [Prova SA2-SA3](Prova_SA2_SA3.md) i la [Prova T1](Prova_practica_T1.md): **Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %** de la dimensió.
 
 **Orientació:** A1 + A3 + B1 ben fets ≈ 5 (nucli: entén el model E-P-S i sap llegir un `Blink`). Amb A2, A4 i B2 ≈ 7-8. Depurar (B3) i crear (B4) sense errors porta al 9-10.
 

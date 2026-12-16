@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** que un motor DC giri **endavant i enrere** i a diferents velocitats, amb un pont H. És una pràctica curta, fora del braç.
 
-⏱️ 40' de pràctica + el torn de taller (blocs C-D)
+⏱️ 25' a la 2a hora de la Sessió 1 (el taller dels blocs C-D es fa a la Sessió 2)
 
 📦 1 motor DC, el driver L298N, el portapiles (alimentació externa) i cables
 

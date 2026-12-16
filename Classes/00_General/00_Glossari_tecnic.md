@@ -23,7 +23,7 @@
 | resistència de pull-up | *pull-up resistor* | Manté un pin a HIGH quan no hi ha res connectat (l'Arduino en porta d'internes: `INPUT_PULLUP`) | SA3 |
 | full de característiques | *datasheet* | Document oficial d'un component: límits, pins, corbes | SA2+ |
 | pont H | *H-bridge* | Circuit que permet invertir el sentit d'un motor | SA4 |
-| relé | *relay* | Interruptor comandat elèctricament per a càrregues grans | SA2 |
+| relé | *relay* | Interruptor comandat elèctricament per a càrregues grans | SA9 |
 | brunzidor | *buzzer* | Actuador que fa so | SA2 |
 | font d'alimentació | *power supply* | D'on surt l'energia del circuit (USB, piles, font externa) | SA4 |
 

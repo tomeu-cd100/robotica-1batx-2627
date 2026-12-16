@@ -30,28 +30,30 @@ L'avaluació és **competencial, contínua, formativa i global**, d'acord amb el
 
 ## 6.3. Ponderació de la qualificació
 
+> **Cada trimestre té nota pròpia.** Robòtica és l'optativa oficial trimestral i es fa els tres trimestres: cada un es qualifica per separat, aplicant els pesos d'aquesta taula a les SA d'aquell trimestre. No es calcula cap nota final anual.
+
 | Dimensió | Pes | Instruments |
 |---|---|---|
 | **Projectes i productes** | **45 %** | Productes de les SA + defenses (rúbriques). |
-| **Quadern tècnic i pràctiques** | **25 %** | *Logbook*, pràctiques guiades i reptes. |
-| **Proves pràctiques** (programació/electrònica) | **20 %** | Reptes individuals curts. Al 1r trimestre: **Prova SA1** (30 %, teoria + `Blink` en paper) i **T1** (70 %). |
+| **Quadern tècnic i pràctiques** | **25 %** | Al T1, les preguntes dels formularis de pràctica i el full resum en paper; al T2 i al T3, el quadern imprès, que es contesta a classe i es passa als formularis. |
+| **Proves pràctiques** (programació/electrònica) | **20 %** | Reptes individuals curts (T1, T2 i T3). Al 1r trimestre la dimensió es reparteix així: **Prova SA1 20 %** (teoria + `Blink` en paper), **Prova SA2-SA3 30 %** (en paper) i **T1 50 %** (pràctica). |
 | **Actitud, cooperació i autoregulació** | **10 %** | Observació, revisió creuada, autoavaluació. |
 
-> Recomanació: ponderació **per competències** dins de cada dimensió. La qualificació trimestral i final s'expressa amb un enter **del 0 al 10 (sense decimals)**, com estableix el Decret 171/2022.
+> Recomanació: ponderació **per competències** dins de cada dimensió. La qualificació de cada trimestre s'expressa amb un enter **de l'1 al 10, sense decimals**, com estableix el Decret 171/2022. L'escala 0-10 de les rúbriques i les tasques és només una eina interna de càlcul: un 0 intern, o qualsevol resultat per sota d'1, és un **1 a l'acta**.
 
 ### Les tres escales que conviuen (i com es relacionen)
 
 Perquè no es confonguin, al material hi apareixen **tres nombres diferents** que no són el mateix:
 
 1. **Pesos interns d'una SA** (a cada fitxa: «el pòster compta el 45 %, el quadern el 25 %…»): reparteixen la nota **dels productes d'aquella SA** entre els seus lliuraments. No són la nota del trimestre.
-2. **El /10 de cada tasca del Classroom**: és la qualificació **d'aquell lliurament concret** (la fitxa sencera de la SA), amb l'escala 0-10 de la matèria. Alimenta la dimensió que li toca (normalment «Projectes i productes» o «Quadern»), però **no és** la nota de la SA ni del trimestre.
+2. **El /10 de cada tasca del Classroom**: és la qualificació **d'aquell lliurament concret** (la fitxa sencera de la SA), amb l'escala interna 0-10. Alimenta la dimensió que li toca (normalment «Projectes i productes» o «Quadern»), però **no és** la nota de la SA ni del trimestre.
 3. **La ponderació global del trimestre** (taula de dalt: 45/25/20/10): és l'única que produeix la qualificació trimestral, combinant totes les SA del trimestre.
 
 Regla ràpida: *pes intern → dins de la SA · /10 de Classroom → un lliurament · 45/25/20/10 → el trimestre.*
 
 ## 6.4. Caràcter continu i recuperació
 
-- L'avaluació és **contínua**: cada trimestre integra i consolida el següent.
+- L'avaluació és **contínua dins de cada trimestre**: si un CA s'avalua més d'una vegada al trimestre, **preval l'evidència més recent**. Els aprenentatges d'un trimestre són la base del següent, però les notes són independents.
 - Cada producte admet **iteracions de millora** dins el termini (cultura de prototip): la primera «recuperació» és no arribar a necessitar-ne.
 
 ### Recuperació trimestral (instruments concrets)
@@ -85,7 +87,7 @@ La qualificació de la dimensió recuperada **substitueix** l'anterior (no se'n 
 
 Els criteris d'avaluació i les rúbriques es fan **públics a l'inici del curs i de cada SA**, segons exigeix la normativa. Aquesta transparència està **materialitzada en dos instruments per a l'alumnat**:
 
-- **`Classes/00_General/00_Avaluacio_per_alumnat.md`** — guia del sistema d'avaluació en llenguatge d'alumne (ponderació, escala de nota 0-10, rúbriques resumides, què no qualifica, proves, recuperació, ús d'IA). Es reparteix la **primera setmana**.
+- **`Classes/00_General/00_Avaluacio_per_alumnat.md`** — guia del sistema d'avaluació en llenguatge d'alumne (ponderació, escala de nota, rúbriques resumides, què no qualifica, proves, recuperació, ús d'IA). Es reparteix la **primera setmana**.
 - **Caixa «🎯 Objectius i avaluació» a cada fitxa base** — objectius d'aprenentatge de la SA en primera persona ("en acabar podré…") + taula *què lliuro → rúbrica → on compta*. Es llegeix **a l'inici de cada SA** (2 minuts): l'alumnat comença sabent què ha d'assolir i com se'l valorarà.
 
 ## 6.7. Avaluació de la programació i de la pràctica docent

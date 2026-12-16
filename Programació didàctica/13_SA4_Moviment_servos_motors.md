@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Trimestre** | 2n |
-| **Durada** | 6 h (3 sessions; fins al curs 2025-26 eren 4: vegeu la nota de sota) |
+| **Durada** | 6 h (3 sessions; abans en tenia 4: vegeu la nota de sota) |
 | **Maquinari** | Arduino UNO + braç MeArm (4 servos), potenciòmetres, ultrasons; motor DC i driver/pont H (L298N o similar del kit) |
 | **Llenguatge** | C/C++ |
 

@@ -68,8 +68,8 @@
 - **Modelatge (20'):** [`02_inclinacio.py`](codi/02_inclinacio.py): `get_x()`, `get_y()`, llindar i `was_gesture("shake")`; el `print((x, y))` amb **Show data** com a Serial Plotter.
 - **Pràctica guiada (25'):** les fletxes segons la inclinació; ajusten el llindar mirant el gràfic.
 - **Repte (15'):** una **zona morta** proporcional: fletxa petita a poca inclinació, gran a molta.
-- 🔧 **Torn de taller del braç (20'):** carreguen [`04_brac_ordres`](codi/04_brac_ordres/EXPLICACIO.md) a l'Arduino del braç i el proven **escrivint ordres al Monitor sèrie** (`B+`, `P`…). Connecten el **cable del pont** (P1 → D0, GND → GND) amb el braç apagat. Qui no hagi acabat el cablatge de la SA4-S4, l'acaba ara.
-- **Tancament (10'):** formularis de les Pràctiques 2 i 3 i full del quadern imprès. **Sembra per a la SA8:** cada alumne/a anota al quadern els **valors reals de l'acceleròmetre** en 3-4 postures (pla, dret, inclinat, sacseig — `x`, `y`): a la S3 de la SA8 seran el punt de partida del classificador de gestos, i estalvien fixar llindars «a ull».
+- 🔧 **Torn de taller del braç (20'):** carreguen [`04_brac_ordres`](codi/04_brac_ordres/EXPLICACIO.md) a l'Arduino del braç i el proven **escrivint ordres al Monitor sèrie** (`B+`, `P`…). El **cable del pont** (P1 → D0, GND → GND) es connecta a la S3, amb el braç apagat. Qui no hagi acabat el cablatge de la SA4-S3, l'acaba ara.
+- **Tancament (10'):** formularis de les Pràctiques 2 i 3 i full del quadern imprès. **Sembra per a la SA8:** cada alumne/a anota al quadern els **valors reals de l'acceleròmetre** en 3-4 postures (pla, dret, inclinat, sacseig — `x`, `y`): a la S2 de la SA8 seran el punt de partida del classificador de gestos, i estalvien fixar llindars «a ull».
 
 > ⏱️ **Marge:** el temps efectiu real és ~100' (arrencada + recollida), no 120'. Si vas just, retalla primer: **el repte**. El taller no es retalla: la S3 necessita el braç obeint ordres.
 

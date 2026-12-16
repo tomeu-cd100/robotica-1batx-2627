@@ -47,8 +47,8 @@ Completa comparant el **comandament** (Python) amb l'**Arduino que obeeix** (`04
 **Autoavaluació** (situa't; la nota és 0-10):
 | Criteri | Nivell |
 |---|---|
-| El programa Python funciona i està ben indentat (R1) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| La taula comparativa C++/Python és clara i correcta (R4) | ☐ NA ☐ AS ☐ AN ☐ AE |
+| El programa Python funciona i està ben indentat (R1) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| La taula comparativa C++/Python és clara i correcta (R4) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
 
 ---
 

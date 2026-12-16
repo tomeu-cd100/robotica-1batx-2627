@@ -102,7 +102,7 @@ void loop() {
 
 > ✏️ El `switch` és la **transcripció literal** del teu diagrama d'estats (activitat 3.2): cada casella un `case`, cada fletxa un `canviaEstat()`. Si al codi hi ha un `case` que no és al dibuix (o al revés), un dels dos menteix.
 
-## Activitat 4 · Control proporcional (S4)
+## Activitat 4 · Control proporcional (ampliació)
 1. Carrega `04_control_proporcional.ino`. Què és l'**error**? ____________________
 2. Com afecta la constant `K` al moviment de la base? ___________________________
 3. **Repte:** compara el salt (`K = 1`) amb el moviment proporcional al Serial Plotter. Quin deixaria caure menys l'objecte? ______
@@ -111,9 +111,9 @@ void loop() {
 **Autoavaluació** (situa't; la nota és 0-10):
 | Criteri | Nivell |
 |---|---|
-| El codi de control funciona i està comentat (R1) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| El sistema de control és correcte i l'explico bé (R3) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| El diagrama de blocs i l'anàlisi són clars (R4) | ☐ NA ☐ AS ☐ AN ☐ AE |
+| El codi de control funciona i està comentat (R1) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| El sistema de control és correcte i l'explico bé (R3) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| El diagrama de blocs i l'anàlisi són clars (R4) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
 
 ---
 

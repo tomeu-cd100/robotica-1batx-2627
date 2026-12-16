@@ -17,7 +17,7 @@ La matèria adopta un **enfocament competencial** basat en **situacions d'aprene
 | **0. Arrencada i preparació** | 5-10' | Repartiment i recompte de kits, encesa d'ordinadors, obrir l'IDE/simulador, seleccionar placa/port. **No es pot ometre:** és temps real d'aula. |
 | **Activació** | 10' | Repte o pregunta inicial; recuperació del que se sap. Inclou la **graella de repàs espaiat** (5': 3 preguntes retrospectives — sessió anterior · SA anterior · trimestre —, tothom escriu, no qualifica). Banc complet per sessió: `../Classes/00_General/00_Banc_activacio_repas.md`. |
 | **Modelatge (amb PRIMM)** | 20' | El docent mostra el concepte/codi clau (live coding). **Predir abans d'executar:** projecta el codi nou **sense executar-lo** i recull prediccions (~5') *abans* d'investigar-lo. |
-| **Pràctica guiada** | 30-40' | Comença amb el **kata d'escriptura (10')**: individual, amb apunts, s'escriu de zero el bloc central del sketch del dia **abans d'obrir-lo** (enunciats a `Classes/SAn/SAn_katas.md`); després es compara amb el sketch donat i cadascú el replica i el modifica (el dia de mini-check, el mini-check el substitueix). |
+| **Pràctica guiada** | 30-40' | Cadascú segueix els passos de la pràctica: replica el sketch donat i el modifica. *(El kata d'escriptura de 10' és opcional des del 14-11-2026: vegeu la nota sobre els katas, més avall.)* |
 | **Pràctica autònoma / repte** | 30-40' | Repte obert que aplica el concepte. El **"+ repte"** fa de marge: s'escurça si la sessió va justa. |
 | **Tancament i registre** | 10' | Posada en comú, autoavaluació i **quadern tècnic** (*logbook*). |
 | **Recollida** | 5' | Desconnexió segura, recompte i ordre del material. |
@@ -29,7 +29,7 @@ La matèria adopta un **enfocament competencial** basat en **situacions d'aprene
 > | Fase | Amb grup petit |
 > |---|---|
 > | Arrencada i recollida | 15-20' → **8-10'** (menys material a repartir i recomptar) → el temps efectiu puja a **~110'** |
-> | Modelatge i kata | **igual**: són exposició i escriptura individual, no depenen de la ràtio |
+> | Modelatge | **igual**: són exposició i escriptura individual, no depenen de la ràtio |
 > | Pràctica guiada i repte | **-25/-30 %**: pots atendre tothom sense que ningú esperi torn |
 > | Mini-defenses i defenses | proporcionals al nombre d'alumnes (amb 5, ~5' en lloc de ~12') |
 >
@@ -46,7 +46,7 @@ Amb PRIMM l'alumnat sempre parteix de **codi donat**; el projecte final (SA9) de
 | **SA7–SA8** | Full-xuleta d'API (les crides, sense estructura). | **Un repte per SA "a full en blanc"**: editor buit, només amb la xuleta i el pseudocodi propi. |
 | **SA9** | Cap (plantilla d'esquelet opcional). | Escriu el seu propi codi (per això la SA9 **no** té PRIMM). |
 
-> ✍️ **El kata segueix els mateixos trams:** **SA2-SA3**, el kata és la **rèplica** del que s'ha modelat (fixar sintaxi); **SA4-SA6**, és una **variació** del que s'ha modelat (transferir el patró amb valors o peça diferents); **SA7-SA8**, el kata es fa **abans** que el docent modeli el bloc (enunciat de comportament: primer escriuen, després el modelatge tanca). En cada sessió hi ha **un sol kata** (el del sketch nuclear); el dia de mini-check, el mini-check el substitueix (mateix múscul: escriptura individual).
+> ✍️ **Si fas servir els katas (opcionals i arxivats), segueixen els mateixos trams:** **SA2-SA3**, el kata és la **rèplica** del que s'ha modelat (fixar sintaxi); **SA4-SA6**, és una **variació** del que s'ha modelat (transferir el patró amb valors o peça diferents); **SA7-SA8**, el kata es fa **abans** que el docent modeli el bloc (enunciat de comportament: primer escriuen, després el modelatge tanca). En cada sessió hi ha **un sol kata** (el del sketch nuclear); el dia de mini-check, el mini-check el substitueix (mateix múscul: escriptura individual).
 >
 > 🗄️ **Des del 14-11-2026**, els katas de totes les SA (SA2-SA8) són arxivats a `docs/arxiu/` (material d'ampliació per a alumnat avançat): ja no formen part de la ruta de l'alumnat.
 
@@ -100,7 +100,7 @@ logística i passa a amagar qui no programa mai (l'*efecte passatger*).
 
 - **Programació:** Arduino IDE (C/C++), editor Python de micro:bit / Thonny, MakeCode (transició).
 - **Simulació:** **Tinkercad Circuits** i **Wokwi** (C++ i MicroPython) per a treball previ, aules nombroses o alumnat sense placa en un moment donat.
-- **Documentació:** quadern tècnic digital (Markdown / document compartit), repositori d'evidències.
+- **Documentació:** **Quadern tècnic (25 %):** al T1, les preguntes dels formularis de pràctica i el full resum en paper; al T2 i al T3, el quadern imprès, que es contesta a classe i es passa als formularis.
 - **Gestió d'aula:** rúbriques compartides, llistes de verificació, exemples model.
 
 > Els recursos concrets (lliçons, bancs de pràctiques, tutorials) són a `Recursos/Recursos_Professorat_Robotica_1Batx.xlsx`.

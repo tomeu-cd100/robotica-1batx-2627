@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** el primer comportament **autònom** del rover: avança i, quan l'ultrasons veu un obstacle, recula i busca via lliure.
 
-⏱️ La sessió
+⏱️ La 2a hora de la Sessió 2
 
 📦 El teu rover amb l'ultrasons HC-SR04 al davant, un regle i unes quantes capses per fer obstacles
 

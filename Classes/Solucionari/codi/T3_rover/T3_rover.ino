@@ -105,7 +105,7 @@ void evitarObstacles() {
 }
 
 // Lectura de l'HC-SR04. El 0 (sense eco) es tracta com a "molt lluny" (400):
-// el mateix criteri que el sketch d'alarma de SA3, per evitar falses esquives.
+// el mateix criteri que el sketch d'ultrasons de SA4, per evitar falses esquives.
 long distanciaCm() {
   digitalWrite(PIN_TRIG, LOW); delayMicroseconds(2);
   digitalWrite(PIN_TRIG, HIGH); delayMicroseconds(10);

@@ -51,11 +51,11 @@
 ## Autoavaluació (model)
 | Aspecte | Nivell |
 |---|---|
-| Funció | AE — fa els 3 estats de manera fiable |
-| Usabilitat | AN — un sol botó intuïtiu; falta etiqueta dels colors |
-| Construcció | AN — sòlid; les vores es poden refinar |
-| Ecodisseny | AE — cartró i paper reutilitzats, desmuntable |
-| Comunicació | AE — decisions justificades |
+| Funció | Excel·lent — fa els 3 estats de manera fiable |
+| Usabilitat | Notable — un sol botó intuïtiu; falta etiqueta dels colors |
+| Construcció | Notable — sòlid; les vores es poden refinar |
+| Ecodisseny | Excel·lent — cartró i paper reutilitzats, desmuntable |
+| Comunicació | Excel·lent — decisions justificades |
 
 ---
 
@@ -105,11 +105,11 @@
 ## Autoavaluació (model)
 | Aspecte | Nivell |
 |---|---|
-| Funció | AE — control en llaç tancat amb histèresi correcte |
-| Usabilitat | AN — el LED d'estat ajuda; falta ajustar la consigna fàcilment |
-| Construcció | AN — estanc i estable; acabat millorable |
-| Ecodisseny | AE — PET reutilitzat, desmuntable |
-| Comunicació | AE — justifica el perquè de la histèresi i la separació |
+| Funció | Excel·lent — control en llaç tancat amb histèresi correcte |
+| Usabilitat | Notable — el LED d'estat ajuda; falta ajustar la consigna fàcilment |
+| Construcció | Notable — estanc i estable; acabat millorable |
+| Ecodisseny | Excel·lent — PET reutilitzat, desmuntable |
+| Comunicació | Excel·lent — justifica el perquè de la histèresi i la separació |
 
 ---
 

@@ -11,7 +11,7 @@
 |---|---|---|---|
 | **S1** · Semàfor | **D'on surt el 220 Ω** (llei d'Ohm a la pissarra, 5'). Després, llegeix el `loop()` del semàfor en veu alta com una **recepta**: encén, espera, apaga. `delay()` **atura tot**. Al final, el mateix amb `switch`: «on hi posaríeu una 4a fase?» | Un sol LED sense resistència per a tots tres · `case` sense `break` · qui no fa passar el seu circuit pel **Racó de mesura** | Semàfor funcionant · durades i mesures apuntades. La fase nocturna és repte, no mínim |
 | **S2** · PWM i RGB | `digitalWrite` = 0 o 1; `analogWrite` = **0 a 255**. Pregunta: «què fa el 128?» **Només pins `~`** (3, 5, 6, 9, 10, 11). | LED en un pin sense `~` · el mòdul RGB amb el − fora de GND | *Fade* funcionant · 3 colors RGB apuntats |
-| **S3** · Panell | Gairebé res: **mini-check** (10') i recorda **mínim = 2 estats amb color + so**. Fes-los omplir la taula d'estats **abans** de tocar codi. | Qui programa sense haver dissenyat els estats · relé mal alimentat | Panell amb ≥2 estats · checklist fet · **defensa d'1'** (R1 + R2) · formulari **enviat** |
+| **S3** · Panell | Gairebé res: **mini-check** (10') i recorda **mínim = 2 estats amb color + so**. Fes-los omplir la taula d'estats **abans** de tocar codi. | Qui programa sense haver dissenyat els estats · brunzidor connectat a 5 V en lloc d'un pin | Panell amb ≥2 estats · checklist fet · **defensa d'1'** (R1 + R2) · formulari **enviat** |
 
 > 🚩 **L'arrencada explica la pràctica de la fita del dia** (S2: la ④ RGB, perquè la ③ és curta; S3: la ⑤), no la SA sencera. Acaba-la amb la pregunta de la columna. Qui va endarrerit la té igualment a la pàgina: el «🧠 Vols saber per què funciona?» de cada pràctica és el mateix contingut.
 
@@ -95,7 +95,7 @@
 
 > ⏱️ **Marge:** el temps efectiu real és ~100' (arrencada + recollida), no 120'. Si vas just, retalla primer: **la personalització extra d'estats i seqüència (dins la Pràctica; limita el panell a 2-3 estats)**.
 
-**Producte:** dispositiu de senyalització programable (semàfor amb fase nocturna o panell d'estat RGB + so + càrrega).
+**Producte:** dispositiu de senyalització programable (semàfor amb fase nocturna o panell d'estat RGB + so).
 **Avaluació:** rúbriques **R1** (codi) i **R2** (circuit).
 
 ### Mapa d'avaluació (traçabilitat)

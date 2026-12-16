@@ -4,7 +4,7 @@
 
 ---
 
-## SA7 (Imagina 3dBot)
+## SA7 (sketches per a la 3dBot; per al rover, vegeu el dossier)
 
 ### + Repte: compensar per anar recte (offset de velocitats)
 Si el robot tira cap a un costat, aplica un petit offset a una roda:
@@ -149,7 +149,7 @@ El projecte final és **obert**: no té solucionari tancat. L'avaluació es fa a
 > Implementació completa d'exemple del producte final (dossier
 > [🚗 Projecte T3](../00_General/00_Projecte_T3_Rover.md)): màquina d'estats
 > de modes, seguir línia, evitar obstacles i telemetria per ràdio. És UNA
-> solució possible: les parelles en poden fer variants.
+> solució possible: cada alumne/a en pot fer variants.
 > Fitxers complets: [`T3_rover.ino`](https://github.com/tomeu-cd100/robotica-1batx-2627/blob/main/Classes/Solucionari/codi/T3_rover/T3_rover.ino) i
 > [`T3_rover_microbit_telemetria.py`](https://github.com/tomeu-cd100/robotica-1batx-2627/blob/main/Classes/Solucionari/codi/T3_rover_microbit_telemetria.py).
 
@@ -215,7 +215,7 @@ La maniobra d'esquiva (aturar, enrere, girar) fa servir
 `esperaVigilantXoc()` en lloc de `delay()`: així el para-xocs es continua
 vigilant fins i tot **durant** la maniobra. La lectura de l'HC-SR04
 (`distanciaCm()`) tracta el 0 (sense eco) com a "molt lluny" (400 cm) —
-**el mateix criteri del sketch d'alarma de SA3**, per evitar falses esquives.
+**el mateix criteri del sketch d'ultrasons de SA4**, per evitar falses esquives.
 
 ```cpp
 // --- Comportament 2: evitar obstacles amb l'ultraso ---
@@ -256,7 +256,7 @@ bool esperaVigilantXoc(unsigned long ms) {
 
 ```cpp
 // Lectura de l'HC-SR04. El 0 (sense eco) es tracta com a "molt lluny" (400):
-// el mateix criteri que el sketch d'alarma de SA3, per evitar falses esquives.
+// el mateix criteri que el sketch d'ultrasons de SA4, per evitar falses esquives.
 long distanciaCm() {
   digitalWrite(PIN_TRIG, LOW); delayMicroseconds(2);
   digitalWrite(PIN_TRIG, HIGH); delayMicroseconds(10);

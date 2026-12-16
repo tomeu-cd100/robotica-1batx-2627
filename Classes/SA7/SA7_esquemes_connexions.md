@@ -1,11 +1,11 @@
 # SA7 · Esquemes i connexions
 
-> 🧑‍🎓 **Quan toca?** El **Pas 1 (pins)** es fa **abans de tot** (sessió 0/1): sense els pins correctes cap sketch no mou res. Després: cinemàtica → Activitat 1 (S1) · ultrasons → Activitat 3 (S3) · sensors de línia → Activitat 4 (S4). La pista la prepara el docent.
+> 🧑‍🎓 **Quan toca?** El **Pas 1 (pins)** es fa **abans de tot** (sessió 0/1): sense els pins correctes cap sketch no mou res. Després: cinemàtica → Activitat 1 (S1) · ultrasons → Activitat 3 (S2) · sensors de línia → Activitat 4 (S3). La pista la prepara el docent.
 
-> La **Imagina 3dBot** ja porta integrats els motors i (segons model) sensors. El punt crític és **saber a quins pins estan connectats** per posar-los al codi.
+> Els pins del teu **rover** ja els tens decidits: són a la taula de cablatge del **[dossier del rover](../00_General/00_Projecte_T3_Rover.md)**. Si treballes amb la **Imagina 3dBot** de reserva, que ja porta integrats els motors i (segons model) sensors, el punt crític és **saber a quins pins estan connectats**.
 
-## Pas 1 · Identificar els pins (segons el manual de la placa)
-Consulta la documentació de la teva Imagina 3dBot i anota:
+## Pas 1 · Identificar els pins
+Consulta el dossier del rover (o el manual de la Imagina 3dBot, si fas servir la de reserva) i anota:
 
 | Element | Pin (a omplir) |
 |---|---|

@@ -1,6 +1,6 @@
 # SA9 · Checklist docent — Repte final integrador
 
-**10 h (5 sessions) · Maquinari i llenguatge lliures (Arduino / micro:bit / Imagina 3dBot) · Criteris CA2.1, CA3.1, CA4.1, CA5.1, CA5.2, CA5.3 · TOTES les rúbriques R1–R5**
+**10 h (5 sessions) · Maquinari i llenguatge lliures (Arduino / micro:bit / rover propi) · Criteris CA2.1, CA3.1, CA4.1, CA5.1, CA5.2, CA5.3 · TOTES les rúbriques R1–R5**
 
 > Eina d'acció d'una cara. Condensa la [`SA9_guia_docent.md`](SA9_guia_docent.md). Projecte de **síntesi** del curs (autonomia total, sense PRIMM).
  **Quan s'usa:** imprimeix-lo en **preparar la SA** (§1) i tingues-lo **a taula a cada sessió** (§2–§4).
@@ -9,7 +9,7 @@
 - [ ] Tenir a punt les **plantilles**: `Banc_de_reptes` · `Planificacio_agile_PLANTILLA` · `Dossier_tecnic_PLANTILLA` · `Codi_base_PLANTILLA/`
 - [ ] **Banc de reptes amb nivells** perquè cada alumne/a triï segons ambició (diversitat) — i **sense repetir repte** entre els 5 projectes
 - [ ] Oferir el [`00_Banc_objectes_disseny.md`](../00_General/00_Banc_objectes_disseny.md) com a font d'idees (objecte real amb carcassa/maqueta, ecodisseny ODS 12)
-- [ ] Material lliure disponible (Arduino / micro:bit / 3dBot) + components reutilitzables
+- [ ] Material lliure disponible (Arduino / micro:bit / rover; 3dBot de reserva) + components reutilitzables
 - [ ] **Preparar la prova pràctica T3** (robot + sistema connectat)
 - [ ] Compartir **TOTES les rúbriques R1–R5** amb l'alumnat *abans* de començar
 - [ ] Planificar **defenses esglaonades**: **5 defenses individuals × 10–12' = 50–60'**, i a la S4 hi van també la retrospectiva (10'), el «Python flash» (5') i el tancament (~20') → 85–95' dels ~100' efectius. **Avança 1–2 defenses al final de la S3** per tenir marge

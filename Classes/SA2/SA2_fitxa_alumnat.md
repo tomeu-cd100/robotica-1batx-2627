@@ -56,10 +56,10 @@ En aquesta pàgina hi tens el que et pot fer falta mentre treballes: què aprend
 Dissenya un panell que avisi de 3 **estats** amb color + so:
 
 | Estat | Color | So (brunzidor) |
-|---|---|---|---|
-| Tot correcte | | | |
-| Avís | | | |
-| Alarma | | | |
+|---|---|---|
+| Tot correcte | | |
+| Avís | | |
+| Alarma | | |
 
 **Explica'l en 1 minut:** què fa el teu panell i una millora que li faries. Es corregeix amb **R1** (codi) i **R2** (circuit).
 

@@ -9,7 +9,7 @@
   Truc per trobar els angles limit: obre el Monitor serie (9600). Cada mig
   segon s'hi escriuen els 4 angles. Mou un potenciometre a poc a poc fins que
   la peca toqui, i anota l'angle una mica abans.
-  Quan: S4 - producte
+  Quan: S3 - producte
 */
 
 #include <Servo.h>

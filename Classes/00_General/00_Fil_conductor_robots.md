@@ -12,8 +12,7 @@
 
 L'assignatura es diu **Robòtica**, però cap situació d'aprenentatge, per si
 sola, acaba en un robot complet: es treballa amb components solts (un LED,
-un sensor, un servo) i només la SA7 usa un robot ja muntat (la Imagina
-3dBot, de dotació). Per tancar aquest buit, cada trimestre convergeix en la
+un sensor, un servo). Per tancar aquest buit, cada trimestre convergeix en la
 construcció d'un **robot real per alumne/a**, aprofitant la talladora làser
 **xTool S1** i la impressora 3D **Bambu Lab P2S Combo** de l'aula.
 
@@ -52,24 +51,19 @@ Dossier de cada robot (peces, esquema de muntatge, cablatge i rúbrica):
 |---|---|---|
 | T1 | S3 de SA2 | Carcassa en forma d'ou, una per alumne/a: tallada al làser (2 plaques de DM + separadors) o impresa en 3D (closca + tapa), amb el frontal personalitzat |
 | T2 | **Torns de taller** de 20-45' a les sessions de SA4-SA6 | El MeArm es munta bloc a bloc al llarg del trimestre, i totes les pràctiques del trimestre s'hi fan a sobre, amb les peces tallades pel docent abans de la s13 ([detall al dossier](00_Projecte_T2_Brac.md#el-braç-es-construeix-al-llarg-de-tot-el-trimestre)) |
-| T3 | Sessió 0 del trimestre (abans de SA7) | Muntatge del xassís del rover (2 pisos) |
+| T3 | Sessió 0 del trimestre (abans de SA7) | Muntatge del xassís del rover (encaixos, sense cola) i cablatge |
 
 <div class="nomes-docent" markdown="1">
 
 > 🧑‍🏫 **D'on surten les hores (nota per al docent):** T1 usa la palanca
 > oficial del pla de contingència (el repte de la S2 de SA2 fa de producte i
 > la S3 queda per a la fabricació); T3 comprimeix SA8 de 6 a 4 h (fusió de
-> S1+S2) i trasllada les 2 h a l'inici del trimestre. **El T2 ja no gasta cap
-> palanca** (des del 24-10-2026): el braç es construeix en **torns de
-> taller** que ocupen el temps de les pràctiques retirades o escurçades
-> (des del 28-10-2026: motor DC reduït, barrera, termòstat, llum de nit…). **Curs 2026-27:**
-> el T2 comença l'11-01-2027 i la SA4 s'ha comprimit a 3 sessions, així que
-> aquest marge ja s'ha gastat. *(Abans: la S4 de SA4 era un **marge real
-> d'~2 h** comprimible, i és la candidata natural per cobrir el dèficit del
-> T3 (decisió abans de Setmana Santa). La tercera palanca (SA7 de 8 a 6 h)
-> continua sent l'**últim recurs**. Si els torns de taller fallen (tall no a
-> punt a la s13), es torna a la fabricació concentrada a la S4 de SA4 i el
-> marge torna a ser pràcticament **zero**. Senyal
+> telemetria i auditoria IoT) i trasllada les 2 h a l'inici del trimestre. **El
+> T2 no gasta cap palanca** (des del 24-10-2026): el braç es construeix en
+> **torns de taller** que ocupen el temps de les pràctiques retirades o
+> escurçades (motor DC reduït, barrera, termòstat, llum de nit…). **Curs
+> 2026-27:** la SA4 té 3 sessions i la SA7 també, i el T3 suma 22 h: sessió 0
+> (2) + SA7 (6) + SA8 (4) + SA9 (10). Senyal
 > d'alerta: si el T1 no tanca SA3 al desembre, el tamagotchi de gener es
 > reparteix amb les carcasses **fetes pel docent** en lloc d'esperar una
 > sessió de tall addicional. Detall complet al document
@@ -82,7 +76,7 @@ Dossier de cada robot (peces, esquema de muntatge, cablatge i rúbrica):
 1. **Abans de la sessió**, cadascú porta l'esborrany de la cara fet (de
    casa o del tancament de la S3 anterior).
 2. **Durant la sessió**, s'ajusta l'esborrany al fitxer, el docent el valida
-   i es talla per **rotacions** (grups de 2-3 parelles, 10-15 min cadascun)
+   i es talla per **rotacions** (2-3 alumnes cada vegada, 10-15 min)
    mentre la resta munta l'estructura ja tallada o avança en la
    programació.
 3. Les **impressions 3D** es llancen entre sessions: el docent gestiona la

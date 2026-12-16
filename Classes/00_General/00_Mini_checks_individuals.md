@@ -1,8 +1,8 @@
 # 00 · Mini-checks individuals (detecció precoç de l'«efecte passatger»)
 
 > **Per a qui és?** Per al **docent**. Un **micro-repte individual de 10 minuts** per SA (SA2–SA8), a fer **en solitari i sense apunts**. **No qualifica**: és un radar formatiu.
-> **Quan es passa?** A l'**inici de la sessió que indica cada fitxa** (normalment la S3 o la S4, abans del producte o de la prova): prou aviat per reaccionar, prou tard perquè hi hagi hagut pràctica.
-> **Relació amb els katas:** els katas de cada SA (`SAn_katas.md`) entrenen l'escriptura cada sessió, amb apunts; el mini-check és el radar sense apunts. El dia de mini-check, aquest **substitueix el kata** de la sessió (mateix múscul: escriptura individual).
+> **Quan es passa?** A l'**inici de la sessió que indica cada fitxa** (la S3, i a la SA8 la S2, abans del producte o de la prova): prou aviat per reaccionar, prou tard perquè hi hagi hagut pràctica.
+> **Relació amb els katas:** els katas són arxivats a `docs/arxiu/` (14-11-2026) i ja no formen part de la ruta: el mini-check és el radar d'escriptura individual del curs.
 
 ## El problema que resol
 
@@ -10,7 +10,7 @@ El curs treballa de manera **individual** (`Programació didàctica/04_Metodolog
 
 ## Rutina (10 minuts)
 
-1. **Quan:** a l'**inici de la sessió indicada** de cada SA (normalment la darrera; a SA3 i SA6, la penúltima, perquè la darrera **és, sencera, la prova trimestral**). **Aquell dia el mini-check substitueix la graella d'activació** (`00_Banc_activacio_repas.md`) **i el kata de la sessió** (`SAn_katas.md`): tots tres són escriptura individual, i no se sumen.
+1. **Quan:** a l'**inici de la sessió indicada** de cada SA (normalment la darrera; a SA3 i SA6, la penúltima, perquè la darrera **és, sencera, la prova trimestral**). **Aquell dia el mini-check substitueix la graella d'activació** (`00_Banc_activacio_repas.md`): tots dos són escriptura individual, i no se sumen.
 2. **Com:** **sense apunts i sense mirar la pantalla del costat**, en paper o a l'editor amb el projector apagat. 10' clavats.
 3. **Correcció:** no es puntua. El docent fa una passada ràpida amb **semàfor**:
    - 🟢 **Ho fa sol** (errors de detall com a molt).
@@ -18,7 +18,7 @@ El curs treballa de manera **individual** (`Programació didàctica/04_Metodolog
    - 🟠🔴 **No se'n surt sol** (no distingeix les estructures bàsiques).
 4. **Acció amb els 🔴 (el sentit de tot plegat):**
    - Deriva a la secció de **`SA0/SA0_guia_programacio.md`** indicada a cada check.
-   - A la sessió següent, assigna-li el rol de **Programador/a** (que escrigui ell/a, amb la parella de suport — no a l'inrevés).
+   - A la sessió següent, fes que **escrigui ell/a** el codi amb el teu suport o el d'un company al costat (no a l'inrevés).
    - Si es repeteix dues SA seguides, activa mesures addicionals (`Programació didàctica/05_Atencio_a_la_diversitat.md` §5.2).
 5. **Registre:** un semàfor per alumne/a a les columnes «Mini-check SA__» del full de seguiment del grup (`Avaluació/Full_seguiment_grup.md`). En acabar el trimestre, la sèrie de semàfors és evidència d'evolució (no de nota).
 
@@ -71,7 +71,7 @@ El curs treballa de manera **individual** (`Programació didàctica/04_Metodolog
 **🟢** explica i escriu els dos llindars · **🟡** intueix el problema però només mou el llindar · **🔴** no veu el problema.
 **Reforç 🔴:** repassar `02_pinca_histeresi.ino` i la gràfica de la histèresi de la fitxa SA6.
 
-## SA7 · Mini-check (inici de la Sessió 4)
+## SA7 · Mini-check (inici de la Sessió 3)
 
 **Enunciat (projectar):**
 > El robot té les funcions fetes: `distancia()` (cm), `endavant()`, `atura()` i `gira_dreta()` — les mateixes de la SA7. Escriu el **`loop()` complet** del comportament *evita-obstacles*: si hi ha res a menys de 15 cm, atura't i gira; si no, endavant.
@@ -80,7 +80,7 @@ El curs treballa de manera **individual** (`Programació didàctica/04_Metodolog
 **🟢** estructura reactiva correcta · **🟡** lògica bé però llegeix el sensor un sol cop · **🔴** no lliga sensor→decisió→acció.
 **Reforç 🔴:** repassar `03_evita_obstacles.ino` i el cicle "llegir → decidir → actuar".
 
-## SA8 · Mini-check (inici de la Sessió 3)
+## SA8 · Mini-check (inici de la Sessió 2)
 
 **Enunciat (projectar):**
 > Anota què fa **cada línia** d'aquest emissor de telemetria:
@@ -95,7 +95,7 @@ El curs treballa de manera **individual** (`Programació didàctica/04_Metodolog
 
 **Què mires:** `group` = canal compartit (el receptor ha de tenir el mateix) · `radio.on()` obligatori · `send(str(...))` envia text · `sleep` marca la cadència de mostreig.
 **🟢** explica `group` i `send` · **🟡** descriu línies però no el paper del `group` · **🔴** no distingeix emissor de receptor.
-**Reforç 🔴:** repassar `01_telemetria_emissor.py`/`02_telemetria_receptor.py` en parella, rol de Programador/a.
+**Reforç 🔴:** repassar `01_telemetria_emissor.py`/`02_telemetria_receptor.py` i explicar-los línia a línia a un company.
 
 ---
 

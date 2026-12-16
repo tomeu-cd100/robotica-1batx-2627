@@ -1,6 +1,6 @@
 # SA7 · Robòtica mòbil: cinemàtica i trajectòries
 
-Setena situació d'aprenentatge (**8 h · 4 sessions** + sessió 0 de muntatge, 3r trimestre). El robot **es mou sol**: control diferencial de motors, **trajectòries** programades (quadrat, recorregut) i **comportaments autònoms** (evita-obstacles amb ultrasons, seguidor de línia amb IR), amb proves i **iteració**. Maquinari: **el teu rover**, el robot que muntes a la **sessió 0** ([dossier del rover](../00_General/00_Projecte_T3_Rover.md)); la placa Imagina 3dBot queda de **reserva** (pla B). Programació oficial: [`Programació didàctica/16_SA7_Robotica_mobil.md`](../../Programació%20didàctica/16_SA7_Robotica_mobil.md).
+Setena situació d'aprenentatge (**6 h · 3 sessions** + sessió 0 de muntatge, 3r trimestre). El robot **es mou sol**: control diferencial de motors, **trajectòries** programades (quadrat, recorregut) i **comportaments autònoms** (evita-obstacles amb ultrasons, seguidor de línia amb IR), amb proves i **iteració**. Maquinari: **el teu rover**, el robot que muntes a la **sessió 0** ([dossier del rover](../00_General/00_Projecte_T3_Rover.md)); la placa Imagina 3dBot queda de **reserva** (pla B). Programació oficial: [`Programació didàctica/16_SA7_Robotica_mobil.md`](../../Programació%20didàctica/16_SA7_Robotica_mobil.md).
 
 > ⚙️ **Important:** els `.ino` de la SA7 estan escrits per a la placa 3dBot (un pin de direcció per motor). El **L298N del rover** en fa servir dos: no n'hi ha prou de canviar els números. A la [Pràctica 1](codi/01_moviment_basic/EXPLICACIO.md) (pas 4) hi tens el **bloc del rover** que substitueix els pins i la funció `motors()`; a les altres pràctiques es fa igual. Si treballes amb la 3dBot de reserva, posa-hi els pins reals del seu manual. La lògica no s'ha de tocar.
 
@@ -24,15 +24,15 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 
 - ② [Pràctica 2 · Trajectòria en quadrat](codi/02_trajectoria_quadrat/EXPLICACIO.md) — calcules i calibres el gir de 90°.
 
-🚩 **Final de la Sessió 2:** formulari de la ② enviat i el full del 📓 quadern omplert.
+🚩 **A mitja Sessió 2 (final de la 1a hora):** formulari de la ② enviat.
 
 - ③ [Pràctica 3 · Evita-obstacles](codi/03_evita_obstacles/EXPLICACIO.md) — el primer comportament autònom: percepció, decisió, acció.
 
-🚩 **Final de la Sessió 3:** formulari de la ③ enviat i el full del 📓 quadern omplert.
+🚩 **Final de la Sessió 2:** formulari de la ③ enviat i el full del 📓 quadern omplert.
 
 - ④ [Pràctica 4 · Seguidor de línia](codi/04_seguidor_linia/EXPLICACIO.md) — el producte: el rover segueix la pista i en millores el temps de volta.
 
-🚩 **Final de la Sessió 4:** formulari de la ④ enviat, **Entrega final** feta i el full del 📓 quadern omplert.
+🚩 **Final de la Sessió 3:** formulari de la ④ enviat, **Entrega final** feta i el full del 📓 quadern omplert.
 
 ## 🏁 Entrega final
 
@@ -48,9 +48,8 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 | Quan | Què | On |
 |---|---|---|
 | S1 | Formulari i foto de la Pràctica 1 | Tasques de Classroom (enllaços a l'últim pas de cada pràctica) |
-| S2 | Formulari i foto de la Pràctica 2 | Les tasques de Classroom de la pràctica |
-| S3 | Formulari i foto de la Pràctica 3 | Les tasques de Classroom de la pràctica |
-| S4 | Formulari i foto de la Pràctica 4 + **el rover autònom**, demostració i defensa de 2' + **Entrega final** | A l'aula i a Classroom. S'avalua amb **R1**, **R3** i **R4** |
+| S2 | Formularis i fotos de les Pràctiques 2 i 3 | Les tasques de Classroom de cada pràctica |
+| S3 | Formulari i foto de la Pràctica 4 + **el rover autònom**, demostració i defensa de 2' + **Entrega final** | A l'aula i a Classroom. S'avalua amb **R1**, **R3** i **R4** |
 | ⭐ | [Repte triat (A, B o C)](../../Reptes/Reptes_SA7.md) | El docent el valida i pinteu l'estrella al [tauler de reptes](../00_General/00_Tauler_reptes.md) |
 | 📓 | Full del quadern tècnic de cada sessió | En paper, en acabar la sessió |
 | 🤖 | El rover muntat i funcionant | És la plataforma de tota la SA: [dossier del rover](../00_General/00_Projecte_T3_Rover.md) |
@@ -67,7 +66,7 @@ Fes les pràctiques **en ordre i al teu ritme**. Cada pràctica acaba enviant el
 
 | Fitxer | Descripció |
 |---|---|
-| [`SA7_guia_docent.md`](SA7_guia_docent.md) | Guia del professorat: objectius, 4 sessions, mètode de projecte, mapa d'avaluació i errors freqüents. |
+| [`SA7_guia_docent.md`](SA7_guia_docent.md) | Guia del professorat: objectius, 3 sessions, mètode de projecte, mapa d'avaluació i errors freqüents. |
 | [`SA7_fitxa_alumnat.md`](SA7_fitxa_alumnat.md) | **Fitxa base** (nucli d'una cara, per a tot l'alumnat): Activitats 1-4 + quadern. |
 | [`SA7_fitxa_ampliada.md`](SA7_fitxa_ampliada.md) | **Versió ampliada** (aprofundiment): totes les rutines (ajuda entre iguals, revisió creuada, exit ticket, ODS, PC) i ampliacions. |
 | [`SA7_checklist_docent.md`](SA7_checklist_docent.md) | **Checklist docent** (una cara): logística prèvia, punts de control per sessió, avaluació i diversitat. |

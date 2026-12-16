@@ -1,6 +1,6 @@
 # SA6 · Guia docent — Sistemes de control: llaç obert/tancat i màquines d'estats
 
-**Durada:** 8 h (4 sessions; la 4a amb ampliacions opcionals) · **Maquinari:** el braç MeArm amb l'Arduino + sensor de col·lisió, ultrasons, 2 polsadors i el pont micro:bit · **Llenguatge:** C/C++
+**Durada:** 8 h (4 sessions; la 4a és, sencera, la prova T2) · **Maquinari:** el braç MeArm amb l'Arduino + sensor de col·lisió, ultrasons, 2 polsadors i el pont micro:bit · **Llenguatge:** C/C++
 **Referència:** [`Programació didàctica/15_SA6_Sistemes_control.md`](../../Programació%20didàctica/15_SA6_Sistemes_control.md) · **Esquemes:** [`SA6_esquemes_connexions.md`](SA6_esquemes_connexions.md)
 
 > 🧭 **Com s'usa aquesta guia.** **Abans de la SA:** objectius, material i codi de suport (la logística, al checklist docent). **A cada sessió:** la secció «SESSIÓ n» corresponent, amb el «Guió de modelatge» i els «Errors freqüents» a mà. **Durant tota la SA:** diversitat (DUA), ajuda i revisió entre iguals, i pensament computacional. **En avaluar:** «Avaluació formativa (instruments)». **Per contextualitzar:** context real i ODS.
@@ -127,7 +127,7 @@
 
 - **S2 (deures):** reparteix la targeta [`00_Repas_expres_MicroPython.md`](../00_General/00_Repas_expres_MicroPython.md) (taula C++↔Python + els 5 patrons de la prova + autotest amb solucions). 10-15' a casa, amb el simulador si no tenen placa.
 - **S3 (5', després del mini-check):** «Python flash» col·lectiu — projecta la targeta i demana en veu alta: *com s'escriu aquest `if` en Python? què retorna `radio.receive()` si no hi ha res?* Dos o tres ping-pongs en tenen prou per reactivar-ho.
-- **Qui suspèn l'autotest** (no sap fer el patró llindar+alerta sense mirar): que refaci les activitats 1-2 de la fitxa de SA5 abans de la prova.
+- **Qui suspèn l'autotest** (no sap fer el patró llindar+alerta sense mirar): que refaci les Pràctiques 2 i 4 de la SA5 (inclinació i ràdio) abans de la prova.
 
 ---
 
@@ -135,15 +135,17 @@
 
 > 📋 **Aquesta sessió és, sencera, la prova trimestral T2** ([`Avaluació/Prova_practica_T2.md`](../../Avaluació/Prova_practica_T2.md)): individual, dues parts (control Arduino + micro:bit), quadern i esquemes consultables. **No s'hi programa cap altra activitat** ([`08_Sequenciacio`](../../Programació%20didàctica/08_Sequenciacio_temporal_anual.md)).
 
-- **Instruccions (5-10'):** material (el braç o un servo solt + ultrasons, i 2 micro:bit), què es pot consultar, estructura per nivells (nucli = histèresi; ampliacions = indicador, proporcional, ràdio).
-- **Prova (~80-85'):** Part A (pinça automàtica amb histèresi) + Part B (comandament micro:bit). El docent només resol incidències de material.
-- **Tancament (10'):** recollida; recordar el **pla de millora personal** (es reprèn a l'inici de la SA7).
+- **Instruccions (5', cada dia):** material (el braç o un servo solt + ultrasons, i 2 micro:bit), què es pot consultar, estructura per nivells (nucli = histèresi; ampliacions = indicador, proporcional, ràdio).
+- **Prova, en dos dies:** **dilluns, Part A** (pinça automàtica amb histèresi, 45-50') i **dimarts, Part B** (comandament micro:bit, 45-50'). El codi de la Part A es recull el dilluns. El docent només resol incidències de material.
+- **Tancament (5', cada dia):** recollida; el dimarts, recordar el **pla de millora personal** (es reprèn a l'inici de la SA7).
 
-> ⏱️ **Marge:** ~95-105' efectius, no 120'. Instruccions + recollida se'n mengen 15-20', així que la prova real són **~80-85'**, i el **nucli (Part A, histèresi) està calibrat per a ~60'**. Si el grup arrenca tard, retalla **les instruccions**, mai el temps de prova; la Part B (micro:bit) es pot valorar amb el que hi hagi fet al minut de tancar.
+> ⏱️ **Marge:** cada hora dona ~45-50' de prova. El dilluns, qui tingui la histèresi funcionant passa a l'indicador i al proporcional; si el grup arrenca tard, retalla **les instruccions**, mai el temps de prova. Cada part es valora amb el que hi hagi fet en tancar.
+>
+> 🅱️ **Pla B:** si es perd una hora, la prova es fa el dimarts 30-03-2027 (Part A) i el dilluns 05-04-2027 (Part B) — vegeu el [doc. 08](../../Programació%20didàctica/08_Sequenciacio_temporal_anual.md).
 
 ### +Ampliació: control proporcional (fora de sessió)
 
-> ⚖️ **Nivell exigible:** el **nucli** d'aquesta SA és **llaç obert/tancat + histèresi + màquina d'estats**. El **control proporcional és +ampliació** (notable/excel·lent), coherent amb la graella de la prova T2. **Ja no té sessió pròpia:** és material per a qui va sobrat.
+> ⚖️ **Nivell exigible:** el **nucli** d'aquesta SA és **llaç obert/tancat + histèresi + màquina d'estats**. El **control proporcional és +ampliació** (notable/excel·lent), coherent amb la graella de la prova T2, on val **2 punts**. **Avisa'n l'alumnat a la S2 i a la S3**: hi entra només com a ampliació. **Ja no té sessió pròpia:** és material per a qui va sobrat.
 
 - **Material:** `04_control_proporcional.ino` + simulació Wokwi + repte ⭐ SA6_C (regulador proporcional) de [`Reptes/Reptes_SA6.md`](../../Reptes/Reptes_SA6.md).
 - **Quan:** dins la S2/S3 per a qui acaba aviat; a casa amb Wokwi; o com a ampliació de la prova T2 (l'enunciat ja la preveu al nivell excel·lent).

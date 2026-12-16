@@ -20,12 +20,12 @@
 | El que reparteixes a l'alumnat | `Classes/SAx/SAx_fitxa_alumnat.md` |
 | El **quadern tècnic** de l'alumnat (guia + **PDF imprimible per trimestre**) | `Classes/00_General/00_Quadern_tecnic.md` (PDFs a `Classes/00_General/pdf/`; tasca de Classroom a punt: `00_Quadern_tecnic_tasca_classroom.md`) |
 | El **codi** carregable | `Classes/SAx/codi/` (cada sketch amb la seva pàgina `EXPLICACIO.md` per a l'alumnat) |
-| **Escriure codi cada sessió** (rutina de 10') | `Classes/SAx/SAx_katas.md` — un kata per sessió de codi (SA2-SA8), abans d'obrir el sketch; **solucions comentades** a `SAx_katas_solucions.md` |
-| **Les solucions** | pràctiques i productes: `Classes/Solucionari/` · reptes: `Reptes/Solucionari/` · katas: `Classes/SAx/SAx_katas_solucions.md` |
+| **Katas d'escriptura** (opcionals) | Arxivats a `docs/arxiu/SAx_katas/` des del 14-11-2026, amb les solucions: material per a alumnat avançat |
+| **Les solucions** | pràctiques i productes: `Classes/Solucionari/` · reptes: `Reptes/Solucionari/` |
 | Connexions del circuit | `Classes/SAx/SAx_esquemes_connexions.md` |
 | Provar **sense maquinari** | `Simulacions/Wokwi/` (enllaços públics) |
 | Reptes per triar | `Reptes/` (+ `Reptes/Solucionari/`) |
-| **Comprar el material de zero** (pressupost) | `Programació didàctica/09b_Guia_compra_pressupost.md` (inventari del que ja hi ha: `09_Materials_i_espais.md`) |
+| **Comprar el material de zero** (pressupost) | `Programació didàctica/09b_Guia_compra_pressupost.md` (inventari del que ja hi ha: `09c_Inventari_kits_disponibles.md`) |
 | Avaluar | `Avaluació/` (proves per trimestre) + `Programació didàctica/07_Rubriques.md` (**R1** codi · **R2** circuit · **R3** projecte/robot · **R4** documentació i defensa · **R5** actitud i cooperació) |
 | Vocabulari i bases de programació | `Classes/SA0/` |
 | Disseny d'objectes (producte) | `Classes/00_General/00_Banc_objectes_disseny.md`, `00_Plantilla_disseny_objecte.md`, `00_Mapa_SA_objectes.md`, `00_Galeria_exemples_objectes.md` |
@@ -66,7 +66,7 @@
 
 ### 1.3. Prepara el material físic
 - Revisa l'inventari de `Programació didàctica/09_Materials_recursos_per_unitat.md`.
-- **Etiqueta una caixa per grup** amb un checklist de contingut (LED, resistències, cables, placa, USB…).
+- **Etiqueta una caixa per alumne/a** amb un checklist de contingut (LED, resistències, cables, placa, USB…).
 - Prepara un **kit de reserva** per a avaries.
 - Comprova que tens **prou cables USB de dades** i preses de corrent als llocs de treball.
 
@@ -81,8 +81,8 @@
 - [ ] Rúbriques **R4** (documentació i defensa) i **R5** (actitud i cooperació) a punt per compartir amb l'alumnat (es comparteixen *abans* de començar). Totes cinc: [`Programació didàctica/07_Rubriques.md`](Programació%20didàctica/07_Rubriques.md).
 - [ ] Projectat el **pòster d'aula** (`Classes/00_General/00_Poster_aula_metode_DEPURA_rols.md`).
 - [ ] Repartida/enllaçada la guia **«Com s'avalua la matèria»** (`Classes/00_General/00_Avaluacio_per_alumnat.md`).
-- [ ] **Impresos els quaderns tècnics** del trimestre, un per alumne i **a doble cara** (`Classes/00_General/pdf/Quadern_tecnic_T1.pdf`).
-- [ ] Creada la **tasca del quadern tècnic** a Classroom (text i rúbrica a punt d'enganxar: `Classes/00_General/00_Quadern_tecnic_tasca_classroom.md`).
+- [ ] **Quadern tècnic decidit:** al T1 són els formularis de pràctica i el full resum en paper; al T2 i al T3, el quadern imprès (un per alumne, **a doble cara**: `Classes/00_General/pdf/Quadern_tecnic_T2.pdf` i `_T3.pdf`).
+- [ ] Per al T2 i el T3: creada la **tasca del quadern tècnic** a Classroom (text i rúbrica a punt d'enganxar: `Classes/00_General/00_Quadern_tecnic_tasca_classroom.md`).
 - [ ] Enllaçat el **web del material** al Classroom (l'alumnat hi veu la seva vista per defecte).
 
 ---
@@ -102,7 +102,7 @@ No cal ser enginyer/a, però sí tenir aquesta base. Si algun punt et balla, ded
 |---|---|---|
 | 1 | Llegeix la guia de programació de base | `Classes/SA0/SA0_guia_programacio.md` |
 | 2 | Fes tu mateix/a **Blink** i el semàfor (SA1–SA2) | Placa real o `Simulacions/Wokwi/` |
-| 3 | Munta i prova un sensor (LDR i ultrasons, SA3) | `Classes/SA3/codi/` o Wokwi |
+| 3 | Munta i prova un sensor (LDR, SA3; ultrasons, SA4) | `Classes/SA3/codi/`, `Classes/SA4/codi/` o Wokwi |
 | 4 | Prova un programa de micro:bit | python.microbit.org (`Classes/SA5/codi/`) |
 | 5 | Repassa criteris i rúbriques | `Programació didàctica/06`, `07` |
 | 6 | Amplia amb 1–2 recursos | `Recursos/Recursos_Professorat_Robotica_1Batx.xlsx` |
@@ -150,7 +150,7 @@ No cal ser enginyer/a, però sí tenir aquesta base. Si algun punt et balla, ded
 2. Pregunta d'activació: *"Quins robots tens a casa sense saber-ho?"*
 3. Presenta **entrada → procés → sortida** i el **mètode de projecte** (projecta el pòster).
 4. Passa la **prova diagnòstica** (no qualifica; et diu qui arriba amb experiència i qui de zero, per repartir el suport).
-5. Comparteix les **rúbriques** i reparteix el **quadern tècnic imprès** del trimestre (guia: `Classes/00_General/00_Quadern_tecnic.md`; tasca de Classroom a punt a `00_Quadern_tecnic_tasca_classroom.md`).
+5. Comparteix les **rúbriques** i explica el **quadern tècnic**: al T1, formularis i full resum en paper; al T2 i al T3, quadern imprès (guia: `Classes/00_General/00_Quadern_tecnic.md`; tasca de Classroom a punt a `00_Quadern_tecnic_tasca_classroom.md`).
 
 > A partir d'aquí, segueix la guia docent de cada SA: està pensada perquè la puguis seguir sessió a sessió.
 

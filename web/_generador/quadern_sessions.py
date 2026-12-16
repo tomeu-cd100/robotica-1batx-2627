@@ -3,8 +3,8 @@
 
 Font única per a `generar_quadern_tecnic.py`. Cada sessió porta el títol
 CANÒNIC de la guia docent (capçalera «## SESSIÓ n (2 h) — …»; SA9 usa les
-fases de la taula «Seqüència de sessions») — `tools/qa.py` comprova que no
-es desincronitzin. Els camps `avui` i `vocab` estan curats a mà des de les
+fases de la taula «Seqüència de sessions», i la sessió 0 del T3 el del dossier
+del rover) — `tools/qa.py` comprova que no es desincronitzin. Els camps `avui` i `vocab` estan curats a mà des de les
 guies i fitxes, en llenguatge d'alumne.
 
 La darrera sessió de cada trimestre és la prova pràctica (`"prova": True`).
@@ -12,15 +12,18 @@ La darrera sessió de cada trimestre és la prova pràctica (`"prova": True`).
 T2 (7-12-2026): el curs 2026-27 el T2 comença l'11-01-2027 (dilluns 1 h +
 dimarts 1 h, 10 setmanes) i la SA4 passa a 3 sessions. Cada full porta les
 preguntes ✍️ de la pràctica del dia i les dates previstes.
+
+T3 (16-12-2026): 11 sessions (22 h): la sessió 0 de muntatge del rover
+(`"muntatge": True`, fora de cap SA), SA7 en 3 sessions, SA8 en 2 i SA9 en 5.
 """
 
 def _s(sa, s, titol, avui, vocab, prova=False, practiques="", dates=None,
-       davant=(), darrere=()):
+       davant=(), darrere=(), muntatge=False):
     """Una sessió. Des del T2 (7-12-2026) els fulls porten preguntes:
     `davant` (1a hora, dilluns) i `darrere` (2a hora, dimarts) són llistes de
     preguntes fetes amb L/T/D; `dates` són les dates previstes (dl, dt)."""
     return {"sa": sa, "s": s, "titol": titol, "avui": avui, "vocab": vocab,
-            "prova": prova, "practiques": practiques, "dates": dates,
+            "prova": prova, "muntatge": muntatge, "practiques": practiques, "dates": dates,
             "davant": list(davant), "darrere": list(darrere)}
 
 
@@ -68,7 +71,7 @@ SESSIONS = {
            "analogRead · conversió A/D · map() · divisor de tensió · llindar"),
         _s("SA3", 3, "Pantalla OLED + PRODUCTE: el tamagotchi",
            "Dibuixar text, barres i una cara a la pantalla OLED · Tancar el tamagotchi: necessitats, botons, sensors i estats",
-           "OLED · U8g2 · drawStr · firstPage/nextPage · millis() · necessitat · estat"),
+           "OLED · Adafruit SSD1306 · setCursor() · print() · display() · millis() · necessitat · estat"),
         _s("SA3", 4, "PROVA PRÀCTICA T1 (individual)",
            "Muntar i programar tot sol la llum de seguretat intel·ligent · Documentar el procés",
            "sensor→actuador · llindar · funció · INPUT_PULLUP · quadern tècnic",
@@ -254,30 +257,31 @@ SESSIONS = {
                L("Defensa de 2-3': UNA decisió tècnica justificada (per què aquests llindars? per què aquests estats?)", 2),
            ]),
         _s("SA6", 4, "PROVA PRÀCTICA T2 (individual)",
-           "Demostrar tot sol la pinça amb histèresi · Fer el comandament de micro:bit en solitari",
+           "Dilluns, Part A: la pinça amb histèresi · Dimarts, Part B: el comandament de micro:bit, en solitari",
            "histèresi · màquina d'estats · micro:bit · quadern consultable",
            prova=True, dates=("15-03", "16-03")),
     ],
     3: [
+        _s("Rover", 0, "Sessió 0 de muntatge",
+           "Muntar el xassís, els motors i la roda boja · Cablejar el L298N i els sensors · Fer el test de fum",
+           "xassís · motoreductor · roda boja · pont H (L298N) · massa comuna · test de fum",
+           muntatge=True),
         _s("SA7", 1, "Moviment i cinemàtica diferencial",
            "Ajustar els pins del robot · Programar endavant, gir i aturada · Entendre per què gira",
            "cinemàtica diferencial · velocitat de roda · gir · calibratge"),
-        _s("SA7", 2, "Trajectòries programades",
-           "Fer recórrer un quadrat al robot · Calibrar el gir de 90° · Mesurar l'error i ajustar",
-           "trajectòria · gir de 90° · control per temps · error de trajectòria"),
-        _s("SA7", 3, "Evitar obstacles (comportament reactiu)",
-           "Programar el robot amb ultrasons · Percebre, decidir i actuar · Millorar l'estratègia de gir",
-           "ultrasons · llaç tancat · percepció-decisió-acció · màquina d'estats"),
-        _s("SA7", 4, "Seguidor de línia + repte de pista",
+        _s("SA7", 2, "Trajectòries i evitar obstacles",
+           "1a hora: recórrer un quadrat i calibrar el gir de 90° · 2a hora: programar el robot amb "
+           "ultrasons perquè percebi, decideixi i actuï",
+           "trajectòria · control per temps · error de trajectòria · ultrasons · llaç tancat · "
+           "percepció-decisió-acció"),
+        _s("SA7", 3, "Seguidor de línia + repte de pista",
            "Calibrar els sensors IR · Completar la pista de manera autònoma · Mesurar temps i iterar",
            "sensors IR · seguidor de línia · llindar · correcció proporcional · iteració"),
-        _s("SA8", 1, "Telemetria: el robot que informa",
-           "Enviar dades per ràdio · Rebre-les i registrar-les pel sèrie · Etiquetar dues magnituds",
-           "telemetria · ràdio · group · port sèrie · llindar"),
-        _s("SA8", 2, "IoT: arquitectura, aplicacions i riscos (auditoria d'un producte real)",
-           "Dibuixar l'arquitectura del producte · Auditar dades i riscos · Defensar l'informe al peritatge",
-           "IoT · dispositiu-xarxa-núvol-app · MQTT/WiFi · privacitat · RGPD · auditoria"),
-        _s("SA8", 3, "Introducció a la IA: de les regles a l'aprenentatge",
+        _s("SA8", 1, "Telemetria i IoT: el robot que informa",
+           "1a hora: enviar dades per ràdio, rebre-les i registrar-les · 2a hora: auditar les dades i els "
+           "riscos d'un producte IoT i defensar l'informe",
+           "telemetria · ràdio · group · port sèrie · IoT · dispositiu-xarxa-núvol-app · privacitat · RGPD"),
+        _s("SA8", 2, "Introducció a la IA: de les regles a l'aprenentatge",
            "Classificar gestos amb regles · Entrenar un model amb exemples · Reflexionar sobre el biaix",
            "regles · aprenentatge automàtic (ML) · classificador · entrenament · biaix"),
         _s("SA9", 1, "Projecte: idear",

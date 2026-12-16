@@ -33,10 +33,10 @@ Concepte de robot i de sistema embegut; arquitectura del microcontrolador; senya
 | **3** | Lectura guiada del primer sketch (`Blink`): `setup()`/`loop()`. Modificació de temps en simulador. Mini-debat: **ètica i impacte** de l'automatització (ODS). Obertura del **quadern tècnic**. |
 
 ## Producte
-Fitxa-pòster (individual o parella) que analitza un robot/sistema embegut real: entrades, sortides, processament i un dilema ètic associat. Primera entrada al quadern tècnic.
+Fitxa-pòster (individual) que analitza un robot/sistema embegut real: entrades, sortides, processament i un dilema ètic associat. Primera entrada al quadern tècnic.
 
 ## Avaluació
-- Instruments: prova diagnòstica (no qualifica, orienta), fitxa-pòster, observació i **Prova SA1** (50', individual, en paper, a la sessió de marge entre la SA1 i la SA2; `Avaluació/Prova_SA1.md`): conceptes (CA5.1) + lectura i escriptura de `Blink` (CA1.1). Compta a «Proves pràctiques» (30 % de la dimensió al 1r trimestre; T1 = 70 %).
+- Instruments: prova diagnòstica (no qualifica, orienta), fitxa-pòster, observació i **Prova SA1** (50', individual, en paper, a la sessió de marge entre la SA1 i la SA2; `Avaluació/Prova_SA1.md`): conceptes (CA5.1) + lectura i escriptura de `Blink` (CA1.1). Compta a «Proves pràctiques» (al 1r trimestre, Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 %).
 - Rúbriques: **R4** (documentació) i **R5** (actitud).
 
 ## Atenció a la diversitat

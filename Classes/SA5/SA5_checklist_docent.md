@@ -23,7 +23,7 @@
 
 **Sessió 2 — La inclinació com a gest**
 - [ ] `02_inclinacio` (`get_x`, `get_y`, llindar, `was_gesture`, gràfic amb **Show data**)
-- [ ] 🔧 **Taller (20'):** `04_brac_ordres` a l'Arduino, prova amb el **Monitor sèrie**, cable del pont (P1 → D0, GND)
+- [ ] 🔧 **Taller (20'):** `04_brac_ordres` a l'Arduino, prova amb el **Monitor sèrie** (el cable del pont, P1 → D0 i GND, es connecta a la S3)
 - ⚠️ *Error:* fletxes al revés (placa girada) · llindar massa baix (fletxes amb la placa plana)
 
 **Sessió 3 — Ràdio: el comandament del braç**

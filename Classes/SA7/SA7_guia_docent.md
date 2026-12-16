@@ -1,11 +1,11 @@
 # SA7 · Guia docent — Robòtica mòbil: cinemàtica i trajectòries
 
-**Durada:** 8 h (4 sessions) · **Maquinari:** Placa **Imagina 3dBot (Arduino)** + sensors de línia (IR) i de distància (ultrasons) · **Llenguatge:** C/C++
+**Durada:** 6 h (3 sessions, més la sessió 0 de muntatge, de 2 h) · **Maquinari:** el **rover propi** (Arduino UNO + L298N) + sensors de línia (IR) i de distància (ultrasons); Imagina 3dBot de reserva · **Llenguatge:** C/C++
 **Referència:** [`Programació didàctica/16_SA7_Robotica_mobil.md`](../../Programació%20didàctica/16_SA7_Robotica_mobil.md) · **Esquemes:** [`SA7_esquemes_connexions.md`](SA7_esquemes_connexions.md)
 
 > 🧭 **Com s'usa aquesta guia.** **Abans de la SA:** objectius, material i codi de suport (la logística, al checklist docent). **A cada sessió:** la secció «SESSIÓ n» corresponent, amb el «Guió de modelatge» i els «Errors freqüents» a mà. **Durant tota la SA:** diversitat (DUA), cooperació entre iguals i pensament computacional. **En avaluar:** «Avaluació formativa (instruments)». **Per contextualitzar:** context real i ODS.
 
-> 🚩 **Format de passos (14-11-2026):** l'alumnat segueix la **ruta de pràctiques de la [portada](README.md)** al seu ritme: ⓪ muntatge del rover (Sessió 0, al dossier), ① moviment bàsic (S1), ② quadrat (S2), ③ evita-obstacles (S3) i ④ seguidor de línia + repte de pista (el producte, S4). Cada pràctica acaba enviant el seu formulari i la foto de la pràctica (tasques «Foto» de Classroom). Tu fas una **arrencada de 5-10'** amb la pràctica de la fita del dia (el guió de modelatge de cada sessió) i després circules. El **quadern imprès** es manté: el full de cada sessió s'omple en acabar.
+> 🚩 **Format de passos (14-11-2026):** l'alumnat segueix la **ruta de pràctiques de la [portada](README.md)** al seu ritme: ⓪ muntatge del rover (Sessió 0, al dossier), ① moviment bàsic (S1), ② quadrat i ③ evita-obstacles (S2, una pràctica per hora) i ④ seguidor de línia + repte de pista (el producte, S3). Cada pràctica acaba enviant el seu formulari i la foto de la pràctica (tasques «Foto» de Classroom). Tu fas una **arrencada de 5-10'** amb la pràctica de la fita del dia (el guió de modelatge de cada sessió) i després circules. El **quadern imprès** es manté: el full de cada sessió s'omple en acabar.
 
 ## Objectius de la SA
 1. Programar el moviment d'un robot mòbil (endavant, gir, aturada) amb **control diferencial**.
@@ -14,13 +14,13 @@
 4. **Provar, mesurar i iterar** per millorar la fiabilitat.
 
 ## ⚙️ Abans de començar (important)
-La **Imagina 3dBot** és Arduino-compatible, però **els pins dels motors depenen del model**. A l'inici de cada `.ino` hi ha un bloc `// === PINS (AJUSTAR) ===` amb constants per als motors esquerre/dret. **Cal posar-hi els pins reals segons el manual de la placa** abans de pujar el codi. La **lògica no s'ha de tocar**.
+La SA es fa amb el **rover** de cada alumne/a. A l'inici de cada `.ino` hi ha un bloc `// === PINS (AJUSTAR) ===` amb constants per als motors esquerre/dret: amb el rover cal substituir-hi els pins **i** la funció `motors()` (vegeu l'avís de més avall). Amb la **Imagina 3dBot** de reserva, n'hi ha prou de posar-hi els pins reals segons el manual de la placa, que depenen del model. La **lògica no s'ha de tocar**.
 
 > 🆘 **Pla B si avui no hi ha robot** (avaria, bateries, fabricació endarrerida): el *sandbox* de Wokwi [`SA7_robot_reactiu`](../../Simulacions/Wokwi/README.md) reprodueix el cicle percepció → decisió → acció amb ultrasons i tres LED. No mou rodes, però l'alumnat escriu i prova **la mateixa estructura d'`if`** de l'evita-obstacles. Detall i altres vies (demo projectada, vídeo, diagrama de decisió): [esquemes de connexions, «Si avui no hi ha robot»](SA7_esquemes_connexions.md#si-avui-no-hi-ha-robot-pla-b).
 
 ## Material per alumne/a
-- Imagina 3dBot muntat (motors, rodes, bateria), cable de programació.
-- Sensors de línia IR i sensor d'ultrasons (segons dotació de la placa).
+- El rover muntat a la sessió 0 (motors, rodes, piles), cable de programació. Reserva: Imagina 3dBot.
+- Sensors de línia IR i sensor d'ultrasons (ja muntats al rover).
 - **Circuit de proves** a terra: pista amb línia negra i recorregut amb obstacles.
 
 ## Codi de suport (`codi/`)
@@ -41,14 +41,14 @@ La **Imagina 3dBot** és Arduino-compatible, però **els pins dels motors depene
 - **Activació de cada sessió (rutina #1 del curs):** els primers **5'** dels 10' d'activació són la **graella de repàs espaiat** — 3 preguntes projectades, tothom escriu, no qualifica. Les graelles d'aquesta SA, llestes per projectar, són al [banc](../00_General/00_Banc_activacio_repas.md); la pregunta ganxo que obre cada sessió, aquí sota, ocupa la resta. *(El dia del mini-check, el mini-check les substitueix totes dues.)*
 - **Retirada de bastida — repte "a full en blanc" (nou en aquesta SA):** cada alumne/a escriu **un** dels reptes amb l'**editor buit** — només el seu pseudocodi i el full-xuleta de crides (`motors()`, `dist()`…), sense obrir cap sketch fet. És el penúltim graó abans de la SA9 (vegeu `Programació didàctica/04_Metodologia.md` §4.2 bis). El paper del docent: **no deixar obrir el sketch de referència fins que el pseudocodi estigui ensenyat**; si s'encallen, la pista és el pseudocodi, no el codi fet.
 
-> 🤖 **Fil conductor de robots:** si el curs segueix el fil conductor
-> ([`00_Fil_conductor_robots.md`](../00_General/00_Fil_conductor_robots.md)),
+> 🤖 **Fil conductor de robots**
+> ([`00_Fil_conductor_robots.md`](../00_General/00_Fil_conductor_robots.md)):
 > el trimestre obre amb una **sessió 0 de muntatge del rover** (2 h) abans de
-> començar aquesta SESSIÓ 1: les 2 h surten de comprimir SA8 de 6 a 4 h
-> (palanca oficial). El pla detallat de la sessió 0 (repartiment de peces,
+> començar aquesta SESSIÓ 1. Curs 2026-27: sessió 0 (2 h) + SA7 (6 h) + SA8
+> (4 h) + SA9 (10 h) = 22 h. El pla detallat de la sessió 0 (repartiment de peces,
 > xassís, cablatge, test de fum) és al
 > [dossier del rover, secció «Sessió 0 de muntatge»](../00_General/00_Projecte_T3_Rover.md#sessió-0-de-muntatge-2-h) —
-> no es duplica aquí. Amb el fil conductor, la SA7 es fa amb el **rover
+> no es duplica aquí. La SA7 es fa amb el **rover
 > propi** de cada alumne/a; la Imagina 3dBot queda de **reserva** (pla B, vegeu
 > el dossier) per si un rover no arriba a temps.
 >
@@ -66,7 +66,7 @@ La **Imagina 3dBot** és Arduino-compatible, però **els pins dels motors depene
 
 ## SESSIÓ 1 (2 h) — Moviment i cinemàtica diferencial
 
-> 🔄 **Represa de C++ (abans de la sessió):** l'alumnat ve de les vacances de trimestre (i, amb el fil conductor, d'una sessió 0 de muntatge sense codi): l'últim programa que va escriure és de fa 3-4 setmanes. Aquí no canvia el llenguatge (SA6 i SA7 són C++): el que cal reactivar és el **patró de control de la SA6**, que aquesta SA reutilitza sobre el robot. Dedica **5' de l'activació** al «flash de trasllat» de sota. ⏱️ **Aquell dia l'activació no hi cap sencera**: el flash **substitueix la graella de repàs** (`00_Banc_activacio_repas.md`) — 5' de flash + 4' de pregunta ganxo + 1' de referent. No els sumis. Qui no recordi la sintaxi bàsica: targeta [`00_Repas_expres_Cpp.md`](../00_General/00_Repas_expres_Cpp.md) com a deures abans de la S2.
+> 🔄 **Represa de C++ (abans de la sessió):** l'alumnat ve de les vacances de trimestre i d'una sessió 0 de muntatge gairebé sense codi: l'últim programa que va escriure és de fa 3-4 setmanes. Aquí no canvia el llenguatge (SA6 i SA7 són C++): el que cal reactivar és el **patró de control de la SA6**, que aquesta SA reutilitza sobre el robot. Dedica **5' de l'activació** al «flash de trasllat» de sota. ⏱️ **Aquell dia l'activació no hi cap sencera**: el flash **substitueix la graella de repàs** (`00_Banc_activacio_repas.md`) — 5' de flash + 4' de pregunta ganxo + 1' de referent. No els sumis. Qui no recordi la sintaxi bàsica: targeta [`00_Repas_expres_Cpp.md`](../00_General/00_Repas_expres_Cpp.md) com a deures abans de la S2.
 >
 > **Guió del «flash de trasllat» (5', oral i col·lectiu).** Projecta el nucli de la pinça automàtica de la SA6 ([`02_pinca_histeresi.ino`](../SA6/codi/02_pinca_histeresi/02_pinca_histeresi.ino)) — la van programar sobre el braç fa un mes — i demana **traduir-la al rover** en veu alta. No es tradueix de llenguatge: es tradueix de **domini** (mateix patró, peces noves).
 >
@@ -88,7 +88,7 @@ La **Imagina 3dBot** és Arduino-compatible, però **els pins dels motors depene
 > }
 > ```
 >
-> Remata amb la pregunta pont: *"on és la realimentació, aquí?"* → el sensor **decideix** el moviment: això és el **llaç tancat** de la SA6 amb rodes. Digues-ho en veu alta: l'evita-obstacles de la S3 **és la pinça del braç traduïda al rover** — la SA7 no comença de zero, comença de la SA6.
+> Remata amb la pregunta pont: *"on és la realimentació, aquí?"* → el sensor **decideix** el moviment: això és el **llaç tancat** de la SA6 amb rodes. Digues-ho en veu alta: l'evita-obstacles de la S2 **és la pinça del braç traduïda al rover** — la SA7 no comença de zero, comença de la SA6.
 
 - **Activació (10'):** *"Com gira un robot que no té volant?"* → **cinemàtica diferencial** (velocitat de cada roda).
 - 🔭 **Referent (1', dins l'activació):** **Ayanna Howard**, navegació autònoma per a rovers de Mart (NASA JPL) ([guió](../00_General/00_Referents_tecnologia.md)).
@@ -103,40 +103,40 @@ La **Imagina 3dBot** és Arduino-compatible, però **els pins dels motors depene
 
 ---
 
-## SESSIÓ 2 (2 h) — Trajectòries programades
-- **Activació (10'):** *"Com fa per girar exactament 90°?"*
-- **Modelatge (25'):** `02_trajectoria_quadrat.ino`. Trajectòria = seqüència de moviments + temps; **calibratge** del temps de gir de 90°.
-- **Pràctica guiada (35'):** recorren un quadrat; mesuren l'error i ajusten el temps de gir.
-- **Repte (40'):** recorregut amb forma definida (triangle, "L"); **+ repte:** tornar al punt de sortida.
-- **Tancament (10'):** formulari i foto de la Pràctica 2 i full del quadern imprès (temps de gir calibrat).
+## SESSIÓ 2 (2 h) — Trajectòries i evitar obstacles
 
-> ⏱️ **Marge:** el temps efectiu real és ~100' (arrencada + recollida), no 120'. Si vas just, retalla primer: **+ repte: tornar al punt de sortida**.
+> ⏱️ **Dues pràctiques, una per hora.** La 1a hora (dilluns) és la trajectòria en quadrat i la 2a (dimarts), l'evita-obstacles. El contrast és la lliçó de la sessió: dilluns el robot va **a cegues** (per temps) i dimarts **mira** abans d'actuar.
 
-**Punt clau:** el control per **temps** és senzill però poc precís (depèn de bateria/superfície). Per això més endavant s'usa **realimentació** (sensors) → connexió amb SA6.
+**1a hora (~50') · Trajectòria programada (Pràctica 2)**
 
-> 📐 **Full de càlcul previ (10', dins el Modelatge — no saltis directament a provar temps a ull):** abans de calibrar, fes fer aquests tres càlculs al quadern (connexió amb **Matemàtiques I**):
+- **Activació (5'):** *"Com fa per girar exactament 90°?"*
+- **Modelatge (15'):** `02_trajectoria_quadrat.ino`. Trajectòria = seqüència de moviments + temps; **calibratge** del temps de gir de 90°.
+- **Pràctica guiada (25'):** recorren un quadrat; mesuren l'error i ajusten el temps de gir. **+ repte (qui acabi):** triangle, "L" o tornar al punt de sortida.
+- **Tancament (5'):** formulari i foto de la Pràctica 2 i davant del full del quadern imprès (temps de gir calibrat).
+
+**Punt clau:** el control per **temps** és senzill però poc precís (depèn de bateria/superfície). Per això a la 2a hora s'usa **realimentació** (sensors) → connexió amb SA6.
+
+> 📐 **Full de càlcul previ (10', com a deures de la S1 o dins el Modelatge — no saltis directament a provar temps a ull):** abans de calibrar, fes fer aquests tres càlculs al quadern (connexió amb **Matemàtiques I**):
 > 1. **Perímetre de la roda:** mesura el diàmetre D → perímetre = π·D. Cada volta de roda = ____ cm.
 > 2. **Velocitat real:** el robot recorre 1 m; cronometra → v = ____ cm/s. Predicció: quant de temps per recórrer 50 cm?
 > 3. **Gir de 90° sobre si mateix** (rodes en sentits oposats): cada roda recorre un arc = (π·L)/4, on **L** = distància entre rodes. Amb la v del pas 2, temps teòric de gir = ____ s.
 >
 > Després **comparen el temps teòric amb el calibrat**: la diferència (fregament, bateria, inèrcia) és exactament el motiu del Punt clau — per què el control per temps no és fiable. Així la **cinemàtica diferencial** deixa de ser una frase i passa a ser un càlcul que han fet.
 
----
+**2a hora (~50') · Evita-obstacles (Pràctica 3)**
 
-## SESSIÓ 3 (2 h) — Evitar obstacles (comportament reactiu)
-- **Activació (10'):** *"Com sobreviu un robot en un entorn desconegut?"*
-- **Modelatge (25'):** `03_evita_obstacles.ino`. Bucle percepció→decisió→acció amb ultrasons; estratègia (si a prop → girar).
-- **Pràctica guiada (35'):** proven el robot en un recorregut amb obstacles.
-- **Repte (40'):** millorar l'estratègia (girar a un costat aleatori, retrocedir abans de girar); **+ repte:** combinar amb la distància (com més a prop, gir més tancat).
-- **Tancament (10'):** formulari i foto de la Pràctica 3 i full del quadern imprès (diagrama de la decisió).
+- **Activació (5'):** *"Com sobreviu un robot en un entorn desconegut?"*
+- **Modelatge (10'):** `03_evita_obstacles.ino`. Bucle percepció→decisió→acció amb ultrasons; estratègia (si a prop → girar).
+- **Pràctica guiada (25'):** proven el robot en un recorregut amb obstacles i milloren l'estratègia (retrocedir abans de girar). **+ repte (qui acabi):** girar a un costat aleatori; com més a prop, gir més tancat.
+- **Tancament (10'):** formulari i foto de la Pràctica 3 i darrere del full del quadern imprès (diagrama de la decisió).
 
-> ⏱️ **Marge:** el temps efectiu real és ~100' (arrencada + recollida), no 120'. Si vas just, retalla primer: **+ repte: combinar amb la distància (gir més tancat)**.
+> ⏱️ **Marge:** si vas just, retalla primer els **+ repte** de totes dues hores. Les dues pràctiques bàsiques es mantenen: l'evita-obstacles és la base del mini-check de la S3 i de la prova T3.
 
 **Punt clau:** és un **control en llaç tancat** (el sensor decideix l'acció). L'estratègia es pot modelar com una **màquina d'estats** (SA6).
 
 ---
 
-## SESSIÓ 4 (2 h) — Seguidor de línia + repte de pista
+## SESSIÓ 3 (2 h) — Seguidor de línia + repte de pista
 - **Mini-check individual (10', substitueix l'activació):** [`00_Mini_checks_individuals.md`](../00_General/00_Mini_checks_individuals.md). Aprofita el canvi de full per presentar en 1' com segueix una línia un robot industrial (AGV).
 - **Modelatge (25'):** `04_seguidor_linia.ino`. Lectura dels sensors IR; lògica de correcció (si es desvia, corregir cap a la línia).
 - **Pràctica guiada (35'):** calibren i proven el seguidor a la pista.
@@ -178,9 +178,9 @@ La **Imagina 3dBot** és Arduino-compatible, però **els pins dels motors depene
 > ✍️ **Katas (arxivats el 14-11-2026):** ja no formen part de la ruta de l'alumnat. Els enunciats i les solucions són a `docs/arxiu/SA7_katas/`, com a **material d'ampliació per a alumnat avançat**: un kata de 10' per sketch, per escriure el bloc central abans d'obrir el codi.
 
 - **S1 · `01_moviment_basic` (cinemàtica diferencial):** **AVÍS previ:** ajusta els **pins del model** abans de pujar res. Explica el gir amb les mans (dues rodes): *mateixa velocitat = recte; diferent = gir*. Demana predir què fa amb una roda més ràpida. *Error a anticipar:* no va recte per motors desiguals (cal calibrar).
-- **S2 · `02_trajectoria_quadrat`:** el gir **per temps** és imprecís (depèn de bateria i superfície). Demana **mesurar l'error** del gir de 90° i calibrar. *Error a anticipar:* esperar precisió del control per temps.
-- **S3 · `03_evita_obstacles`:** és **percepció → decisió → acció** (llaç tancat, SA6). Demana predir l'estratègia quan detecta un obstacle. *Error a anticipar:* estratègia massa simple → es queda encallat.
-- **S4 · `04_seguidor_linia`:** calibra el **llindar dels sensors IR** segons la pista. Demana **iterar mesurant el temps** de volta. *Error a anticipar:* no detecta la línia per alçada/llindar mal ajustats.
+- **S2, 1a hora · `02_trajectoria_quadrat`:** el gir **per temps** és imprecís (depèn de bateria i superfície). Demana **mesurar l'error** del gir de 90° i calibrar. *Error a anticipar:* esperar precisió del control per temps.
+- **S2, 2a hora · `03_evita_obstacles`:** és **percepció → decisió → acció** (llaç tancat, SA6). Demana predir l'estratègia quan detecta un obstacle. *Error a anticipar:* estratègia massa simple → es queda encallat.
+- **S3 · `04_seguidor_linia`:** calibra el **llindar dels sensors IR** segons la pista. Demana **iterar mesurant el temps** de volta. *Error a anticipar:* no detecta la línia per alçada/llindar mal ajustats.
 
 ## Atenció a la diversitat (DUA)
 
@@ -210,7 +210,7 @@ Si en alguna sessió convé **ajuntar dues persones** (un rover avariat, una abs
 
 - **Diana d'autoavaluació** (fitxa) · **Revisió creuada** entre companys (demostració i codi) · **Exit ticket** de tancament.
 - El **registre d'iteracions** (temps de volta per intent) és en si mateix avaluació formativa del cicle provar→millorar.
-- **Mini-check individual** (10', **inici de la S4**, no qualifica): escriure el `loop()` reactiu de l'evita-obstacles amb les funcions donades. Vegeu [`../00_General/00_Mini_checks_individuals.md`](../00_General/00_Mini_checks_individuals.md).
+- **Mini-check individual** (10', **inici de la S3**, no qualifica): escriure el `loop()` reactiu de l'evita-obstacles amb les funcions donades. Vegeu [`../00_General/00_Mini_checks_individuals.md`](../00_General/00_Mini_checks_individuals.md).
 
 ## Referent (coeducació)
 

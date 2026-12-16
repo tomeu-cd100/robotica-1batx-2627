@@ -64,9 +64,9 @@ El MeArm amb quatre potenciòmetres, cada servo dins del seu rang segur.
 **Autoavaluació** (situa't; la nota és 0-10):
 | Criteri | Nivell |
 |---|---|
-| El codi de control és modular i comentat (R1) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| El muntatge és segur (massa comuna, alimentació externa) (R2) | ☐ NA ☐ AS ☐ AN ☐ AE |
-| El braç es mou suau i dins dels angles límit (control) (R3) | ☐ NA ☐ AS ☐ AN ☐ AE |
+| El codi de control és modular i comentat (R1) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| El muntatge és segur (massa comuna, alimentació externa) (R2) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
+| El braç es mou suau i dins dels angles límit (control) (R3) | ☐ Insuficient ☐ Suficient/Bé ☐ Notable ☐ Excel·lent |
 
 ---
 

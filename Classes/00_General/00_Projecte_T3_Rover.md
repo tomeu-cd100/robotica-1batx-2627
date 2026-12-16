@@ -4,7 +4,7 @@
 > del tercer robot del curs: peces, muntatge, cablatge i rúbrica. Els reptes
 > de SA7, SA8 i SA9 hi van sumant capacitats; aquí es veu el conjunt.
 
-**Durada:** 3r trimestre (SA7-SA9) · **Maquinari:** UNO + breadboard, L298N, 2 motoreductors + rodes KS9008, roda boja, HC-SR04, 2 seguidors de línia KS0050, sensor de col·lisió KS0021, micro:bit + OLED KS0271, portapiles 6×AA, caixa DM 3 mm de 2 pisos
+**Durada:** 3r trimestre (SA7-SA9) · **Maquinari:** UNO + breadboard, L298N, 2 motoreductors + rodes KS9008, roda boja, HC-SR04, 2 seguidors de línia KS0050, sensor de col·lisió KS0021, micro:bit + OLED KS0271, portapiles 6×AA, xassís de DM 3 mm amb encaixos
 
 ## El robot
 
@@ -73,7 +73,7 @@ El xassís del rover és el disseny **provat** d'Antonio Romero (vegeu el
 crèdit de dalt): una planxa de ~132 × 138 mm amb el cos i els **suports de
 motor amb encaixos** que es munten sense cola. Les línies de tall **no es
 toquen** (els encaixos estan calibrats); la personalització del rover és el
-**nom de l'equip**, que es pot gravar en una zona lliure del cos o
+**nom que li posis**, que es pot gravar en una zona lliure del cos o
 retolar-hi després del tall.
 
 L'electrònica del curs (UNO + breadboard petita, L298N i portapiles) **no va
@@ -229,8 +229,8 @@ torna a tocar en tot el trimestre.
 
 | SA | Sessions | Què s'hi construeix | Repte relacionat |
 |---|---|---|---|
-| SA7 | S1-S4 | Cinemàtica diferencial, trajectòries, evitar obstacles (ultrasons) i seguidor de línia (IR): el rover **és** la plataforma de la SA. | `Reptes_SA7.md` |
-| SA8 | S1-S4 | Micro:bit al pis superior: telemetria per ràdio (distància, estat del rover) cap a una micro:bit base amb pantalla OLED KS0271; MPU6050 opcional com a ampliació. | `Reptes_SA8.md` |
+| SA7 | S1-S3 | Cinemàtica diferencial, trajectòries, evitar obstacles (ultrasons) i seguidor de línia (IR): el rover **és** la plataforma de la SA. | `Reptes_SA7.md` |
+| SA8 | S1-S2 | Micro:bit al pis superior: telemetria per ràdio (distància, estat del rover) cap a una micro:bit base amb pantalla OLED KS0271; MPU6050 opcional com a ampliació. | `Reptes_SA8.md` |
 | SA9 | S1-S4 | Repte final amb el mateix rover i **demostració a la mostra de la S4**; després de la prova T3 (S5), desmuntatge i retorn de l'electrònica als kits. | [`README de la SA9`](../SA9/README.md) |
 
 **Producte final (SA9):** el rover autònom capaç de completar el repte final,

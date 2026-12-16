@@ -1,4 +1,4 @@
-# Reptes SA7 · Robòtica mòbil (Imagina 3dBot)
+# Reptes SA7 · Robòtica mòbil (el teu rover)
 
 > 🧑‍🎓 **Quan toca fer-ne un?** És l'**ampliació ⭐** de la SA: comença'l quan tinguis el **nucli al dia** (les activitats de la fitxa). Tria'n **UN**, ensenya'l al docent perquè el validi i pinta l'estrella al [tauler de reptes](../Classes/00_General/00_Tauler_reptes.md).
 
@@ -94,7 +94,7 @@
 > - **C:** dissenya **la teva pista**: quants revolts, quin traçat posa a prova el teu seguidor.
 
 ## Material necessari
-- Robot **Imagina 3dBot** (xassís + motors + pont H integrat) · sensor d'ultrasons (repte B) · mòdul de sensors IR (repte C) · piles/bateria · cinta/circuit de línia (repte C) · manual de la placa per als **pins**.
+- El teu **rover** (UNO + L298N + 2 motoreductors; la Imagina 3dBot queda de reserva) · sensor d'ultrasons (repte B) · mòdul de sensors IR (repte C) · piles/bateria · cinta/circuit de línia (repte C) · taula de cablatge del dossier per als **pins**.
 
 ## Per on començar (mètode de projecte + PRIMM)
 1. **Analitzar:** quin comportament vull i quins sensors el guien?

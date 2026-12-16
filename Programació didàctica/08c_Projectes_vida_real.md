@@ -26,7 +26,7 @@ Productes sense moviment mecànic (es reserva per al 2n trimestre). **Fil:** *un
 |----|------------------------|------------------------------|-----------------------------|
 | **SA1** | **Balisa de senyalització** (far, llum de bici o emissor Morse) | Far costaner · Llum de bici · Morse | Senyalització marítima, seguretat viària, comunicació d'emergència |
 | **SA2** | **Panell de senyalització programable** (semàfor + indicador) | Semàfor · Llum d'ambient · Indicador de nivell | Regulació de trànsit, indicadors industrials de nivell |
-| **SA3** | **Estació sensora intel·ligent** (alarma de proximitat o llum automàtica) | Llum nocturna · Sensor d'aparcament · Instrument interactiu | Estalvi energètic, ajuda a l'aparcament, domòtica |
+| **SA3** | **El tamagotchi**: mascota electrònica amb sensors i pantalla OLED (o llum automàtica) | Llum nocturna · Sensor d'aparcament · Instrument interactiu | Estalvi energètic, ajuda a l'aparcament, domòtica |
 
 > **Producte estrella opcional del trimestre:** *peatge/barrera intel·ligent (sense moviment)* — el panell de SA2 mostra l'estat i el sensor de SA3 detecta el vehicle. El motor que obre la barrera arriba a SA4.
 
@@ -60,7 +60,7 @@ Productes sense moviment mecànic (es reserva per al 2n trimestre). **Fil:** *un
 |----|------------------------|------------------------------|-----------------------------|
 | **SA7** | **Robot mòbil autònom** (evita obstacles o segueix línia) | Explorador · Seguidor de línia · Repartidor | Vehicle autònom, logística, AGV de magatzem |
 | **SA8** | **Robot connectat (IoT) i amb IA** (telemetria + gestos) | Estació meteo · Sistema d'alerta · Control per gestos | Cotxe connectat, ciutat intel·ligent, assistència |
-| **SA9** | **Projecte final lliure** (cada equip proposa el seu robot) | — (lliure, ja existeix) | El que l'equip vulgui resoldre |
+| **SA9** | **Projecte final lliure** (cada alumne/a proposa el seu robot) | — (lliure, ja existeix) | El que cadascú vulgui resoldre |
 
 > **Integració del trimestre:** el **cotxe de SA7** rep **telecomandament i telemetria de SA8** (ràdio/WiFi) i pot **reaccionar a gestos**. SA9 permet combinar-ho tot o triar un repte propi (opció competició WRO/RoboCup/FTC o Treball de Recerca).
 
@@ -68,12 +68,12 @@ Productes sense moviment mecànic (es reserva per al 2n trimestre). **Fil:** *un
 
 ## SA9 com a gran integrador
 
-SA9 ja és un projecte obert; aquesta proposta només hi afegeix un **catàleg de productes de referència** perquè els equips sàpiguen què poden reaprofitar:
+SA9 ja és un projecte obert; aquesta proposta només hi afegeix un **catàleg de productes de referència** perquè l'alumnat sàpiga què pot reaprofitar:
 
 - **Braç robòtic classificador** (SA4 + SA6 + visió/sensor de SA3 + IA de gestos de SA8).
 - **Cotxe autònom de repartiment** (SA7 + SA8 + senyalització de SA2).
 - **Estació domòtica completa** (SA3 sensors + SA6 control + SA8 IoT).
-- **Proposta lliure** de l'equip (manté l'esperit obert actual).
+- **Proposta lliure** de cada alumne/a (manté l'esperit obert actual).
 
 ---
 
@@ -109,13 +109,13 @@ Aquest marc **ja està aplicat** al material (no és una proposta pendent):
 | Seqüenciació (`08`) | ✅ Sense canvis d'hores ni de rúbriques: aquest document n'és el complement (capa de sentit). |
 | Fitxes d'alumnat | ◻️ Opcional i no fet: es podria afegir una línia de context "Aquest producte serveix per a…". Sense canvis tècnics. |
 | Guies docents | ◻️ Opcional i no fet: es podria afegir una nota d'integració de trimestre (com encadenar productes). |
-| Material físic | Per al braç de SA4 cal preveure **2-3 servos i estructura** per equip (vegeu `09b_Guia_compra_pressupost.md`); per al cotxe, el robot Imagina 3dBot ja és previst a SA7. |
+| Material físic | Per al braç de SA4 calen **4 servos i l'estructura del MeArm** per alumne/a (vegeu `09c_Inventari_kits_disponibles.md`); per al cotxe, el rover propi de la SA7 (la Imagina 3dBot queda de reserva). |
 
 ---
 
 ## Decisions que resten obertes
 
-1. **Material del braç (SA4):** quants servos per equip i si es comparteix una estructura impresa en 3D comuna.
+1. **Material del braç (SA4):** quants servos per alumne/a i si es comparteix una estructura impresa en 3D comuna.
 2. **Avaluació:** afegir o no un criteri de "producte funcional" a les rúbriques, o mantenir R1-R5 tal com estan.
 3. **Fitxes i guies docents:** decidir si s'incorpora la línia de context i la nota d'integració de trimestre (millores opcionals, vegeu taula anterior).
 

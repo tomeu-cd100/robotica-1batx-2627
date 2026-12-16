@@ -35,6 +35,11 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 REPO = SCRIPT_DIR.parent.parent
 DESTI = REPO / "Classes" / "00_General" / "pdf"
 
+# Què es pot consultar a la prova de cada trimestre: al T1 el quadern tècnic són
+# els formularis i el full resum en paper; al T2 i al T3, el quadern imprès.
+MATERIAL_PERMES = {1: "el teu full resum en paper", 2: "aquest quadern",
+                   3: "aquest quadern"}
+
 CSS = """
   @page { size: A4; margin: 11mm 12mm 10mm; }
   * { box-sizing: border-box; print-color-adjust: exact;
@@ -289,7 +294,7 @@ def pagines_prova(t: int, i: int, total: int, s: dict) -> list[str]:
            f'<span class="data">Data: <span class="ratlla"></span></span></div></div>')
     davant = (
         f'<div class="page">{cap}'
-        f'<div class="callout"><strong>Pots consultar aquest quadern i els '
+        f'<div class="callout"><strong>Pots consultar {MATERIAL_PERMES[t]} i els '
         f'esquemes durant la prova.</strong> Material: {esc(p["material"])}. '
         f'La prova és per nivells: el nucli ben fet és un 5-6; cada ampliació '
         f'puja cap al 7-10.'
@@ -348,11 +353,18 @@ def portada(t: int, sessions: list[dict]) -> str:
         f'<div class="linia"><span class="et">Nom i cognoms</span><span class="r"></span></div>'
         f'<div class="linia"><span class="et">Grup</span><span class="r"></span>'
         f'<span class="et">Curs</span><span class="r"></span></div></div>'
-        f'<div class="destacat"><div class="t">Aquest quadern és el teu '
-        f'material permès a la prova del trimestre.</div>'
-        f'És el <strong>25 % de la nota</strong> (rúbrica R4). Escriu-hi cada '
-        f'sessió, no tot al final: un quadern ben portat és el teu millor '
-        f'aliat el dia de la prova.<br><br>'
+        + ('<div class="destacat"><div class="t">Quadern opcional.</div>'
+           'Al 1r trimestre, el quadern tècnic (<strong>25 % de la nota</strong>, '
+           'rúbrica R4) són les preguntes dels formularis i el teu <strong>full '
+           'resum en paper</strong>, que és el que podràs consultar a les '
+           'proves. Aquests fulls et serveixen per prendre apunts.<br><br>'
+           if t == 1 else
+           '<div class="destacat"><div class="t">Aquest quadern és el teu '
+           'material permès a la prova del trimestre.</div>'
+           'Amb els formularis de pràctica, és el <strong>25 % de la nota</strong> '
+           '(rúbrica R4). Contesta al quadern i passa-ho al formulari cada '
+           'sessió, no tot al final: un quadern ben portat és el teu millor '
+           'aliat el dia de la prova.<br><br>') +
         f'<strong>Aquest trimestre:</strong> {sas}.</div>'
         f'<div class="peu-portada">Tot el material del curs: '
         f'{PAGES_BASE.removeprefix("https://")}</div></div>')
@@ -396,8 +408,8 @@ def pagina_us(t: int, sessions: list[dict]) -> str:
         'DEPURA.</li>'
         '<li><strong>Terminologia correcta</strong> (tens el vocabulari imprès '
         'a cada pàgina: fes-lo servir).</li></ul>'
-        '<div class="callout">🧪 A la <strong>prova del trimestre</strong> '
-        '(última sessió) pots tenir aquest quadern sobre la taula. Al final de '
+        f'<div class="callout">🧪 A la <strong>prova del trimestre</strong> '
+        f'(última sessió) pots tenir {MATERIAL_PERMES[t]} sobre la taula. Al final de '
         'cada SA, <strong>fotografia les pàgines</strong> i puja-les a la tasca '
         'de Classroom corresponent.</div>'
         '<h2>Índex del trimestre</h2>'

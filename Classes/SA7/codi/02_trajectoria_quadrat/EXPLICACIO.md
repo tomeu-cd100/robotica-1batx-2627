@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** que el rover dibuixi un quadrat a terra, calibrant tu mateix el temps de gir, i veure per què el control per temps no és mai perfecte.
 
-⏱️ La sessió
+⏱️ La 1a hora de la Sessió 2
 
 📦 El teu rover, un metre o regle, cinta adhesiva per marcar el punt de sortida i una calculadora
 
@@ -60,7 +60,7 @@ Amb el gir ja calibrat, fes una volta sencera i mesura la distància entre el pu
 
 📷 [Penja la foto de la teva pràctica a la tasca «Foto · SA7 · Pràctica 2»](https://classroom.google.com/c/ODY4ODU4Njk0NTEy/a/ODk5NDU4NTQxNTky/details)
 
-Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. A la sessió següent: **[Pràctica 3 · Evita-obstacles](../03_evita_obstacles/EXPLICACIO.md)**.
+Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. A la 2a hora de la sessió: **[Pràctica 3 · Evita-obstacles](../03_evita_obstacles/EXPLICACIO.md)**.
 
 ⭐ **Si acabes abans:** fes un **triangle** o una **«L»** (el mateix `for` amb un altre nombre de costats i un altre angle). I si vas fort, que el rover torni al punt de sortida. Al formulari hi ha una pregunta opcional per explicar-ho. Més reptes a **[Reptes de la SA7](../../../../Reptes/Reptes_SA7.md)**; quan el docent te'l validi, pinta l'estrella al [tauler de reptes](../../../00_General/00_Tauler_reptes.md).
 

@@ -20,7 +20,7 @@
 | **Comportament autònom** demostrat a la pista | **R1** i **R3** | Projectes (45 %) |
 | **Registre d'iteracions** (intents, millores) | **R3** i **R4** | Projectes (45 %) |
 | **Quadern tècnic** (calibratges, decisions, errors) | **R4** | Quadern tècnic i pràctiques (25 %) |
-| Mini-check individual (inici S4) | semàfor | **No qualifica** (em situa) |
+| Mini-check individual (inici S3) | semàfor | **No qualifica** (em situa) |
 
 > 🪜 **Versió nucli (ja és assoliment satisfactori):** el robot completa **un** comportament autònom (evitar obstacles **o** seguir la línia), encara que lent, amb el registre d'almenys 2 iteracions. **Versió completa:** comportament robust i calibrat, amb 3+ iteracions documentades i millores mesurades.
 
@@ -51,7 +51,7 @@ En aquesta pàgina hi tens els **objectius i l'avaluació** (a dalt) i la rutina
 2. Per girar a la dreta, la roda esquerra ha d'anar __________ que la dreta.
 3. **Repte:** seqüència de "ball".
 
-### 2 · Trajectòries (S2)
+### 2 · Trajectòries (S2, 1a hora)
 1. **Full de càlcul previ** (abans de provar res!):
    - Diàmetre de la roda D = ____ cm → perímetre = π·D = ____ cm/volta.
    - El robot recorre 1 m en ____ s → velocitat = ____ cm/s.
@@ -60,14 +60,14 @@ En aquesta pàgina hi tens els **objectius i l'avaluació** (a dalt) i la rutina
 3. Quant s'allunya del punt inicial després d'una volta? ______ cm. Per què? ____
 4. **Repte:** triangle o forma "L".
 
-### 3 · Evita-obstacles (S3)
+### 3 · Evita-obstacles (S2, 2a hora)
 1. Carrega `03_evita_obstacles.ino`. A quina distància gira? ______ cm.
 2. Dibuixa la **decisió** (percepció → acció).
 3. **Repte:** millora l'estratègia (retrocedir, gir aleatori).
 
 > 💡 Si t'encalles amb el cicle, parteix de l'**esquelet** de la secció «Si t'encalles» de la [pàgina de la pràctica de l'evita-obstacles](codi/03_evita_obstacles/EXPLICACIO.md): les funcions de moviment i `distancia()` ja estan fetes i provades; tu omples el `loop()` amb percepció → decisió → acció.
 
-### 4 · Seguidor de línia + repte de pista (S4)
+### 4 · Seguidor de línia + repte de pista (S3)
 1. Calibra els sensors: valor "línia" = ______ / "fons" = ______
 2. Temps de volta — intent 1: ____ s · 2: ____ s · 3: ____ s
 3. Quines **millores** has fet entre intents? ______________________
@@ -79,7 +79,7 @@ En aquesta pàgina hi tens els **objectius i l'avaluació** (a dalt) i la rutina
 <!-- /web:only-github -->
 
 ## Producte · Comportament autònom del rover
-Es demostra **a la pista (S4)**: un comportament autònom + el **registre d'iteracions** (temps de volta i millores entre intents). S'avalua amb **R1**, **R3** i **R4**.
+Es demostra **a la pista (S3)**: un comportament autònom + el **registre d'iteracions** (temps de volta i millores entre intents). S'avalua amb **R1**, **R3** i **R4**.
 
 ## Si t'encalles (DEPURA)
 > **D**escriu · **E**xamina (què fa el robot de debò) · **P**rova una hipòtesi cada cop · **U**bica · **R**epara · **A**punta-ho. Comprova el bloc `// === PINS (AJUSTAR) ===` i prova **una funció de moviment cada cop**. Encara encallat? **[Targeta de rescat](../00_General/00_Targetes_rescat.md)** (comença per la 🟢).

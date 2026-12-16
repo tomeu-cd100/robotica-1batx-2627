@@ -36,8 +36,9 @@
 
 **Sessió 4 — PROVA T1 (sessió sencera, individual)**
 - [ ] Instruccions (5-10') · prova (**~80-85' reals**; el nucli està calibrat per a ~60') · recollida (10')
-- [ ] Material consultable: quadern propi i esquemes · el docent només resol incidències de material
+- [ ] Material consultable: full resum en paper i esquemes · el docent només resol incidències de material
 - [ ] Recordar el **pla de millora personal** (3 línies al retorn; es reprèn a l'inici de SA4)
+- [ ] **En acabar la SA:** Prova SA2-SA3 (60', en paper) i retorn, dues hores de classe
 
 ## 📊 3. Avaluació i evidències (a recollir)
 - [ ] **Producte: la mascota** (S3) + fitxa de personalitat + defensa → [rúbrica del robot](../00_General/00_Projecte_T1_Mascota.md#rubrica-del-robot-producte-sa3), Projectes 45 %
@@ -48,7 +49,7 @@
 
 ## 🪜 4. Atenció a la diversitat (previst per aquesta SA)
 - [ ] **Bastida:** començar pel **polsador** (digital) abans de l'analògic · al tamagotchi, començar per la versió nucli · agrupament puntual de suport si cal
-- [ ] **+ Ampliació:** mitjana de 3 mesures · detectar acostament/allunyament · [reptes ⭐ SA3](../../Reptes/Reptes_SA3.md)
+- [ ] **+ Ampliació:** un sensor o un estat més al tamagotchi · [reptes ⭐ SA3](../../Reptes/Reptes_SA3.md)
 - [ ] **Representació múltiple:** esquema · **Serial Plotter** · Wokwi · codi comentat
-- [ ] 🤖 **Llavor IA (2–3'):** un llindar (`if distancia < 20`) és una **regla/classificador** → precursor de l'aprenentatge automàtic (SA8)
+- [ ] 🤖 **Llavor IA (2–3'):** un llindar (`if (llum < 300)`) és una **regla/classificador** → precursor de l'aprenentatge automàtic (SA8)
 - [ ] **Rescat:** [targetes de rescat](../00_General/00_Targetes_rescat.md) 🟢🟡🔴 a qui s'encalli

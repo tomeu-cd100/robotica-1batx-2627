@@ -1,6 +1,6 @@
 # Prova SA2-SA3 · Sortides, PWM, entrades i sensors (en paper)
 
-**Durada:** 60 min · **Material:** bolígraf i el teu **quadern de treball** (sense ordinador ni mòbil) · **Puntuació:** 10 punts (Bloc 1: 2,5 · Bloc 2: 4 · Bloc 3: 3,5)
+**Durada:** 60 min · **Material:** bolígraf, el teu **full resum en paper** i els esquemes (sense ordinador ni mòbil) · **Puntuació:** 10 punts (Bloc 1: 2,5 · Bloc 2: 4 · Bloc 3: 3,5)
 
 <!-- web:only-github -->
 
@@ -26,7 +26,7 @@
 
 > ⏱️ Reparteix-te el temps: **Bloc 1 ~12 min** · **Bloc 2 ~25 min** · **Bloc 3 ~23 min**. Si una pregunta s'encalla, passa a la següent i hi tornes al final.
 >
-> 💡 Pots consultar el quadern, però no tindràs temps de buscar-ho tot: fes primer el que saps.
+> 💡 Pots consultar el full resum, però no tindràs temps de buscar-ho tot: fes primer el que saps.
 
 ### 🔌 BLOC 1 · Circuits (2,5 punts)
 
@@ -329,7 +329,7 @@ void loop() {
 
 > ⏱️ Reparteix-te el temps: **Bloc 1 ~12 min** · **Bloc 2 ~25 min** · **Bloc 3 ~23 min**. Si una pregunta s'encalla, passa a la següent i hi tornes al final.
 >
-> 💡 Pots consultar el quadern, però no tindràs temps de buscar-ho tot: fes primer el que saps.
+> 💡 Pots consultar el full resum, però no tindràs temps de buscar-ho tot: fes primer el que saps.
 
 ### 🔌 BLOC 1 · Circuits (2,5 punts)
 

@@ -1,9 +1,9 @@
 # Prova pràctica — Trimestre 3 (SA7-SA9)
 ## "Robot autònom + sistema connectat"
 
-**Durada:** 2 h (la **S5 de la SA9**, sencera) · **Material:** robot mòbil + pista de proves; micro:bit. Es permet consultar esquemes i quadern.
+**Durada:** 2 h (la **S5 de la SA9**, sencera) · **Material:** robot mòbil + pista de proves; micro:bit. Es permet consultar el quadern imprès i els esquemes.
 
-> 🤖 **Quin robot?** Amb el **fil conductor** actiu, cada alumne/a té el **seu rover** ([dossier T3](../Classes/00_General/00_Projecte_T3_Rover.md)) i el coll d'ampolla són **només les pistes**: amb 2-3 pistes i un grup petit, els torns són curts. Sense fil conductor, l'aula comparteix 2-3 **Imagina 3dBot** i llavors el que limita són els robots: els torns s'allarguen molt més i cal comptar-los bé.
+> 🤖 **Quin robot?** Cada alumne/a té el **seu rover** ([dossier T3](../Classes/00_General/00_Projecte_T3_Rover.md)) i el coll d'ampolla són **només les pistes**: amb 2-3 pistes i un grup petit, els torns són curts. Si cal tirar de la reserva, l'aula comparteix 2-3 **Imagina 3dBot** i llavors el que limita són els robots: els torns s'allarguen molt més i cal comptar-los bé.
 
 > ℹ️ Al 3r trimestre **el pes principal de l'avaluació és el projecte final (SA9)** amb les rúbriques R1-R5 i el dossier tècnic. Aquesta prova pràctica és un instrument **separat i individual**: comprova destreses de robòtica i integració (SA7-SA8), puntua només a la dimensió «Proves pràctiques» (20 %) i **no reavalua el projecte** (que ja ha estat defensat a la S4).
 
@@ -67,20 +67,23 @@ Demostració a la pista + **explicació al quadern**: estratègia del robot (dia
 ## Solució orientativa (docent)
 
 ### Part A — recorregut + reacció a obstacle (combinat)
-> Ajustar pins i temps de gir segons la placa.
+> **Versió per al rover (L298N, dos pins de direcció per motor).** Ajustar el temps de gir. Amb la Imagina 3dBot de reserva, fes servir el bloc de pins i la funció `motors()` dels sketches de la SA7.
 ```cpp
-const int ESQ_DIR=4, ESQ_VEL=5, DRET_DIR=7, DRET_VEL=6, TRIG=12, ECHO=11;
+const int ESQ_ENA=5, ESQ_IN1=4, ESQ_IN2=3, DRET_ENB=6, DRET_IN3=7, DRET_IN4=8, TRIG=12, ECHO=11;
 const int VEL=170; const int T_GIR_90=600;
-void motors(int dE,int vE,int dD,int vD){ digitalWrite(ESQ_DIR,dE);analogWrite(ESQ_VEL,vE);
-  digitalWrite(DRET_DIR,dD);analogWrite(DRET_VEL,vD); }
+void motors(int dE,int vE,int dD,int vD){
+  digitalWrite(ESQ_IN1,dE);digitalWrite(ESQ_IN2,!dE);analogWrite(ESQ_ENA,vE);
+  digitalWrite(DRET_IN3,dD);digitalWrite(DRET_IN4,!dD);analogWrite(DRET_ENB,vD); }
 void endavant(){ motors(HIGH,VEL,HIGH,VEL); }
 void gira(){ motors(HIGH,VEL,LOW,VEL); }
-void atura(){ analogWrite(ESQ_VEL,0); analogWrite(DRET_VEL,0); }
+void atura(){ analogWrite(ESQ_ENA,0); analogWrite(DRET_ENB,0); }
 float dist(){ digitalWrite(TRIG,LOW);delayMicroseconds(2);digitalWrite(TRIG,HIGH);
   delayMicroseconds(10);digitalWrite(TRIG,LOW); long t=pulseIn(ECHO,HIGH,30000);
   return t==0?400:t*0.034/2.0; }
-void setup(){ pinMode(ESQ_DIR,OUTPUT);pinMode(ESQ_VEL,OUTPUT);pinMode(DRET_DIR,OUTPUT);
-  pinMode(DRET_VEL,OUTPUT);pinMode(TRIG,OUTPUT);pinMode(ECHO,INPUT); delay(1000); }
+void setup(){
+  pinMode(ESQ_ENA,OUTPUT);pinMode(ESQ_IN1,OUTPUT);pinMode(ESQ_IN2,OUTPUT);
+  pinMode(DRET_ENB,OUTPUT);pinMode(DRET_IN3,OUTPUT);pinMode(DRET_IN4,OUTPUT);
+  pinMode(TRIG,OUTPUT);pinMode(ECHO,INPUT); delay(1000); }
 void loop(){
   if (dist() < 15) { atura(); delay(200); gira(); delay(T_GIR_90); }  // esquiva
   else endavant();
@@ -101,6 +104,19 @@ while True:
         display.clear()
     sleep(100)
 ```
-> (El robot, amb un receptor de ràdio, atura motors en rebre "STOP" — integració acció↔comunicació.)
+Receptor (la segona placa): mostra l'aturada. Amb el nucli n'hi ha prou amb veure-ho a la pantalla.
+```python
+from microbit import *
+import radio
+radio.config(group=10); radio.on()    # el mateix group que l'emissor
+while True:
+    if radio.receive() == "STOP":
+        display.show(Image.NO)        # aqui el robot aturaria els motors
+        sleep(500)
+    else:
+        display.show(Image.ARROW_N)
+    sleep(20)
+```
+> Perquè el rover s'aturi de debò cal portar l'ordre de la micro:bit a l'Arduino pel pont (P1 → D0, GND comú), com al braç de la SA5: és l'ampliació d'integració.
 
-> Avaluació global del trimestre: combinar el resultat d'aquesta prova amb la rúbrica del **projecte final (SA9)**.
+> Nota del trimestre: combinar el resultat d'aquesta prova amb la rúbrica del **projecte final (SA9)**.

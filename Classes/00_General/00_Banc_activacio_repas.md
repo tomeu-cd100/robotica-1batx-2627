@@ -86,7 +86,7 @@ Amb 2 h setmanals, el que es va aprendre a l'octubre arriba esborrat al febrer s
 
 *Respostes: ① repòs = HIGH; premut = LOW. ② el contacte mecànic "rebota" i genera múltiples lectures en una sola premuda (un toggle canviaria diverses vegades). ③ 0–1023 (ADC 10 bits); 0–255 (PWM 8 bits). **Són rangs diferents!***
 
-### SA3 · Sessió 3 — abans d'«Ultrasons + PRODUCTE: la mascota»
+### SA3 · Sessió 3 — abans de «Pantalla OLED + PRODUCTE: el tamagotchi»
 > **P①** Quina funció converteix una lectura 0–1023 en un valor 0–255? Escriu la crida sencera.
 > **P②** El "llum automàtic": el LED s'encén quan la lectura de la LDR és *més gran* o *més petita* que el llindar? Per què?
 > **P③** Per a què serveix el Monitor sèrie? Quines dues línies de codi necessites per usar-lo?
@@ -94,18 +94,18 @@ Amb 2 h setmanals, el que es va aprendre a l'octubre arriba esborrat al febrer s
 *Respostes: ① `map(x, 0, 1023, 0, 255)`. ② més petita (menys llum = lectura més baixa, amb el divisor del material del curs); l'important és que ho justifiquin mirant valors reals. ③ veure què llegeix la placa per depurar/calibrar; `Serial.begin(9600)` i `Serial.println(x)`.*
 
 ### SA3 · Sessió 4 — dia de la **prova T1** *(graella opcional: només com a escalfament de 3' abans de repartir la prova; el producte es va tancar a la S3)*
-> **P①** Completa: distància (cm) = temps · ______ / 2. Per què es divideix entre 2?
-> **P②** Què vol dir que una funció **retorna** un valor? Què retorna `mesuraDistancia()`?
-> **P③** (fons d'armari, SA1) El sistema alarma d'aparcament sencer: identifica'n entrada, procés i sortida.
+> **P①** Al tamagotchi, per què les necessitats baixen amb `millis()` i no amb `delay()`?
+> **P②** Què vol dir que una funció **retorna** un valor? Què retorna `analogRead(A1)`?
+> **P③** (fons d'armari, SA1) El tamagotchi sencer: identifica'n una entrada, el procés i una sortida.
 
-*Respostes: ① 0,034 (velocitat del so en cm/µs); el so fa anada **i** tornada. ② que en cridar-la obtens un resultat per usar (`float d = mesuraDistancia();`); retorna la distància en cm. ③ entrada = HC-SR04; procés = comparar amb llindars; sortida = LED + piezo.*
+*Respostes: ① `delay()` atura el programa i els botons no respondrien; amb `millis()` el `loop()` continua girant. ② que en cridar-la obtens un resultat per usar (`int llum = analogRead(A1);`); un número de 0 a 1023. ③ p. ex. entrada = botó MENJAR o sensor de llum; procés = pujar o baixar la necessitat i triar l'estat; sortida = pantalla, LED RGB o brunzidor.*
 
 ---
 
 ## SA4 · Moviment: servos, motors i ponts H
 
 ### SA4 · Sessió 1 — abans d'«El servomotor i el motor DC (la base del braç)»
-> **P①** Per què el codi de l'alarma quedava millor amb una funció `mesuraDistancia()` que amb tot el codi dins `loop()`?
+> **P①** Per què el codi del tamagotchi queda millor amb funcions (una per dibuixar la cara, una per a les barres…) que amb tot el codi dins `loop()`?
 > **P②** (SA2) `analogWrite(pin, 64)` vs `analogWrite(pin, 192)`: què canvia al LED?
 > **P③** (SA1) Norma de seguretat: què **no** s'ha de connectar mai directament entre si a la placa?
 
@@ -202,21 +202,21 @@ Amb 2 h setmanals, el que es va aprendre a l'octubre arriba esborrat al febrer s
 
 *Respostes: ① error = consigna − mesura (què vull − què tinc); (+ampliació) correcció = Kp·error, i si l'error és 0 no corregeix. ② dos llindars per no commutar contínuament (p. ex. llums automàtics que no parpellegin al capvespre). ③ pont H; alimentació externa amb massa comuna.*
 
-### SA7 · Sessió 2 — abans de «Trajectòries programades»
+### SA7 · Sessió 2 — abans de «Trajectòries i evitar obstacles»
 > **P①** Amb rodes independents: què fan les dues rodes perquè el robot giri sobre si mateix? I per fer una corba suau?
 > **P②** (SA6) El robot que va recte i gira és llaç obert o tancat? I el que segueix una línia?
 > **P③** (SA2) Els motors van amb `analogWrite(pin, VEL)`. Què representa VEL i entre quins valors es mou?
 
 *Respostes: ① gir sobre si mateix: rodes en sentits oposats; corba: mateixa direcció a velocitats diferents. ② recte+gir per temps = obert (no mesura); seguidor de línia = tancat (el sensor realimenta). ③ la velocitat via PWM, 0–255.*
 
-### SA7 · Sessió 3 — abans d'«Evitar obstacles»
+### SA7 · Sessió 2, 2a hora *(opcional, 3')* — abans de l'evita-obstacles
 > **P①** El gir de 90° es fa "per temps calibrat". Què vol dir i per què el valor no és el mateix a tots els robots?
 > **P②** (SA3) La funció `dist()` del robot torna 400 quan `pulseIn` retorna 0. Per què aquest tractament?
 > **P③** (SA1) El robot evita-obstacles complet: entrada, procés, sortida.
 
 *Respostes: ① es prova quant temps triga a girar 90° amb una velocitat fixa i es guarda (T_GIR_90); depèn de bateria, fregament, motors. ② `pulseIn` amb timeout retorna 0 quan no hi ha eco: s'interpreta com a "molt lluny", no com a "distància 0" (cas límit!). ③ ultrasons → decidir (llindar) → motors.*
 
-### SA7 · Sessió 4 — abans de «Seguidor de línia + repte de pista»
+### SA7 · Sessió 3 — abans de «Seguidor de línia + repte de pista»
 > **P①** Comportament reactiu: descriu el cicle que el robot repeteix sense parar.
 > **P②** (SA5) Vols aturar el robot des d'una micro:bit a distància. Quin mecanisme usaries i quines dues crides recordes?
 > **P③** (SA6) El seguidor de línia farà "zig-zag". Quin concepte de la SA6 suavitzaria el moviment?
@@ -227,23 +227,23 @@ Amb 2 h setmanals, el que es va aprendre a l'octubre arriba esborrat al febrer s
 
 ## SA8 · IoT i IA
 
-### SA8 · Sessió 1 — abans de «Telemetria: el robot que informa»
+### SA8 · Sessió 1 — abans de «Telemetria i IoT: el robot que informa»
 > **P①** Els sensors IR del seguidor de línia: què detecten exactament, i el comportament era regles fetes a mà o aprenentatge?
 > **P②** (SA6) Llaç tancat en una frase (avui l'aplicarem a sistemes que informen a distància).
 > **P③** (SA5) Dues micro:bit no es comuniquen. Digues les 2 comprovacions de ràdio abans de tocar res més.
 
 *Respostes: ① el contrast clar/fosc (reflexió IR); regles fetes a mà (`if`s escrits per nosaltres). ② el sensor mesura el resultat i realimenta la decisió. ③ `radio.on()` cridat? mateix `group` a totes dues?*
 
-### SA8 · Sessió 2 — abans d'«IoT: arquitectura, aplicacions i riscos»
+### SA8 · Sessió 1, 2a hora *(opcional, 3')* — abans de l'auditoria IoT
 > **P①** Què és la telemetria? Quines dues plaques/rols hi havia a la pràctica d'ahir?
 > **P②** (SA3) Les dades que transmet la telemetria surten d'un `analogRead` o similar. Per què cal calibrar el sensor abans de refiar-te'n?
 > **P③** (SA1) Un sistema IoT (p. ex. estació meteorològica connectada): entrada, procés, sortida… i què hi afegeix el "IoT"?
 
 *Respostes: ① mesurar a distància i transmetre les dades; emissor (mesura i envia) i receptor (rep i mostra). ② la lectura crua no té unitats/pot tenir offset i soroll: cal contrastar-la amb valors coneguts. ③ E-P-S com sempre + **connexió a la xarxa** (les dades viatgen i s'agreguen).*
 
-### SA8 · Sessió 3 — abans d'«Introducció a la IA: de les regles a l'aprenentatge»
+### SA8 · Sessió 2 — abans d'«Introducció a la IA: de les regles a l'aprenentatge»
 > **P①** Digues un risc de privadesa d'un sistema IoT que vam comentar, i una mesura per mitigar-lo.
-> **P②** (SA7/SA3) El nostre seguidor de línia i l'alarma d'aparcament decidien amb `if llindar`. Qui havia "escrit" aquestes regles?
+> **P②** (SA7/SA3) El nostre seguidor de línia i el llum automàtic decidien amb `if llindar`. Qui havia "escrit" aquestes regles?
 > **P③** (SA1, fons d'armari) Al model entrada–procés–sortida, la IA de què substitueix o millora exactament: l'entrada, el procés o la sortida?
 
 *Respostes: ① p. ex. dades de presència/hàbits identificables → minimitzar dades, anonimitzar, demanar consentiment, xifrar. ② nosaltres, a mà — avui veurem models que **dedueixen les regles a partir d'exemples** (ML). ③ el **procés**: la decisió; els sensors i actuadors continuen sent els mateixos.*
@@ -252,7 +252,7 @@ Amb 2 h setmanals, el que es va aprendre a l'octubre arriba esborrat al febrer s
 
 ## SA9 · Projecte final (recuperació integradora)
 
-> A la SA9 la graella serveix per **posar sobre la taula el que el projecte necessitarà aquell dia**. Adapta les preguntes als reptes triats pels equips.
+> A la SA9 la graella serveix per **posar sobre la taula el que el projecte necessitarà aquell dia**. Adapta les preguntes als reptes que ha triat cadascú.
 
 ### SA9 · Sessió 1 — Idear
 > **P①** (SA8) Regles vs aprenentatge automàtic: quan té sentit cadascun? El vostre repte en necessita algun?
@@ -276,11 +276,11 @@ Amb 2 h setmanals, el que es va aprendre a l'octubre arriba esborrat al febrer s
 *Respostes: ① Descriu · Examina · Prova una hipòtesi cada cop · Ubica · Repara · Apunta; una sola hipòtesi cada cop (P). ② el Monitor sèrie / Serial Plotter. ③ si proves tot alhora i falla, no saps quina part és; per parts, aïlles la fallada.*
 
 ### SA9 · Sessió 4 — Millorar, documentar i **comunicar** (defensa)
-> **P①** De la rúbrica R1: què diferencia un codi AS d'un codi AE? (pensa en funcions i casos límit)
+> **P①** De la rúbrica R1: què diferencia un codi Suficient/Bé d'un codi Excel·lent? (pensa en funcions i casos límit)
 > **P②** (SA7) Recordes un cas límit que vam tractar al codi del robot? Al vostre projecte, quin cas límit heu de gestionar?
 > **P③** (SA1) El quadern tècnic ha de contenir un error i com s'ha resolt. Per què això **puja** nota en lloc de baixar-la?
 
-*Respostes: ① AE: modular (funcions), gestiona casos límit, es pot explicar la causa dels errors. ② `pulseIn` retorna 0 sense eco → es tracta com a "molt lluny"; el seu: obert. ③ perquè la depuració documentada és contingut i evidència d'aprenentatge (cultura d'error, R1/R4).*
+*Respostes: ① Excel·lent: modular (funcions), gestiona casos límit, es pot explicar la causa dels errors. ② `pulseIn` retorna 0 sense eco → es tracta com a "molt lluny"; el seu: obert. ③ perquè la depuració documentada és contingut i evidència d'aprenentatge (cultura d'error, R1/R4).*
 
 ### SA9 · Sessió 4 bis — Escalfament de la defensa *(graella opcional, 3')*
 

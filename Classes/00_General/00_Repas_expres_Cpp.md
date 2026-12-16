@@ -72,7 +72,7 @@ if (t > 28) {
 }
 ```
 2. L'execució **cau al `case` següent** i s'executen dos estats seguits (error típic de la màquina d'estats).
-3. `delay()` **atura tot el programa**: mentre dorm, no llegeix cap sensor. `millis()` deixa el `loop()` girant, i el sistema pot vigilar el sensor contínuament (imprescindible per al termòstat i la màquina d'estats de la SA6).
+3. `delay()` **atura tot el programa**: mentre dorm, no llegeix cap sensor. `millis()` deixa el `loop()` girant, i el sistema pot vigilar el sensor contínuament (imprescindible per a la màquina d'estats del braç de la SA6).
 
 </details>
 

@@ -1,11 +1,11 @@
 # Avaluació — Proves pràctiques per trimestre
 
-Conté **3 proves pràctiques** (una per trimestre), coherents amb els criteris d'avaluació i les rúbriques de la `Programació didàctica` (`06_Avaluacio...` i `07_Rubriques.md`).
+Conté **5 proves**: 3 de pràctiques (una per trimestre) i 2 en paper al 1r trimestre (Prova SA1 i Prova SA2-SA3), coherents amb els criteris d'avaluació i les rúbriques de la `Programació didàctica` (`06_Avaluacio...` i `07_Rubriques.md`).
 
 | Prova | Trimestre | SA cobertes | Maquinari |
 |---|---|---|---|
 | `Prova_SA1.md` (+ `Prova_SA1_solucionari.md`) | 1r | SA1 | En paper (50', teoria + `Blink`), models A/B |
-| `Prova_SA2_SA3.md` (+ `_solucionari` i `_correccio_comentada` per a l'alumnat) | 1r | SA2-SA3 | En paper (60', amb el quadern, sense càlculs), models A/B |
+| `Prova_SA2_SA3.md` (+ `_solucionari` i `_correccio_comentada` per a l'alumnat) | 1r | SA2-SA3 | En paper (60', amb el full resum, sense càlculs), models A/B |
 | `Prova_practica_T1.md` | 1r | SA1-SA3 | Arduino + sensors/actuadors |
 | `Prova_practica_T2.md` | 2n | SA4-SA6 | Arduino (control) + micro:bit |
 | `Prova_practica_T3.md` | 3r | SA7-SA9 | Robot mòbil + IoT/IA |
@@ -15,9 +15,9 @@ Conté **3 proves pràctiques** (una per trimestre), coherents amb els criteris 
 - **Radar previ (no qualifica):** els **mini-checks individuals** de 10' de cada SA (`Classes/00_General/00_Mini_checks_individuals.md`) detecten qui encara no programa sol **setmanes abans** de la prova: cap alumne/a hauria d'arribar a la T1/T2 sense haver escrit mai codi en solitari. Tots aquests senyals (semàfors, dianes, targetes de rescat usades) conflueixen al **`Full_seguiment_grup.md`**: el grup sencer en una pàgina, per decidir la sessió següent.
 - **Transparència amb l'alumnat:** la guia **`Classes/00_General/00_Avaluacio_per_alumnat.md`** explica tot el sistema en llenguatge d'alumne (nota, escala, rúbriques, què no qualifica, proves, recuperació, IA), i **cada fitxa base** obre amb la caixa «🎯 Objectius i avaluació» de la seva SA (objectius "podré…" + taula lliurament → rúbrica → pes). Reparteix la guia la primera setmana.
 - **Estructura per nivells:** cada prova té un **nucli obligatori** (assoliment satisfactori) i **ampliacions** (notable/excel·lent) → atenció a la diversitat.
-- **Material permès:** kit, ordinador amb IDE/editor, esquemes i el **quadern tècnic propi** (s'avalua que sàpiguen consultar, no memoritzar).
+- **Material permès:** kit, ordinador amb IDE/editor, esquemes i el **full resum en paper** (T1 i Prova SA2-SA3) o el **quadern imprès** (T2 i T3). La Prova SA1 es fa sense apunts (s'avalua que sàpiguen consultar, no memoritzar).
 - **Es valora el procés:** ús de simulador, depuració i documentació, no només el resultat final.
-- **Pes:** formen part de la dimensió "Proves pràctiques (20%)" de la qualificació (vegeu `06_Avaluacio...`).
+- **Pes:** formen part de la dimensió "Proves pràctiques (20 %)" de la nota del trimestre. Al 1r trimestre: Prova SA1 20 % · Prova SA2-SA3 30 % · T1 50 % (vegeu `06_Avaluacio...`).
 
 ## Com s'usa cada prova
 Cada document conté: **competències/criteris avaluats**, **enunciat per nivells**, **graella de correcció** (punts + rúbrica) i **solució orientativa** (codi). La solució és per al docent; no es lliura a l'alumnat.

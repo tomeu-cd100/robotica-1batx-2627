@@ -6,7 +6,7 @@
 
 🎯 **Avui aconseguiràs:** que la segona micro:bit rebi les dades de l'emissora, les desmunti, avisi si fa massa calor i les registri a l'ordinador per fer-ne un gràfic.
 
-⏱️ La segona part de la sessió
+⏱️ La segona part de la 1a hora de la Sessió 1
 
 📦 Les dues micro:bit: l'emissora de la Pràctica 1 amb pila i la receptora connectada per USB
 
@@ -56,7 +56,7 @@ Tria **una** de les dues meitats (emissora o receptora) i torna-la a escriure de
 
 📷 [Penja la foto de la teva pràctica a la tasca «Foto · SA8 · Pràctica 2»](https://classroom.google.com/c/ODY4ODU4Njk0NTEy/a/ODk5NDU4MjU3OTAy/details)
 
-Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. A la sessió següent: **[Pràctica 3 · Auditoria d'un producte IoT](../SA8_auditoria_iot.md)**.
+Hi trobaràs les mateixes preguntes ✍️ que has anat apuntant. Envia'l ara. A la 2a hora de la sessió: **[Pràctica 3 · Auditoria d'un producte IoT](../SA8_auditoria_iot.md)**.
 
 ⭐ **Si acabes abans:** gestiona també la segona dada (`L:`) amb una altra alerta, o compara-ho amb l'[exemple resolt](../SA8_exemple_resolt.md). Més reptes a **[Reptes de la SA8](../../../Reptes/Reptes_SA8.md)**; quan el docent te'l validi, pinta l'estrella al [tauler de reptes](../../00_General/00_Tauler_reptes.md).
 
