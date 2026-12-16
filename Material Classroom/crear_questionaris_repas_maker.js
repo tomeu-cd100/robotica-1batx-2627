@@ -411,6 +411,57 @@ async function afegirRetroaccio(auth) {
   }
 }
 
+// Posa els Forms JA CREATS al dia amb el banc d'aquest fitxer (in place, per posició).
+// Sense --aplica només mostra les diferències. Idempotent. No toca les tasques de Classroom.
+// --ids=<fitxer.json> ({"SA4": "<id del Form>", …}): cal per als Forms creats amb un client
+// OAuth anterior, que drive.file no deixa trobar per nom (l'API de Forms sí que els edita).
+async function sincronitzarForms(auth, aplica) {
+  const drive = google.drive({ version: 'v3', auth });
+  const forms = google.forms({ version: 'v1', auth });
+  const argIds = process.argv.find(a => a.startsWith('--ids='));
+  const ids = argIds ? JSON.parse(fs.readFileSync(argIds.slice(6), 'utf8')) : {};
+  for (const saDef of [...SAS, ...TRIMESTRALS]) {
+    const titolForm = saDef.topicSA
+      ? `${saDef.sa} · ${saDef.tema}`
+      : `${saDef.sa} · Qüestionari de repàs — ${saDef.tema}`;
+    let formId = ids[saDef.sa];
+    if (!formId) {
+      const search = await drive.files.list({
+        q: `name = '${titolForm.replace(/'/g, "\\'")}' and mimeType = 'application/vnd.google-apps.form' and trashed = false`,
+        fields: 'files(id)'
+      });
+      const trobats = search.data.files || [];
+      if (trobats.length !== 1) { console.log(`⚠️  ${saDef.sa}: ${trobats.length} Forms amb el nom «${titolForm}»; no es toca.`); continue; }
+      formId = trobats[0].id;
+    }
+    const { data: form } = await forms.forms.get({ formId });
+    if (form.info.documentTitle !== titolForm) { console.log(`⚠️  ${saDef.sa}: el Form es diu «${form.info.documentTitle}»; no es toca.`); continue; }
+    const items = form.items || [];
+    const pregs = items.map((it, index) => ({ it, index })).filter(x => x.it.questionItem?.question?.choiceQuestion);
+    if (pregs.length !== saDef.qs.length) { console.log(`⚠️  ${saDef.sa}: ${pregs.length} preguntes al Form i ${saDef.qs.length} al banc; no es toca.`); continue; }
+    const requests = [];
+    for (const [i, [title, opcions, correcta]] of saDef.qs.entries()) {
+      const { it, index } = pregs[i];
+      const q = it.questionItem.question;
+      const nova = gradedQuestion(saDef, i, opcions, correcta);
+      const igual = it.title === title
+        && JSON.stringify(q.choiceQuestion.options.map(o => o.value)) === JSON.stringify(opcions)
+        && q.grading?.correctAnswers?.answers?.[0]?.value === opcions[correcta]
+        && (q.grading?.whenWrong?.text || '') === (nova.grading.whenWrong?.text || '');
+      if (igual) continue;
+      console.log(`   ${saDef.sa}.${i + 1}: «${it.title}» → «${title}»`);
+      requests.push({ updateItem: {
+        item: { itemId: it.itemId, title, questionItem: { question: { ...nova, questionId: q.questionId } } },
+        location: { index },
+        updateMask: 'title,questionItem.question'
+      } });
+    }
+    if (!requests.length) { console.log(`↩️  ${saDef.sa}: al dia.`); continue; }
+    if (aplica) await forms.forms.batchUpdate({ formId, requestBody: { requests, writeControl: { requiredRevisionId: form.revisionId } } });
+    console.log(`${aplica ? '✅' : '🔎'} ${saDef.sa}: ${requests.length} preguntes ${aplica ? 'actualitzades' : 'per actualitzar'}.`);
+  }
+}
+
 function escriuBancMd() {
   let md = `# 🔁 Qüestionaris de repàs autocorrectius (SA0–SA9)
 
@@ -463,6 +514,10 @@ async function main() {
   if (process.argv.includes('--nomes-md')) {
     escriuBancMd();
     console.log('📄 Només banc: Avaluació/Questionaris_repas.md regenerat (cap crida a Google).');
+    return;
+  }
+  if (process.argv.includes('--sincronitza')) {
+    await sincronitzarForms(await getAuthClient(), process.argv.includes('--aplica'));
     return;
   }
   if (process.argv.includes('--retroaccio')) {
