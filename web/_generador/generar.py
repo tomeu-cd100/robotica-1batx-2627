@@ -2460,7 +2460,8 @@ function render(){
     const links = s.links ? s.links.map(([t, u])=>`<a href="${u}">${t}</a>`)
                   : [`<a href="${p.guia}#${s.anchor}">Guia docent ↗</a>`,
                      `<a href="${p.fitxa}">Fitxa alumnat ↗</a>`];
-    if(s.product) links.push(`<a href="${p.reptes}">Reptes ↗</a>`);
+    // La SA9 (projecte final) no té pàgina de reptes pròpia.
+    if(s.product && s.saN <= 8) links.push(`<a href="${p.reptes}">Reptes ↗</a>`);
     if(s.test && !s.links && PROVA_PAGE["SA"+s.saN]) links.push(`<a href="${PROVA_PAGE["SA"+s.saN]}">Prova ↗</a>`);
 
     row.innerHTML = `
@@ -2589,10 +2590,10 @@ CALENDARI_SA_DATA = [
    "tasks":["Dilluns: Part A, la pinça amb histèresi (45-50')","Dimarts: Part B, el comandament amb micro:bit (45-50')","Recollida i pla de millora personal per a la SA7"]},
  ]},
 {"n":"M", "marge":True, "trim":3, "title":"Sessió 0 · Muntatge del rover",
- "hub":"classes/00-general/00-projecte-t3-rover.html", "hubLabel":"Obre el dossier ↗",
+ "hub":"classes/projecte-t3/00-projecte-t3-rover.html", "hubLabel":"Obre el dossier ↗",
  "sessions":[
   {"title":"Sessió 0 de muntatge",
-   "links":[["Dossier del rover ↗","classes/00-general/00-projecte-t3-rover.html#sessio-0-de-muntatge-2-h"]],
+   "links":[["Dossier del rover ↗","classes/projecte-t3/00-projecte-t3-rover.html#sessio-0-de-muntatge-2-h"]],
    "tasks":["Xassís, motors i roda boja","Cablatge complet amb massa comuna","Test de fum: motors endavant/enrere + lectura d'ultrasons"]},
  ]},
 {"n":7, "trim":3, "title":"Robòtica mòbil: cinemàtica i trajectòries",

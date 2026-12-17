@@ -289,7 +289,11 @@ body.sense-sidebar .sidebar { display: none; }
 .sb-grup-link .tri-dot { margin-left: auto; }
 
 /* ---------- Contingut / prose ---------- */
-main { min-width: 0; }
+main { min-width: 0; overflow-wrap: break-word; }
+/* Rutes i URL llargues: es parteixen abans que eixamplar la pàgina al mòbil.
+   A les taules no, perquè encongiria les columnes fins a una lletra. */
+main :is(a, code) { overflow-wrap: anywhere; }
+main table :is(a, code) { overflow-wrap: break-word; }
 .breadcrumb { font-size: .85rem; color: var(--muted); margin-bottom: 1rem; }
 .breadcrumb a { color: var(--muted); }
 .breadcrumb a:hover { color: var(--accent); }
@@ -485,7 +489,7 @@ body.sense-toc .prose, body.sense-sidebar .prose { max-width: 78ch; }
 .codi-llista { columns: 1; }
 .codi-llista .codi-desc { color: var(--muted); font-size: .88rem; }
 .codi-quan {
-  display: inline-block; flex: none; white-space: nowrap;
+  display: inline-block; max-width: 100%;
   font-size: .72rem; font-weight: 700; padding: .1rem .55rem; border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 12%, transparent);
   color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
@@ -544,13 +548,28 @@ summary.codi-cap .codi-desc {
   /* mínim 16px a l'input: evita el zoom automàtic de Safari iOS (WCAG 1.4.4) */
   #cerca { font-size: 16px; }
 }
+@media (max-width: 780px) {
+  /* Dues files: menú, marca, vista i tema a dalt; cerca, calendari i mida a sota */
+  html { scroll-padding-top: 118px; }
+  .topbar { flex-wrap: wrap; gap: .2rem .5rem; padding: .4rem .8rem .5rem; height: auto; min-height: 62px; }
+  .topbar:has(.cercador)::after { content: ""; flex-basis: 100%; }  /* salt de fila */
+  .topbar-eines { display: contents; }
+  .brand { margin-right: auto; }
+  .topbar:has(.cercador) :is(.cercador, .topbar-eines > a, .a11y-grup) { order: 1; }
+  .cercador { flex: 1 1 0; min-width: 0; }
+  #cerca, #cerca:focus { width: 100%; max-width: none; }
+  .cerca-resultats { left: 0; right: auto; width: calc(100vw - 1.6rem); max-width: none; }
+  .sidebar { top: 100px; }
+}
 @media (max-width: 560px) {
-  .topbar { gap: .6rem; padding: 0 .8rem; }
   .a11y-btn { min-width: 30px; padding: 0 .3rem; }
 }
 @media (max-width: 480px) {
-  #cerca { width: 118px; }
   .brand-sub { display: none; }
+}
+@media (max-width: 350px) {
+  .brand-mark { display: none; }
+  .vista-btn { font-size: .8rem; padding: .3rem .4rem; }
 }
 @media (max-width: 430px) {
   .a11y-grup .font-toggle { display: none; }  /* prioritza mida de text i tema */
