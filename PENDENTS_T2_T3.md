@@ -34,6 +34,20 @@ feina del docent**: Claude ja ha fet la part automatitzable.
   Si es programen les tasques a Classroom, la de la P2 va amb la S2 (18-01), no amb la S1.
 - Si es perd alguna hora, l'ordre de retallada és al doc 08.
 
+## 0b. Classroom propi del T2 (creat el 18-12-2026)
+
+Curs nou **«Robòtica - 1r Batx - T2 · Curs 26/27»** (PROVISIONED), creat amb
+`Material Classroom/crear_classroom_t2_robotica.mjs` (idempotent; copia del curs actual).
+Té 4 temes (🦾 braç MeArm i avaluació, SA4, SA5, SA6), 33 tasques en DRAFT i 3 materials.
+No s'hi han copiat les «Fitxa base» ni les «Pràctica avaluable» velles. A mà, falta:
+
+1. **Acceptar el curs** a Classroom i convidar-hi l'alumnat (codi de classe a
+   `Material Classroom/resultats_classroom_t2_robotica.json`, fora de git).
+2. **Crear les categories de nota** (si se'n volen) i posar-les en publicar cada tasca.
+3. **Qüestionaris de conceptes:** al curs nou van com a enllaç; per importar-ne les notes,
+   tornar-los a adjuntar des de Google Drive (mateix procediment que el punt 5 de sota).
+4. Decidir què es fa amb els temes SA4-SA6 del curs vell (amagar-los o esborrar-los).
+
 ## 1. Quan arribi cada SA (Classroom, a mà)
 
 1. **Publicar** les tasques del tema de la SA: les pràctiques, les **Foto** i
